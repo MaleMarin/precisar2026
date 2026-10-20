@@ -97,7 +97,7 @@
     "privacyConsulta": "Privacidad · Consulta 2026",
     "privacyBotOnda": "Privacidad · Bot Onda",
     "termsOfUse": "Términos de uso",
-    "legalEntity": "Precisar es una iniciativa de {legalName} · RUT {rut}"
+    "legalEntity": "Precisar es una iniciativa de {legalName}."
   },
   "language": {
     "switch": "Idioma",

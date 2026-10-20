@@ -517,16 +517,7 @@ export function SiteFooter() {
             </div>
             <div className={styles.legalMeta}>
               <p className={styles.legalLicense}>
-                {tFooter("legalEntity", { legalName: SITE.legalName, rut: SITE.rut })}
-                <br />
-                {SITE.address} ·{" "}
-                <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className={`${styles.licenseLink} ${styles.hitTarget}`}>
-                  {SITE.phone}
-                </a>
-                {" · "}
-                <a href={`mailto:${SITE.contactEmail}`} className={`${styles.licenseLink} ${styles.hitTarget}`}>
-                  {SITE.contactEmail}
-                </a>
+                {tFooter("legalEntity", { legalName: SITE.legalName })}
               </p>
               <p className={styles.legalLicense}>
                 {tFooter("ccLicenseBefore", { year })}
