@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function ModuloAquiNoPasa({ params }: Props) {
+  setRequestLocale((await params).locale);
   const { n } = await params;
   const num = Number.parseInt(n, 10);
   if (Number.isNaN(num) || num < 1 || num > 25) notFound();

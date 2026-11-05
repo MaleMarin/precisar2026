@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import shell from "@/components/programs/ProgramShell.module.css";
@@ -24,7 +24,8 @@ export async function generateMetadata({
 type Beneficio = { num: string; title: string; desc: string };
 type Paso = { badge: string; title: string; text: string };
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("programsFuncionarios");
   const beneficios = t.raw("beneficios") as Beneficio[];
   const pasos = t.raw("pasos") as Paso[];

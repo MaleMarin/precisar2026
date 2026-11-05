@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import { MediaticaEjeHero } from "@/components/educacion-mediatica/MediaticaEjeHero";
 import { CulturaMediaticaTabs } from "./CulturaMediaticaTabs";
@@ -20,7 +20,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function CulturaEducacionMediaticaPage() {
+export default async function CulturaEducacionMediaticaPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const tBase = await getTranslations("educacionMediaticaSeccion");
   const t = await getTranslations("educacionMediaticaSeccion.cultura");
   const paras = t.raw("paras") as string[];

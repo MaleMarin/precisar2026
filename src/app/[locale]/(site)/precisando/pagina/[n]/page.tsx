@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { notFound, redirect } from "next/navigation";
 import { articlesSortedByDate, PRECISANDO_PAGE_SIZE } from "@/data/articles";
 import { PRECISANDO_ARTICLES_UNDER_CONSTRUCTION } from "@/lib/precisando-access";
@@ -38,6 +39,7 @@ export function generateStaticParams() {
 }
 
 export default async function PrecisandoPagina({ params }: Props) {
+  setRequestLocale((await params).locale);
   const { locale, n } = await params;
   if (PRECISANDO_ARTICLES_UNDER_CONSTRUCTION) {
     redirect(`${localePath(locale, "/")}#precisando`);

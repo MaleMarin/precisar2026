@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import shell from "@/components/programs/ProgramShell.module.css";
 import { pageSeo } from "@/lib/seo";
 
@@ -21,7 +21,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function DocentesPage() {
+export default async function DocentesPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("programPages.docentes");
   const tShared = await getTranslations("programPages.shared");
   const objetivos = t.raw("objetivos") as CardItem[];

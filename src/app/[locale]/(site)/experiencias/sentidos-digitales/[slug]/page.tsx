@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { InstitutionalTemplate } from "@/components/templates/PageTemplates";
@@ -57,6 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
+  setRequestLocale((await params).locale);
   const { slug } = await params;
   const s = sentidoBySlug(slug);
   if (!s) notFound();

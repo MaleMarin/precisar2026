@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { AprenderHero } from "@/components/aprender/AprenderHero";
 import { ImpactoGrid } from "@/components/aprender/ImpactoGrid";
 import { MetodologiaGrid } from "@/components/aprender/MetodologiaGrid";
@@ -10,7 +11,8 @@ export const metadata: Metadata = {
   description: "Programa para adultos y mayores — autonomía y criterio digital con Precisar.",
 };
 
-export default function QueHacemosAprenderPage() {
+export default async function QueHacemosAprenderPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div>
       <AprenderHero />

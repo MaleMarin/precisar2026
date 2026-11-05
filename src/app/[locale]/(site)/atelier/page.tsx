@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { FrontierLabHome } from "@/components/immersive/FrontierLabHome";
 import { pageSeo } from "@/lib/seo";
@@ -17,6 +18,7 @@ export async function generateMetadata({
   });
 }
 
-export default function AtelierLabPage() {
+export default async function AtelierLabPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return <FrontierLabHome />;
 }

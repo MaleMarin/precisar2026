@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import shell from "@/components/programs/ProgramShell.module.css";
@@ -31,7 +31,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function PropuestaPoliticaAlfabetizacionPage() {
+export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("propuestaPoliticaAlfabetizacion");
   const stats = t.raw("stats") as { num: string; label: string; detail: string }[];
   const amiColumn = t.raw("amiColumn") as {

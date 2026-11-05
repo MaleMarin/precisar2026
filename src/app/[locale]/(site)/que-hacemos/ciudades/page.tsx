@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { CiudadesHero } from "@/components/ciudades/CiudadesHero";
 import { ContenidosGrid } from "@/components/ciudades/ContenidosGrid";
 import { ImpactoGrid } from "@/components/ciudades/ImpactoGrid";
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
   description: "Cultura digital para toda la ciudad — programas municipales Precisar.",
 };
 
-export default function QueHacemosCiudadesPage() {
+export default async function QueHacemosCiudadesPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div>
       <CiudadesHero />

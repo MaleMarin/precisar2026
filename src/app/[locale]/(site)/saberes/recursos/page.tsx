@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { pageSeo } from "@/lib/seo";
 import styles from "./RecursosPage.module.css";
@@ -69,7 +70,8 @@ const RECURSOS = [
   },
 ];
 
-export default function RecursosPage() {
+export default async function RecursosPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div className={styles.page}>
       <div className={styles.hero}>

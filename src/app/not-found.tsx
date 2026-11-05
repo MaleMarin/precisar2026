@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { headers } from "next/headers";
 import { SiteChrome } from "@/components/SiteChrome";
 import { NotFoundPage, notFoundMetadata } from "@/components/not-found/not-found-page";
 import { routing } from "@/i18n/routing";
 
+/**
+ * Sin headers(): leerlos aquí volvía dinámicas TODAS las páginas del sitio (se armaban en cada visita).
+ * Las rutas con idioma usan su propio not-found localizado; este queda en el idioma por defecto.
+ */
 async function resolveRootNotFoundLocale(): Promise<(typeof routing.locales)[number]> {
-  const headerLocale = (await headers()).get("x-next-intl-locale");
-  if (hasLocale(routing.locales, headerLocale)) return headerLocale;
   return routing.defaultLocale;
 }
 

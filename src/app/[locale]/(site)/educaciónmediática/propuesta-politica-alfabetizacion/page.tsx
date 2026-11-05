@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { PageShell } from "@/components/PageShell";
 import { Link } from "@/i18n/navigation";
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
     "Marco estratégico, competencias, implementación sectorial y principios rectores de la política de alfabetización mediática y digital de Precisar.",
 };
 
-export default function PropuestaPoliticaAlfabetizacionPage() {
+export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <PageShell
       variant="article"

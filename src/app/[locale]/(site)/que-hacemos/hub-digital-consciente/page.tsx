@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { ElementosGrid } from "@/components/hub/ElementosGrid";
 import { FormatosGrid } from "@/components/hub/FormatosGrid";
 import { HubHero } from "@/components/hub/HubHero";
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
   description: "La cultura digital entra por la puerta — instalación itinerante Precisar.",
 };
 
-export default function QueHacemosHubPage() {
+export default async function QueHacemosHubPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div>
       <HubHero />

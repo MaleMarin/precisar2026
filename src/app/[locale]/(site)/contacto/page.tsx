@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { pageSeo } from "@/lib/seo";
 import { ContactoScrollClient } from "./ContactoScrollClient";
@@ -16,6 +17,7 @@ export async function generateMetadata({
   });
 }
 
-export default function ContactoPage() {
+export default async function ContactoPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return <ContactoScrollClient />;
 }

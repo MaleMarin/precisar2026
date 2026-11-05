@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { PageShell } from "@/components/PageShell";
 import { pageSeo } from "@/lib/seo";
@@ -12,7 +13,8 @@ export async function generateMetadata({
   return pageSeo({ locale, pathname: "/agenda", title: "Agenda de Educación Mediática" });
 }
 
-export default function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <PageShell title="Agenda de Educación Mediática" kicker="Política pública">
       <p>

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { pageSeo } from "@/lib/seo";
 import { SaberesRecorridoClient } from "./SaberesRecorridoClient";
@@ -17,7 +18,8 @@ export async function generateMetadata({
   });
 }
 
-export default function SaberesRecorridoPage() {
+export default async function SaberesRecorridoPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <article className="prec-page -mt-px">
       <SaberesRecorridoClient />

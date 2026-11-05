@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { InstitutionalTemplate } from "@/components/templates/PageTemplates";
 
 export async function generateMetadata({
@@ -12,7 +12,8 @@ export async function generateMetadata({
   return { title: t("title"), description: t("description") };
 }
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("marco");
   const tTec = await getTranslations("marco.tecnologia");
   const paras = tTec.raw("paras") as string[];

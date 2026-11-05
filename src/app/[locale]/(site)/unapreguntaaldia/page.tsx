@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { PageShell } from "@/components/PageShell";
 import { PreguntaDiaCards } from "@/components/saberes/PreguntaDiaCards";
@@ -19,7 +20,8 @@ export async function generateMetadata({
   });
 }
 
-export default function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <PageShell title="Una Pregunta al Día" kicker="Recurso" bare>
       <div className="prose-precisar max-w-none space-y-6">

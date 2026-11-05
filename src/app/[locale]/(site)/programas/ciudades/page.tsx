@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import shell from "@/components/programs/ProgramShell.module.css";
 
@@ -38,7 +38,8 @@ const eyebrowStyle = {
   margin: "0 0 1.5rem",
 };
 
-export default async function CiudadesPage() {
+export default async function CiudadesPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("programsCiudades");
   const flexItems = t.raw("flexItems") as FlexItem[];
   const contentItems = t.raw("contentItems") as FlexItem[];

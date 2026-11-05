@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { notFound, redirect } from "next/navigation";
 import { ARTICLES, articlesSortedByDate } from "@/data/articles";
 import { categoryToSlug } from "@/lib/category-slug";
@@ -35,6 +36,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function PrecisandoCategoria({ params }: Props) {
+  setRequestLocale((await params).locale);
   const { locale, slug } = await params;
   if (PRECISANDO_ARTICLES_UNDER_CONSTRUCTION) {
     redirect(`${localePath(locale, "/")}#precisando`);

@@ -4,15 +4,26 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "www.precisar.net" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.precisar.net"
+        }
+      ],
       "destination": "https://precisar.net/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.precisar.net" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.precisar.net"
+        }
+      ],
       "destination": "https://precisar.net/:path*",
       "permanent": true
     }
-  ]
+  ],
+  "ignoreCommand": "if [ \"$VERCEL_GIT_COMMIT_REF\" = \"main\" ]; then exit 1; else exit 0; fi"
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { ParticipaNewsletterForm } from "@/components/newsletter/ParticipaNewsletterForm";
@@ -17,7 +17,8 @@ export async function generateMetadata({
   return pageSeo({ locale, pathname: "/participa", title: t("metaTitle") });
 }
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("participaPage");
 
   return (

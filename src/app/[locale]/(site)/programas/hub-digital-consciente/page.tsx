@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import shell from "@/components/programs/ProgramShell.module.css";
 import HubCylinder from "./HubCylinder";
@@ -19,7 +19,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("programsHub");
 
   return (

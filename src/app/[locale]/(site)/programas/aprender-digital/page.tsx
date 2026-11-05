@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import shell from "@/components/programs/ProgramShell.module.css";
 import page from "./AprenderDigitalPage.module.css";
 import { pageSeo } from "@/lib/seo";
@@ -77,7 +77,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function AprenderDigitalPage() {
+export default async function AprenderDigitalPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("programPages.aprenderDigital");
   const tShared = await getTranslations("programPages.shared");
   const modulos = t.raw("modulos") as CardItem[];

@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { BeneficiosGrid } from "@/components/funcionarios/BeneficiosGrid";
 import { FuncionariosHero } from "@/components/funcionarios/FuncionariosHero";
 import { SesionesSection } from "@/components/funcionarios/SesionesSection";
@@ -9,7 +10,8 @@ export const metadata: Metadata = {
   description: "Formación en educación mediática para la administración pública — Precisar.",
 };
 
-export default function QueHacemosFuncionariosPage() {
+export default async function QueHacemosFuncionariosPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div>
       <FuncionariosHero />

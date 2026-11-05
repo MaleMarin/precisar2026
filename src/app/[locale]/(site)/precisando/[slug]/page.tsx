@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import Image from "next/image";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArticleMarkdown } from "@/components/ArticleMarkdown";
@@ -64,6 +65,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function PrecisandoArticulo({ params }: Props) {
+  setRequestLocale((await params).locale);
   const { locale, slug: raw } = await params;
   if (PRECISANDO_ARTICLES_UNDER_CONSTRUCTION) {
     redirect(`${localePath(locale, "/")}#precisando`);

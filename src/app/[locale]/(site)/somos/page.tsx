@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import { pageSeo } from "@/lib/seo";
 import { SomosReveal } from "./_components/SomosReveal";
@@ -24,7 +24,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function SomosPrecisarPage() {
+export default async function SomosPrecisarPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("somos");
   const intro = t.raw("intro") as string[];
   const howWeWork = t.raw("howWeWork.items") as ListItem[];

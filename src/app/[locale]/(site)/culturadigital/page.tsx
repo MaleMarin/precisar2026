@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
 import { CulturaDigitalTirasClient } from "./CulturaDigitalTirasClient";
 
@@ -18,6 +18,7 @@ export async function generateMetadata({
   });
 }
 
-export default function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return <CulturaDigitalTirasClient />;
 }

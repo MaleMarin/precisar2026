@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { BeneficiosOrg } from "@/components/formacion/BeneficiosOrg";
 import { FormacionHero } from "@/components/formacion/FormacionHero";
 import { ModalidadesRow } from "@/components/formacion/ModalidadesRow";
@@ -82,7 +83,8 @@ const taller02 = {
   ],
 };
 
-export default function QueHacemosFormacionPage() {
+export default async function QueHacemosFormacionPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <div>
       <FormacionHero />

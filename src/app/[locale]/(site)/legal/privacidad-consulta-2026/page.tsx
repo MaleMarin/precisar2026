@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LegalPageTemplate } from "@/components/templates/PageTemplates";
 import {
   renderLegalBlock,
@@ -22,7 +22,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("legalPrivacidadConsulta2026");
   const sections = t.raw("sections") as LegalSection[];
   const footerNotes = t.raw("footerNotes") as { bold: string; text: string }[];

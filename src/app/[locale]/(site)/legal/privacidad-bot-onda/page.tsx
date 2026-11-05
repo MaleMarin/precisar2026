@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LegalPageTemplate } from "@/components/templates/PageTemplates";
 import { renderBotListItem, renderBotPara } from "@/components/legal/LegalStructuredContent";
 import { pageSeo } from "@/lib/seo";
@@ -21,7 +21,8 @@ export async function generateMetadata({
   });
 }
 
-export default async function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const t = await getTranslations("legalPrivacidadBotOnda");
   const siteHost = SITE.url.replace(/^https:\/\//, "");
   const s2WebItems = t.raw("s2WebItems") as ListItem[];

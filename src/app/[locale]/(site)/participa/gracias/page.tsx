@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ThanksTemplate } from "@/components/templates/PageTemplates";
@@ -12,7 +13,8 @@ export async function generateMetadata({
   return pageSeo({ locale, pathname: "/participa/gracias", title: "Gracias" });
 }
 
-export default function Page() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   return (
     <ThanksTemplate title="Gracias" kicker="Participa">
       <p>Muchas gracias por escribirnos. Te respondemos a la brevedad.</p>

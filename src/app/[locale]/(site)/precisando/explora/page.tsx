@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articlesSortedByDate } from "@/data/articles";
@@ -20,7 +21,8 @@ export async function generateMetadata({
   });
 }
 
-export default function PrecisandoExploraPage() {
+export default async function PrecisandoExploraPage({ params }: { params: Promise<{ locale: string }> }){
+  setRequestLocale((await params).locale);
   const posts = articlesSortedByDate();
 
   return (
