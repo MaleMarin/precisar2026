@@ -565,6 +565,15 @@ export function MotionStackPanels({
     },
     { label: tPrograms("stackLinkFuncionarios"), href: "/programas/funcionarios-publicos", multiline: true },
   ];
+  const almaMundiLink: MiniListItem[] = [
+    {
+      label: tPrograms("stackLinkAlmaMundi"),
+      href: EXTERNAL.almamundi,
+      external: true,
+      multiline: true,
+      itemKey: "almamundi",
+    },
+  ];
 
   const saberesLinkLabels = tSaberes.raw("links") as Record<string, string>;
   const saberesLinks = SABERES_NAV_LINKS.filter(
@@ -618,7 +627,12 @@ export function MotionStackPanels({
       headline: tPrograms("stackHeadline"),
       body: tPrograms("body"),
       icon: undefined,
-      child: <MiniList reduceMotion={reduceMotion} glass items={programLinks} />,
+      child: (
+        <div className={styles.programasAsideStack}>
+          <MiniList reduceMotion={reduceMotion} glass items={programLinks} />
+          <MiniList reduceMotion={reduceMotion} glass items={almaMundiLink} />
+        </div>
+      ),
     },
     {
       id: "saberes",

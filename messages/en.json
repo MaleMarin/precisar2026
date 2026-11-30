@@ -16,7 +16,9 @@
     "botOndaBeta": "BETA",
     "botOndaAria": "Open Bot ONDA chat (beta) in a new tab",
     "skipToContent": "Skip to content",
-    "logoHome": "Go to Precisar home"
+    "logoHome": "Go to Precisar home",
+    "almamundi": "AlmaMundi",
+    "almamundiAria": "Open AlmaMundi in a new tab"
   },
   "programBreadcrumbs": {
     "aria": "Breadcrumb",
@@ -127,7 +129,7 @@
     "title": "Programs",
     "stackKicker": "01 · Programs",
     "stackLabel": "Initiatives",
-    "stackHeadline": "Millions are connected. With judgment, many are still missing.",
+    "stackHeadline": "Millions are connected. With judgment, many are still missing",
     "body": "We design tools, content, and training experiences—in person and online—that strengthen critical thinking, digital security, and civic engagement.",
     "cta": "Discover our programs:",
     "tileCta": "Discover the programme",
@@ -136,6 +138,7 @@
     "stackLinkAprender": "Learn Digital: It's Never Too Late — A programme for older adults who want to connect with more safety and autonomy.",
     "stackLinkPensamientoCritico": "Media education for teachers — Tools and resources to help teachers bring critical thinking into the classroom.",
     "stackLinkFuncionarios": "Course for public servants — Practical digital skills training for people who work in government.",
+    "stackLinkAlmaMundi": "AlmaMundi is where your stories don't get lost in the scroll",
     "stackBotOndaLead": "Bot Onda:",
     "stackBotOndaManoName": "Onda en Mano",
     "stackBotOndaManoDesc": "For messages, chains, iffy links, and voice notes. It helps you read signals, understand what’s reliable, and use AI with judgment.",
@@ -169,7 +172,7 @@
   },
   "homeEducacionMediatica": {
     "stackKicker": "05 · MEDIA EDUCATION",
-    "stackHeadline": "Understanding information is also a skill you learn.",
+    "stackHeadline": "Understanding information is also a skill you learn",
     "stackBody": "Four dimensions for reading the digital world\nwith more judgment, more awareness, and more autonomy.",
     "linkComunicacion": "Communication",
     "linkEducacion": "Education",
@@ -180,13 +183,13 @@
   },
   "homePrecisando": {
     "stackKicker": "04 · Precisando",
-    "stackHeadline": "How information circulates—and what effects it produces.",
+    "stackHeadline": "How information circulates—and what effects it produces",
     "stackBody": "Precisando is Precisar’s editorial: articles and debate to read the digital environment with more context, judgment, and depth. Explore recent posts and categories.",
     "stackUnderConstruction": "Under construction. Articles will be published here soon."
   },
   "homeSaberes": {
     "stackKicker": "02 · Saberes",
-    "stackHeadline": "Knowing isn’t hoarding data. It’s knowing what to do with it.",
+    "stackHeadline": "Knowing isn’t hoarding data. It’s knowing what to do with it",
     "stackBody": "Three collections of open resources—to reflect and broaden perspectives.",
     "recursosCta": "Material to download →",
     "links": {
@@ -197,7 +200,7 @@
   },
   "homeBotOnda": {
     "stackKicker": "03 · Bot Onda",
-    "stackHeadline": "Onda doesn’t just answer. It listens, too.",
+    "stackHeadline": "Onda doesn’t just answer. It listens, too",
     "stackBody": "Onda en Mano, Onda Civita, and Onda Profes: three chat spaces to guide you without replacing your judgment.\nService in beta.",
     "ctaOpenChat": "Open the chat →"
   },
@@ -989,7 +992,7 @@
       "metaDescription": "Two workshops: news verification and media literacy in the AI era. Online and in-person formats for teams and communities.",
       "heroEyebrow": "■ DIGITAL CRITICAL THINKING · PROGRAMME 05",
       "heroTitleLine1": "Critical, competent consumers",
-      "heroTitleLine2": "in the digital ecosystem.",
+      "heroTitleLine2": "in the digital ecosystem",
       "heroSub": "Tools to identify, analyse, and verify information circulating in the digital world.",
       "heroStatLabel": "workshops available",
       "statWord": "Critical.",
@@ -1122,7 +1125,7 @@
     "metaTitle": "Conscious Digital Hub",
     "metaDescription": "Portable, interactive digital culture exhibits for squares, libraries, education, corporate settings, and communities.",
     "heroEyebrow": "■ CONSCIOUS DIGITAL HUB · PROGRAM 02",
-    "heroTitle": "Digital culture that travels to where people are.",
+    "heroTitle": "Digital culture that travels to where people are",
     "statSub": "Designed for any space.",
     "body1": "At the Conscious Digital Hub we turn digital culture into tangible experiences. Through interactive, portable exhibits, we explore technology's impact on society, bringing specialised knowledge directly to events, municipalities, and public spaces.",
     "body2": "We don't just display content; we create spaces for dialogue and action. We translate complex concepts — such as disinformation (information integrity), AI, and privacy — into accessible sensory experiences that promote responsible technology use among citizens.",
@@ -1465,7 +1468,7 @@
     "metaTitle": "Media Literacy for Public Officials",
     "metaDescription": "Training for public administration: digital media, verification, institutional communication, and responsible use of social networks.",
     "heroEyebrow": "■ PUBLIC OFFICIALS · PROGRAM 06",
-    "heroTitle": "Media Literacy Training\nfor Public Officials.",
+    "heroTitle": "Media Literacy Training\nfor Public Officials",
     "heroSub": "Training designed specifically for the context of public administration.",
     "statWord": "Risk",
     "statSub": "direct to democracy.",

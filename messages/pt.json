@@ -16,7 +16,9 @@
     "botOndaBeta": "BETA",
     "botOndaAria": "Abrir o chat Bot ONDA (beta) numa nova aba",
     "skipToContent": "Saltar para o conteúdo",
-    "logoHome": "Ir para o início da Precisar"
+    "logoHome": "Ir para o início da Precisar",
+    "almamundi": "AlmaMundi",
+    "almamundiAria": "Abrir o AlmaMundi numa nova aba"
   },
   "programBreadcrumbs": {
     "aria": "Navegação estrutural",
@@ -127,7 +129,7 @@
     "title": "Programas",
     "stackKicker": "01 · Programas",
     "stackLabel": "Iniciativas",
-    "stackHeadline": "Milhões estão conectados. Com critério, ainda faltam muitos.",
+    "stackHeadline": "Milhões estão conectados. Com critério, ainda faltam muitos",
     "body": "Desenhamos ferramentas, conteúdos e experiências formativas — presenciais e digitais — que fortalecem o pensamento crítico, a segurança digital e o compromisso cidadão.",
     "cta": "Conheça os nossos programas:",
     "tileCta": "Conheça a proposta",
@@ -136,6 +138,7 @@
     "stackLinkAprender": "Aprender Digital: Nunca é Tarde — Um programa para pessoas idosas que querem se conectar com mais segurança e autonomia.",
     "stackLinkPensamientoCritico": "Educação midiática para docentes — Ferramentas e recursos para que os docentes levem o pensamento crítico à sala de aula.",
     "stackLinkFuncionarios": "Curso para Servidores Públicos — Formação prática em competências digitais para quem trabalha no Estado.",
+    "stackLinkAlmaMundi": "AlmaMundi é o lugar onde suas histórias não se perdem no scroll",
     "stackBotOndaLead": "Bot Onda:",
     "stackBotOndaManoName": "Onda en Mano",
     "stackBotOndaManoDesc": "Para mensagens, correntes, links duvidosos e áudios. Ajuda a observar sinais, entender o que é fiável e usar IA com critério.",
@@ -169,7 +172,7 @@
   },
   "homeEducacionMediatica": {
     "stackKicker": "05 · EDUCAÇÃO MIDIÁTICA",
-    "stackHeadline": "Compreender a informação também é uma habilidade que se aprende.",
+    "stackHeadline": "Compreender a informação também é uma habilidade que se aprende",
     "stackBody": "Quatro dimensões para ler o mundo digital\ncom mais critério, mais consciência e mais autonomia.",
     "linkComunicacion": "Comunicação",
     "linkEducacion": "Educação",
@@ -180,13 +183,13 @@
   },
   "homePrecisando": {
     "stackKicker": "04 · Precisando",
-    "stackHeadline": "Como circula a informação e que efeitos produz.",
+    "stackHeadline": "Como circula a informação e que efeitos produz",
     "stackBody": "Precisando é a editorial da Precisar: um espaço de artigos e debates para ler o ambiente digital com mais contexto, critério e profundidade. Explora publicações recentes e categorias.",
     "stackUnderConstruction": "Em construção. Em breve publicaremos as notas aqui."
   },
   "homeSaberes": {
     "stackKicker": "02 · Saberes",
-    "stackHeadline": "Saber não é acumular dados. É saber o que fazer com eles.",
+    "stackHeadline": "Saber não é acumular dados. É saber o que fazer com eles",
     "stackBody": "Três coleções de recursos abertos — para refletir e expandir perspectivas.",
     "recursosCta": "Material para baixar →",
     "links": {
@@ -197,7 +200,7 @@
   },
   "homeBotOnda": {
     "stackKicker": "03 · Bot Onda",
-    "stackHeadline": "A Onda não só responde. Também ouve.",
+    "stackHeadline": "A Onda não só responde. Também ouve",
     "stackBody": "Onda en Mano, Onda Civita e Onda Profes: três conversas no chat para te orientar sem substituir o teu juízo.\nServiço em beta.",
     "ctaOpenChat": "Abrir o chat →"
   },
@@ -989,7 +992,7 @@
       "metaDescription": "Duas oficinas: verificação de notícias e alfabetização mediática na era da IA. Modalidades online e presencial para equipas e comunidades.",
       "heroEyebrow": "■ PENSAMENTO CRÍTICO DIGITAL · PROGRAMA 05",
       "heroTitleLine1": "Consumidores críticos e competentes",
-      "heroTitleLine2": "no ecossistema digital.",
+      "heroTitleLine2": "no ecossistema digital",
       "heroSub": "Ferramentas para identificar, analisar e verificar a informação que circula no mundo digital.",
       "heroStatLabel": "oficinas disponíveis",
       "statWord": "Crítico.",
@@ -1122,7 +1125,7 @@
     "metaTitle": "Hub Digital Consciente",
     "metaDescription": "Mostras portáteis e interativas de cultura digital para praças, bibliotecas, educação, empresas e território.",
     "heroEyebrow": "■ HUB DIGITAL CONSCIENTE · PROGRAMA 02",
-    "heroTitle": "Cultura digital que viaja até onde estão as pessoas.",
+    "heroTitle": "Cultura digital que viaja até onde estão as pessoas",
     "statSub": "Concebida para qualquer espaço.",
     "body1": "No Hub Digital Consciente transformamos a cultura digital em experiências tangíveis. Através de mostras interativas e portáteis, exploramos o impacto da tecnologia na nossa sociedade, levando o conhecimento especializado diretamente a eventos, municípios e espaços públicos.",
     "body2": "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação (integridade informativa), a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
@@ -1465,7 +1468,7 @@
     "metaTitle": "Educação Mediática para Funcionários Públicos",
     "metaDescription": "Formação para a administração pública: meios digitais, verificação, comunicação institucional e uso responsável das redes sociais.",
     "heroEyebrow": "■ FUNCIONÁRIOS PÚBLICOS · PROGRAMA 06",
-    "heroTitle": "Capacitação em Educação Mediática\npara Funcionários Públicos.",
+    "heroTitle": "Capacitação em Educação Mediática\npara Funcionários Públicos",
     "heroSub": "Formação concebida especificamente para o contexto da administração pública.",
     "statWord": "Risco",
     "statSub": "direto para a democracia.",

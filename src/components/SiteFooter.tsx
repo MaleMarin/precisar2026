@@ -345,6 +345,17 @@ export function SiteFooter() {
                     <span className={styles.navBotOndaBeta}>{tNav("botOndaBeta")}</span>
                   </a>
                 </li>
+                <li>
+                  <a
+                    href={EXTERNAL.almamundi}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.navLink}
+                    aria-label={tNav("almamundiAria")}
+                  >
+                    {tNav("almamundi")}
+                  </a>
+                </li>
               </ul>
             </nav>
 

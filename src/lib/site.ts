@@ -99,6 +99,7 @@ export function homeHeroHasVideo(): boolean {
 export const EXTERNAL = {
   botOnda: "https://onda.precisar.net/chat",
   botOndaPrivacy: "https://onda.precisar.net/privacidad",
+  almamundi: "https://www.almamundi.org",
   consultaCiudadana: "https://encuesta-informacion.web.app/consulta-2026/",
   /** Redes en pie y enlaces compartidos. */
   xTwitter: "https://x.com/precisar_",
@@ -243,6 +244,7 @@ export const NAV_SECONDARY: NavItem[] = [
     label: "Bot Onda: Onda en Mano, Onda Civita y Onda Profes",
     href: EXTERNAL.botOnda,
   },
+  { label: "AlmaMundi", href: EXTERNAL.almamundi },
   { label: "Aquí No Pasa", href: "/aqui-no-pasa" },
 ];
 
@@ -312,6 +314,7 @@ export const FOOTER_COLUMNS: { title: string; links: NavItem[] }[] = [
         label: "Bot Onda: Onda en Mano, Onda Civita y Onda Profes",
         href: EXTERNAL.botOnda,
       },
+      { label: "AlmaMundi", href: EXTERNAL.almamundi },
     ],
   },
   {
