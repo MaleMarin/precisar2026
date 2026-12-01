@@ -73,6 +73,8 @@ export const FOOTER_MEDIA = {
   logoWordmarkFooter: "/precisar-footer-wordmark.png",
   /** Icono Bot Onda (barra, pie, enlaces al chat). */
   navOndaMark: "/logo-onda-ok.png",
+  /** Wordmark AlmaMundi en blanco, fondo transparente, para la franja del pie. */
+  almamundiWordmark: "/brand/almamundi-wordmark.png",
   /** Fallback / otros usos (`public/3.png`). */
   symbol: "/3.png",
 } as const;

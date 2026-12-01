@@ -345,17 +345,6 @@ export function SiteFooter() {
                     <span className={styles.navBotOndaBeta}>{tNav("botOndaBeta")}</span>
                   </a>
                 </li>
-                <li>
-                  <a
-                    href={EXTERNAL.almamundi}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={styles.navLink}
-                    aria-label={tNav("almamundiAria")}
-                  >
-                    {tNav("almamundi")}
-                  </a>
-                </li>
               </ul>
             </nav>
 
@@ -454,7 +443,32 @@ export function SiteFooter() {
         </div>
       </div>
 
-      {/* 3 · Institucional + legal + Bot Onda integrado */}
+      {/* 3 · Invitación AlmaMundi */}
+      <div className={styles.almaBand}>
+        <div className="prec-container">
+          <a
+            href={EXTERNAL.almamundi}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.almaLink}
+            aria-label={tFooter("almamundiInviteAria")}
+          >
+            <Image
+              src={FOOTER_MEDIA.almamundiWordmark}
+              alt=""
+              width={495}
+              height={92}
+              className={styles.almaMark}
+            />
+            <span className={styles.almaPhrase}>{tFooter("almamundiInvite")}</span>
+            <span className={styles.almaArrow} aria-hidden>
+              →
+            </span>
+          </a>
+        </div>
+      </div>
+
+      {/* 4 · Institucional + legal + Bot Onda integrado */}
       <div className={styles.legal}>
         <div className="prec-container">
           <div className={styles.legalGrid}>
