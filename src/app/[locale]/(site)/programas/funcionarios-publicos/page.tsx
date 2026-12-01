@@ -35,13 +35,9 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <header className={shell.hero} aria-labelledby="fp-hero-title">
         <div className={shell.heroInner}>
           <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
+          {/* Sin salto forzado: con la tipografía de titular, «para» quedaba sola en una línea. */}
           <h1 id="fp-hero-title" className={shell.heroTitle}>
-            {t("heroTitle").split("\n").map((line, i, lines) => (
-              <span key={i}>
-                {line}
-                {i < lines.length - 1 && <br />}
-              </span>
-            ))}
+            {t("heroTitle").replace(/\n/g, " ")}
           </h1>
           <p className={shell.heroSub}>{t("heroSub")}</p>
         </div>

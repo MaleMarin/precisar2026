@@ -122,6 +122,13 @@
   text-wrap: balance;
 }
 
+/* Las líneas del título van en <span>, y una regla global pone DM Sans en todo span:
+   aquí heredan la tipografía del título (Syne), igual que los titulares de las demás sesiones. */
+.heroTitle span {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
 .heroSub {
   margin: 1.25rem 0 0;
   max-width: 40rem;
