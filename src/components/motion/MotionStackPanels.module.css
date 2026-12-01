@@ -1492,16 +1492,8 @@
   transform: translateY(-2px);
 }
 
-/* Programas: Syne, como los titulares de las páginas internas. */
-:global(#programas) .miniLabel {
-  overflow-wrap: break-word;
-  font-family: var(--font-display, system-ui, sans-serif);
-  font-weight: 800;
-  letter-spacing: var(--type-display-tracking, -0.035em);
-  line-height: 1.2;
-}
-
-/* Bot Onda: la misma letra que el párrafo bajo el titular. */
+/* Programas y Bot Onda: la misma letra que el párrafo bajo el titular. */
+:global(#programas) .miniLabel,
 :global(#bot-onda) .miniLabel {
   overflow-wrap: break-word;
   font-family: var(--font-sans-family), sans-serif;
