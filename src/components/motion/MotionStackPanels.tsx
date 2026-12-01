@@ -564,8 +564,6 @@ export function MotionStackPanels({
       multiline: true,
     },
     { label: tPrograms("stackLinkFuncionarios"), href: "/programas/funcionarios-publicos", multiline: true },
-  ];
-  const almaMundiLink: MiniListItem[] = [
     {
       label: tPrograms("stackLinkAlmaMundi"),
       href: EXTERNAL.almamundi,
@@ -627,12 +625,7 @@ export function MotionStackPanels({
       headline: tPrograms("stackHeadline"),
       body: tPrograms("body"),
       icon: undefined,
-      child: (
-        <div className={styles.programasAsideStack}>
-          <MiniList reduceMotion={reduceMotion} glass items={programLinks} />
-          <MiniList reduceMotion={reduceMotion} glass items={almaMundiLink} />
-        </div>
-      ),
+      child: <MiniList reduceMotion={reduceMotion} glass items={programLinks} />,
     },
     {
       id: "saberes",
