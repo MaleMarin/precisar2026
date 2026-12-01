@@ -514,10 +514,6 @@
   opacity: 0.72;
 }
 
-.causeFlamePeriod {
-  color: var(--mist);
-}
-
 .causeCopy {
   display: flex;
   flex-direction: column;

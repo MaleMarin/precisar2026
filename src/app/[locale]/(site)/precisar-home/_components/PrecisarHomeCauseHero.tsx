@@ -104,7 +104,7 @@ function CauseFlameWord({
   return (
     <span ref={wordRef} className={styles.causeFlameRow} aria-hidden="true">
       <span className={styles.causeFlameSizer} aria-hidden="true">
-        {word}.
+        {word}
       </span>
       <span
         key={cycle}
@@ -122,9 +122,6 @@ function CauseFlameWord({
           ) : (
             word
           )}
-        </span>
-        <span className={styles.causeFlamePeriod} aria-hidden="true">
-          .
         </span>
       </span>
     </span>
