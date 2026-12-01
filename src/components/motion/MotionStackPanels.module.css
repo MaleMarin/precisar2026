@@ -1263,9 +1263,12 @@
   border-radius: 2px;
 }
 
-:global(#programas) .miniRow,
-:global(#bot-onda) .miniRow {
+:global(#programas) .miniRow {
   padding: clamp(0.7rem, 1.15vw, 0.95rem) clamp(1.1rem, 1.8vw, 1.4rem);
+}
+
+:global(#bot-onda) .miniRow {
+  padding: clamp(1.35rem, 2.4vw, 1.85rem) clamp(1.2rem, 2vw, 1.5rem);
 }
 
 :global(#educacion-mediatica) .miniListGlass {
@@ -1463,27 +1466,40 @@
 .botOndaHomeCta {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   flex-shrink: 0;
   align-self: flex-start;
-  margin-top: 0.15rem;
-  font-family: var(--font-display, system-ui, sans-serif);
-  font-size: 1.125rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-  color: var(--brand-flame-text);
+  margin-top: 1.15rem;
+  padding: 1rem 1.35rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
   text-decoration: none;
-  transition: opacity 0.2s ease;
+  border: 1px solid var(--brand-flame);
+  border-radius: 5px;
+  color: var(--brand-flame-text);
+  background: #fff;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .botOndaHomeCta:hover {
-  opacity: 0.8;
+  background: color-mix(in oklab, #fff 88%, var(--brand-flame));
+  transform: translateY(-2px);
 }
 
-/* Programas y Bot Onda: misma tipografía de lista que las demás sesiones (DM Sans). */
+/* Misma Syne que los titulares de las páginas internas de programa. */
 :global(#programas) .miniLabel,
 :global(#bot-onda) .miniLabel {
   overflow-wrap: break-word;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-weight: 800;
+  letter-spacing: var(--type-display-tracking, -0.035em);
+  line-height: 1.2;
 }
 
 .stickyPanelScrollable {
