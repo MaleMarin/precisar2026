@@ -141,13 +141,11 @@
     "stackLinkAlmaMundi": "AlmaMundi — Where your stories don't get lost in the scroll",
     "stackBotOndaLead": "Bot Onda:",
     "stackBotOndaManoName": "Onda en Mano",
-    "stackBotOndaManoDesc": "For messages, chains, iffy links, and voice notes. It helps you read signals, understand what’s reliable, and use AI with judgment.",
+    "stackBotOndaManoDesc": "For messages, chains, iffy links, and voice notes. It helps you read signals, understand what’s reliable, and use AI with judgment",
     "stackBotOndaCivitaName": "Onda Civita",
-    "stackBotOndaCivitaDesc": "For making sense of the public sphere: the state, laws, the economy, the environment, and recent history. Clear language, context, and data.",
+    "stackBotOndaCivitaDesc": "For making sense of the public sphere: the state, laws, the economy, the environment, and recent history. Clear language, context, and data",
     "stackBotOndaProfesName": "Onda Profes",
-    "stackBotOndaProfesDesc": "For teachers and education teams: activities, good practice, rubrics, and transparent use of AI in the classroom.",
-    "stackBotOndaEscuchaName": "New feature: community listening",
-    "stackBotOndaEscuchaDesc": "Onda doesn’t just answer. It can also gather questions, experiences, and real signals from people who use the chat, so the team can review them and better understand what’s missing from the explanations.",
+    "stackBotOndaProfesDesc": "For teachers and education teams: activities, good practice, rubrics, and transparent use of AI in the classroom",
     "tiles": {
       "ciudades": {
         "title": "Cities Connected with Purpose",
@@ -200,9 +198,9 @@
   },
   "homeBotOnda": {
     "stackKicker": "03 · Bot Onda",
-    "stackHeadline": "Onda doesn’t just answer. It listens, too",
+    "stackHeadline": "Onda doesn’t just answer\nIt listens, too",
     "stackBody": "Onda en Mano, Onda Civita, and Onda Profes: three chat spaces to guide you without replacing your judgment.\nService in beta.",
-    "ctaOpenChat": "Open the chat →"
+    "ctaOpenChat": "Ask Onda →"
   },
   "mediaticaEjes": {
     "ariaBreadcrumb": "Breadcrumb",

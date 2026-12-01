@@ -141,13 +141,11 @@
     "stackLinkAlmaMundi": "AlmaMundi — O lugar onde suas histórias não se perdem no scroll",
     "stackBotOndaLead": "Bot Onda:",
     "stackBotOndaManoName": "Onda en Mano",
-    "stackBotOndaManoDesc": "Para mensagens, correntes, links duvidosos e áudios. Ajuda a observar sinais, entender o que é fiável e usar IA com critério.",
+    "stackBotOndaManoDesc": "Para mensagens, correntes, links duvidosos e áudios. Ajuda a observar sinais, entender o que é fiável e usar IA com critério",
     "stackBotOndaCivitaName": "Onda Civita",
-    "stackBotOndaCivitaDesc": "Para compreender o mundo público: Estado, leis, economia, ambiente e história recente. Linguagem clara, contexto e dados.",
+    "stackBotOndaCivitaDesc": "Para compreender o mundo público: Estado, leis, economia, ambiente e história recente. Linguagem clara, contexto e dados",
     "stackBotOndaProfesName": "Onda Profes",
-    "stackBotOndaProfesDesc": "Para docentes e equipas educativas: atividades, boas práticas, rúbricas e uso transparente de IA na sala de aula.",
-    "stackBotOndaEscuchaName": "Nova função: escuta comunitária",
-    "stackBotOndaEscuchaDesc": "A Onda não só responde. Também pode recolher dúvidas, experiências e sinais reais de quem usa o chat, para a equipa rever e perceber melhor o que falta explicar.",
+    "stackBotOndaProfesDesc": "Para docentes e equipas educativas: atividades, boas práticas, rúbricas e uso transparente de IA na sala de aula",
     "tiles": {
       "ciudades": {
         "title": "Cidades Conectadas com Sentido",
@@ -200,9 +198,9 @@
   },
   "homeBotOnda": {
     "stackKicker": "03 · Bot Onda",
-    "stackHeadline": "A Onda não só responde. Também ouve",
+    "stackHeadline": "A Onda não só responde\nTambém ouve",
     "stackBody": "Onda en Mano, Onda Civita e Onda Profes: três conversas no chat para te orientar sem substituir o teu juízo.\nServiço em beta.",
-    "ctaOpenChat": "Abrir o chat →"
+    "ctaOpenChat": "Pergunta pra Onda →"
   },
   "mediaticaEjes": {
     "ariaBreadcrumb": "Navegação estrutural",

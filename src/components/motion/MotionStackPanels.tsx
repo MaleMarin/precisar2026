@@ -157,34 +157,45 @@ function HomeSaberesAside({ reduceMotion, items }: { reduceMotion: boolean; item
   );
 }
 
-/** Sesión Bot Onda en portada: tarjeta con las tres ondas y enlace al chat. */
-function HomeBotOndaAside() {
+/** Sesión Bot Onda en portada: tres ondas como filas de Programas + llamada al chat. */
+function HomeBotOndaAside({ reduceMotion }: { reduceMotion: boolean }) {
   const tBot = useTranslations("homeBotOnda");
   const tPrograms = useTranslations("homePrograms");
+  const ondaLine = (name: string, desc: string) => `${name} — ${desc.replace(/\.+$/, "")}`;
+  const items: MiniListItem[] = [
+    {
+      label: ondaLine(tPrograms("stackBotOndaManoName"), tPrograms("stackBotOndaManoDesc")),
+      href: EXTERNAL.botOnda,
+      external: true,
+      multiline: true,
+      itemKey: "onda-mano",
+    },
+    {
+      label: ondaLine(tPrograms("stackBotOndaCivitaName"), tPrograms("stackBotOndaCivitaDesc")),
+      href: EXTERNAL.botOnda,
+      external: true,
+      multiline: true,
+      itemKey: "onda-civita",
+    },
+    {
+      label: ondaLine(tPrograms("stackBotOndaProfesName"), tPrograms("stackBotOndaProfesDesc")),
+      href: EXTERNAL.botOnda,
+      external: true,
+      multiline: true,
+      itemKey: "onda-profes",
+    },
+  ];
 
   return (
     <div className={styles.botOndaHomeAside}>
+      <MiniList reduceMotion={reduceMotion} glass items={items} />
       <a
         href={EXTERNAL.botOnda}
         target="_blank"
         rel="noopener noreferrer"
-        className={styles.botOndaHomeLightBlock}
+        className={styles.botOndaHomeCta}
       >
-        <span className={`${styles.botOndaStack} ${styles.botOndaHomeLightPersonas}`}>
-          <span className={styles.botOndaLine}>
-            <strong>{tPrograms("stackBotOndaManoName")}</strong> — {tPrograms("stackBotOndaManoDesc")}
-          </span>
-          <span className={styles.botOndaLine}>
-            <strong>{tPrograms("stackBotOndaCivitaName")}</strong> — {tPrograms("stackBotOndaCivitaDesc")}
-          </span>
-          <span className={styles.botOndaLine}>
-            <strong>{tPrograms("stackBotOndaProfesName")}</strong> — {tPrograms("stackBotOndaProfesDesc")}
-          </span>
-          <span className={styles.botOndaLine}>
-            <strong>{tPrograms("stackBotOndaEscuchaName")}</strong> — {tPrograms("stackBotOndaEscuchaDesc")}
-          </span>
-        </span>
-        <span className={styles.botOndaHomeLightCta}>{tBot("ctaOpenChat")}</span>
+        {tBot("ctaOpenChat")}
       </a>
     </div>
   );
@@ -645,7 +656,7 @@ export function MotionStackPanels({
       headline: tBotOnda("stackHeadline"),
       body: tBotOnda("stackBody"),
       icon: undefined,
-      child: <HomeBotOndaAside />,
+      child: <HomeBotOndaAside reduceMotion={reduceMotion} />,
     },
     {
       id: "precisando",
