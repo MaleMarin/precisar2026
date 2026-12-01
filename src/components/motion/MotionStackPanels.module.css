@@ -1181,6 +1181,10 @@
   min-height: 0;
 }
 
+:global(#programas) .displayTitle {
+  white-space: pre-line;
+}
+
 :global(#programas) .colAside {
   justify-content: flex-start;
   min-height: 0;
@@ -1228,7 +1232,7 @@
 }
 
 :global(#programas) .programasAsideStack > .miniListGlass:first-child {
-  flex: 1 1 auto;
+  flex: 1 1 0%;
   min-height: 0;
   margin-top: 0;
   overflow-x: hidden;
@@ -1250,7 +1254,11 @@
 :global(#programas) .programasAsideStack > .miniListGlass:last-child {
   flex: 0 0 auto;
   margin-top: 0;
-  overflow: visible;
+  overflow: hidden;
+}
+
+:global(#programas) .miniRow {
+  padding: clamp(0.7rem, 1.15vw, 0.95rem) clamp(1.1rem, 1.8vw, 1.4rem);
 }
 
 :global(#educacion-mediatica) .miniListGlass {
@@ -1496,6 +1504,10 @@
 
 :global(#programas) .miniLabel {
   overflow-wrap: break-word;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-weight: 800;
+  letter-spacing: var(--type-display-tracking, -0.035em);
+  line-height: 1.2;
 }
 
 .stickyPanelScrollable {
