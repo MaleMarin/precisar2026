@@ -122,6 +122,15 @@
   text-wrap: balance;
 }
 
+/* El sitio fuerza DM Sans en todo span; las líneas del título van en span y deben heredar Syne. */
+.heroTitle span {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
 .heroSub {
   margin: 1.25rem 0 0;
   max-width: 40rem;
