@@ -3,7 +3,7 @@
   --cq-royal: var(--brand-flame, #ff4b0b);
   --cq-mint: #53e6d4;
   --cq-soft: #ebebed;
-  --cq-carbon: #0f1417;
+  --cq-carbon: var(--surface-dark, #1a1d26);
 
   --cq-wine: var(--brand-flame, #ff4b0b);
   --cq-indigo: var(--brand-flame, #ff4b0b);
@@ -37,7 +37,7 @@
   flex-direction: column;
   font-family: var(--font-consulta), ui-sans-serif, system-ui, sans-serif;
   color: rgba(255, 255, 255, 0.92);
-  background-color: #0f1417;
+  background-color: var(--surface-dark, #1a1d26);
   background-image:
     radial-gradient(ellipse 120% 80% at 10% -10%, rgba(255, 75, 11, 0.22), transparent 55%),
     radial-gradient(ellipse 90% 70% at 90% 15%, rgba(83, 230, 212, 0.1), transparent 50%),

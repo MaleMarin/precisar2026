@@ -1,5 +1,5 @@
 .hubSection {
-  background: #0a0c12;
+  background: var(--surface-dark, #1a1d26);
   padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4rem);
 }
 

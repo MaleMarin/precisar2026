@@ -27,7 +27,7 @@
 
 .hero {
   border-radius: 16px;
-  background: #1a0706;
+  background: var(--surface-dark, #1a1d26);
   padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem);
   margin-bottom: 1rem;
   border: 1px solid rgba(83, 230, 212, 0.28);

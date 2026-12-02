@@ -1,7 +1,7 @@
 /* Reservado / coherente con paleta consulta viva (carbón + púrpura + mint) */
 .root {
   min-height: 100dvh;
-  background: #0f1417;
+  background: var(--surface-dark, #1a1d26);
   color: rgba(255, 255, 255, 0.92);
   font-family: var(--font-sans-family), system-ui, sans-serif;
 }

@@ -36,7 +36,7 @@ export default async function PrecisandoOpengraphImage({ params }: Props) {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#0a0c12",
+          background: "#1a1d26",
           padding: 72,
         }}
       >

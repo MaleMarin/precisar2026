@@ -36,7 +36,7 @@ export function BeneficiosGrid() {
       </h2>
       <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
         {items.map((it) => (
-          <article key={it.title} className="rounded-lg p-5" style={{ backgroundColor: "#111827" }}>
+          <article key={it.title} className="rounded-lg p-5" style={{ backgroundColor: "#1a1d26" }}>
             <h3 className="text-base font-semibold">{it.title}</h3>
             <p className="mt-2 text-sm leading-relaxed" style={{ color: "#A0A0A0" }}>
               {it.body}

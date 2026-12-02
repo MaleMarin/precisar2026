@@ -86,7 +86,7 @@ export function FormatosGrid() {
       <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
         <FormatCard
           tier="Básico"
-          tierStyle={{ backgroundColor: "#111827", color: "#A0A0A0" }}
+          tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
           title="PIXEL · Para espacios reducidos"
           specs={[
             { label: "Espacio", value: "8–12 m²" },
@@ -120,7 +120,7 @@ export function FormatosGrid() {
         />
         <FormatCard
           tier="Completo"
-          tierStyle={{ backgroundColor: "#111827", color: "#A0A0A0" }}
+          tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
           title="HOLO · Para instalaciones duraderas"
           specs={[
             { label: "Espacio", value: "30–50 m²" },

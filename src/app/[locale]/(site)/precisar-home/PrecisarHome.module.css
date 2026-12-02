@@ -13,7 +13,7 @@
 
 /* Paleta fija Precisar 2026 (imagen de marca) */
 .root {
-  --void: #0a0c12;
+  --void: var(--surface-dark, #1a1d26);
   --navy: #023661;
   --charcoal: #3f3a42;
   --slate: #76828e;
@@ -90,7 +90,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(165deg, var(--navy) 0%, var(--void) 55%, #05060a 100%);
+  background: linear-gradient(165deg, var(--navy) 0%, var(--void) 55%, var(--void) 100%);
   z-index: 0;
   animation: heroPulse 10s ease-in-out infinite;
 }

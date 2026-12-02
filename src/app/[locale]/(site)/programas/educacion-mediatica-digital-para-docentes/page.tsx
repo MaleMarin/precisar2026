@@ -232,7 +232,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
 
       <section
         style={{
-          background: "#0A0C12",
+          background: "#1a1d26",
           padding: "clamp(3rem,6vw,5rem) clamp(2rem,6vw,4rem)",
         }}
       >
@@ -277,7 +277,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             <div
               key={mod.id}
               style={{
-                background: "#0A0C12",
+                background: "#1a1d26",
                 padding: "2rem",
                 display: "grid",
                 gridTemplateColumns: "280px 1fr",

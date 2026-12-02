@@ -145,7 +145,7 @@ export default async function AprenderDigitalPage({ params }: { params: Promise<
         </div>
       </section>
 
-      <section className={page.band} style={{ background: "#0A0C12", ...sectionPad }}>
+      <section className={page.band} style={{ background: "#1a1d26", ...sectionPad }}>
         <div style={{ maxWidth: 720 }}>
           {contextParas.map((text, i) => (
             <p

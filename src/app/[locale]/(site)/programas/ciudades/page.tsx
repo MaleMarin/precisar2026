@@ -196,7 +196,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
 
       <section
         style={{
-          background: "#0A0C12",
+          background: "#1a1d26",
           padding: "clamp(3rem,6vw,5rem) clamp(2rem,6vw,4rem)",
         }}
       >
@@ -221,7 +221,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             <div
               key={taller.id}
               style={{
-                background: "#0A0C12",
+                background: "#1a1d26",
                 padding: "2rem",
               }}
             >

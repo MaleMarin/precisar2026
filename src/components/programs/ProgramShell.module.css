@@ -78,7 +78,7 @@
   align-items: flex-end;
   justify-content: center;
   padding: 80px 48px;
-  background: linear-gradient(135deg, var(--program-hero-from) 0%, #0a0c12 55%, #0a0c12 100%);
+  background: linear-gradient(135deg, var(--program-hero-from) 0%, var(--surface-dark, #1a1d26) 55%, var(--surface-dark, #1a1d26) 100%);
   color: #fff;
   overflow: hidden;
 }
@@ -261,7 +261,7 @@
 
 /* ─── Secciones ritmo oscuro / crema ─── */
 .sectionDark {
-  background: #0a0c12;
+  background: var(--surface-dark, #1a1d26);
   color: #fff;
 }
 

@@ -6,6 +6,8 @@
    Los semánticos siguientes derivan de estos cinco para UI clara sobre fondo claro. */
 :root {
   --brand-void: #0a0c12;
+  /* Fondos oscuros de página: el mismo tono que el footer. El void sigue siendo el color del texto. */
+  --surface-dark: #1a1d26;
   --brand-navy: #023661;
   --brand-charcoal: #3f3a42;
   --brand-slate: #76828e;
@@ -105,7 +107,7 @@ html {
   overflow-x: hidden;
   max-width: 100%;
   /* Oscuro por defecto en el borde del viewport: en home el header ya no deja ver un flash gris/claro. */
-  background-color: var(--brand-void);
+  background-color: var(--surface-dark);
 }
 
 body {

@@ -427,19 +427,22 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
           background: #fff;
           border: 1px solid rgba(10, 12, 18, 0.08);
           min-inline-size: 0;
+          container-type: inline-size;
+          overflow-wrap: break-word;
           max-inline-size: 100%;
           box-sizing: border-box;
         }
         .amiPhaseTitle {
           margin: 0 0 1rem;
-          font-size: clamp(1.35rem, 2vw, 1.75rem);
-          line-height: 1.1;
+          font-size: clamp(0.95rem, 6.4cqi, 1.35rem);
+          line-height: 1.25;
           color: var(--ami-navy);
           min-inline-size: 0;
           max-inline-size: 100%;
+          overflow-wrap: break-word;
+          text-wrap: balance;
         }
         @media (max-width: 400px) {
-          .amiPhaseTitle { font-size: 1.15rem; }
           .agendaAmiFase { padding: 1rem; }
         }
         .agendaAmiFase ul {
@@ -520,11 +523,11 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
       <article
         className={`agendaAmiPage ${shell.page}`}
         data-program="ami-chile"
-        style={{ ["--program-hero-from" as string]: "#0a0c12" }}
+        style={{ ["--program-hero-from" as string]: "#1a1d26" }}
       >
         <header
           className={shell.hero}
-          style={{ background: "#0a0c12", minHeight: "auto", paddingTop: "clamp(7rem, 12vw, 9rem)" }}
+          style={{ background: "#1a1d26", minHeight: "auto", paddingTop: "clamp(7rem, 12vw, 9rem)" }}
         >
           <div className={shell.heroInner}>
             <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
@@ -706,7 +709,7 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
               {t("scenarios2030Title")}
             </h2>
             <div className="agendaAmi2030">
-              <div className="agendaAmi2030Col" style={{ background: "#0a0c12", color: "#f5f2ec" }}>
+              <div className="agendaAmi2030Col" style={{ background: "#1a1d26", color: "#f5f2ec" }}>
                 <h3>{scenarios2030[0].title}</h3>
                 <p className="ami2030Sub">{scenarios2030[0].sub}</p>
                 <ul>

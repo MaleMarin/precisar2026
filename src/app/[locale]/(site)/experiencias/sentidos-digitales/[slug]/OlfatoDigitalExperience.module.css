@@ -165,7 +165,7 @@
   aspect-ratio: 4 / 5;
   border-radius: 22px;
   overflow: hidden;
-  background: #0b0d11;
+  background: var(--surface-dark, #1a1d26);
   box-shadow: 0 22px 64px var(--shadow-strong);
   border: 1px solid rgba(255, 255, 255, 0.22);
 }

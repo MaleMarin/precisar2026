@@ -8,7 +8,7 @@
   --stack-navy: var(--brand-navy, #023661);
   --stack-bg-page: #e9e2d6;
   --stack-bg-light: #efe8dc;
-  --stack-bg-dark: var(--brand-void, #0a0c12);
+  --stack-bg-dark: var(--surface-dark, #1a1d26);
   /* Titular columna izquierda: tokens globales; el ancho lo marca la columna. */
   --stack-panel-title-maxw: 100%;
   --stack-panel-title-size: var(--type-display-size, clamp(1.5rem, 6.8vw, 4.65rem));
@@ -205,9 +205,7 @@
 }
 
 .glowDark {
-  background:
-    radial-gradient(circle at top right, color-mix(in oklab, var(--stack-accent) 25%, transparent), transparent 28%),
-    linear-gradient(to bottom, transparent, color-mix(in oklab, #fff 3%, transparent));
+  background: none;
 }
 
 .glowAccent {

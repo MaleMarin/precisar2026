@@ -47,7 +47,7 @@
 }
 
 .toneVoid {
-  background: var(--brand-void);
+  background: var(--surface-dark, #1a1d26);
 }
 
 .heroGrid {

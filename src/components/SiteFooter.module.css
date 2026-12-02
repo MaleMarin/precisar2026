@@ -1,7 +1,7 @@
 /* Footer precisar.net — estructura editorial: marca + newsletter → nav|contacto → legal */
 
 .footer {
-  --footer-bg: #1a1d26;
+  --footer-bg: var(--surface-dark, #1a1d26);
   --footer-bg-legal: #151821;
   --footer-line: rgba(255, 255, 255, 0.09);
 
@@ -46,7 +46,7 @@
 .brandLogoLink:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: -4px;
-  box-shadow: inset 0 0 0 6px #0a0c12;
+  box-shadow: inset 0 0 0 6px var(--surface-dark, #1a1d26);
 }
 
 .brandLogo {
@@ -663,5 +663,5 @@
 .footer .brandLogoLink:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: -4px;
-  box-shadow: inset 0 0 0 6px #0a0c12;
+  box-shadow: inset 0 0 0 6px var(--surface-dark, #1a1d26);
 }
