@@ -36,7 +36,7 @@ const glassUi = Inter({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#f0f2f6" }, { color: "#0a0c12" }],
+  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#faf8f5" }, { color: "#0a0c12" }],
 };
 
 export const metadata: Metadata = {

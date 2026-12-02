@@ -273,11 +273,5 @@ export function getImmersiveChapters(locale: ImmersiveLocale): ImmersiveChapter[
 }
 
 export function detectInitialLocale(): ImmersiveLocale {
-  if (typeof window === "undefined") return "es";
-  const stored = window.localStorage.getItem("precisar-immersive-locale");
-  if (stored === "en" || stored === "pt" || stored === "es") return stored;
-  const lang = navigator.language.slice(0, 2).toLowerCase();
-  if (lang === "en") return "en";
-  if (lang === "pt") return "pt";
   return "es";
 }

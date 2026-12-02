@@ -67,7 +67,7 @@
   font-weight: 700;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: var(--sheet-kicker, rgba(96, 69, 244, 0.78));
+  color: var(--sheet-kicker, rgba(255, 75, 11, 0.78));
 }
 
 .title {
@@ -75,7 +75,7 @@
   font-size: clamp(1.05rem, 2.8vw, 1.22rem);
   font-weight: 700;
   letter-spacing: -0.035em;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .body {
@@ -91,7 +91,7 @@
   line-height: 1.5;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .emphasisSm {
@@ -99,7 +99,7 @@
   font-size: 0.84375rem;
   line-height: 1.45;
   font-weight: 600;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .tagRow {
@@ -116,16 +116,16 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #ffffff;
+  color: var(--brand-on-flame, #070a12);
 }
 
 .tagBlue {
-  background: linear-gradient(135deg, #6045f4 0%, #4b35c4 52%, #53e6d4 100%);
-  box-shadow: 0 6px 16px rgba(96, 69, 244, 0.28);
+  background: var(--brand-flame, #ff4b0b);
+  box-shadow: 0 6px 16px rgba(255, 75, 11, 0.28);
 }
 
 .tagCoral {
-  background: linear-gradient(135deg, #53e6d4, #6045f4);
+  background: var(--brand-flame, #ff4b0b);
   box-shadow: 0 6px 16px rgba(83, 230, 212, 0.22);
 }
 
@@ -134,7 +134,7 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(96, 69, 244, 0.14) 20%,
+    rgba(255, 75, 11, 0.14) 20%,
     rgba(83, 230, 212, 0.1) 80%,
     transparent 100%
   );

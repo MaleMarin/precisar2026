@@ -8,8 +8,6 @@ import {
   CHAPTER_IDS,
   detectInitialLocale,
   getImmersiveChapters,
-  IMMERSIVE_LOCALE_LABEL,
-  IMMERSIVE_LOCALES,
   immersiveCopy,
   type ImmersiveChapter,
   type ImmersiveCopy,
@@ -175,30 +173,6 @@ function MagneticButton({
   );
 }
 
-function LanguageSwitcher() {
-  const { locale, setLocale } = useImmersiveLocale();
-  return (
-    <div
-      className="flex gap-0.5 border-l border-white/25 pl-3 md:pl-4"
-      role="group"
-      aria-label="Language"
-    >
-      {IMMERSIVE_LOCALES.map((loc) => (
-        <button
-          key={loc}
-          type="button"
-          onClick={() => setLocale(loc)}
-          className={`min-w-[1.75rem] px-1 py-0.5 text-[10px] tracking-[0.2em] transition md:text-[11px] ${
-            locale === loc ? "text-white" : "text-white/45 hover:text-white/85"
-          }`}
-        >
-          {IMMERSIVE_LOCALE_LABEL[loc]}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 function Header() {
   const { copy } = useImmersiveLocale();
   return (
@@ -215,7 +189,6 @@ function Header() {
               decoding="async"
             />
           </Link>
-          <LanguageSwitcher />
         </div>
         <div className="pointer-events-auto flex flex-wrap items-center justify-end gap-x-6 gap-y-2 text-[10px] uppercase tracking-[0.28em] text-white/82 md:gap-x-8 md:text-[11px] md:tracking-[0.32em]">
           <Link href="/#programas" className="hidden sm:inline">

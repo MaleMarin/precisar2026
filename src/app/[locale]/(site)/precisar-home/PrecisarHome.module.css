@@ -506,11 +506,11 @@
 }
 
 .causeTitleVisual .causeFlameWord {
-  color: #ff4a10;
+  color: var(--brand-flame);
 }
 
 .causeScrambleDud {
-  color: color-mix(in oklab, #ff4a10 58%, #f2f5f8);
+  color: color-mix(in oklab, var(--brand-flame) 58%, #f2f5f8);
   opacity: 0.72;
 }
 

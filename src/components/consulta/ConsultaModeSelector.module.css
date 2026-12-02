@@ -39,7 +39,7 @@
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.12;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .lead {
@@ -84,7 +84,7 @@
 }
 
 .modeChoice:focus-visible {
-  outline: 2px solid #6045f4;
+  outline: 2px solid var(--brand-flame, #ff4b0b);
   outline-offset: 3px;
 }
 
@@ -102,9 +102,9 @@
 }
 
 .modeChoice[data-selected="true"] .modeCardBody {
-  border: 2px solid #6045f4;
+  border: 2px solid var(--brand-flame, #ff4b0b);
   box-shadow:
-    0 0 0 4px rgba(96, 69, 244, 0.12),
+    0 0 0 4px rgba(255, 75, 11, 0.12),
     0 12px 24px rgba(0, 0, 0, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
@@ -114,7 +114,7 @@
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: -0.03em;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .meta {
@@ -156,8 +156,8 @@
   cursor: pointer;
   font: inherit;
   text-align: center;
-  min-height: 56px;
-  border-radius: 999px;
+  min-height: 44px;
+  border-radius: 4px;
   transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
 }
 
@@ -171,7 +171,7 @@
 }
 
 .continueBtn:focus-visible {
-  outline: 2px solid #6045f4;
+  outline: 2px solid var(--brand-flame, #ff4b0b);
   outline-offset: 3px;
 }
 
@@ -181,13 +181,12 @@
   align-items: center;
   justify-content: center;
   gap: 0.3rem;
-  padding: 1rem 1.35rem 1.1rem;
-  border-radius: 999px;
-  color: #ffffff;
-  background: linear-gradient(135deg, #6045f4 0%, #4b35c4 52%, #53e6d4 100%);
-  box-shadow:
-    0 10px 30px rgba(96, 69, 244, 0.38),
-    0 4px 10px rgba(0, 0, 0, 0.12);
+  min-height: 44px;
+  padding: 0.85rem 1.35rem;
+  border-radius: 4px;
+  color: var(--brand-on-flame, #070a12);
+  background: var(--brand-flame, #ff4b0b);
+  box-shadow: none;
 }
 
 .continueBtn:disabled .continueSolidInner {
@@ -245,7 +244,7 @@
 :global([data-consulta-page][data-live-map="true"]) .modeChoice[data-selected="true"] .modeCardBody {
   border: 2px solid rgba(83, 230, 212, 0.5);
   box-shadow:
-    0 0 0 3px rgba(96, 69, 244, 0.14),
+    0 0 0 3px rgba(255, 75, 11, 0.14),
     0 12px 28px rgba(0, 0, 0, 0.42),
     inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }

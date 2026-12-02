@@ -1,17 +1,17 @@
 .consultaRoot {
   /* Paleta consulta: Royal Purple, Neon Mint, Soft Gray, Carbon Black */
-  --cq-royal: #6045f4;
+  --cq-royal: var(--brand-flame, #ff4b0b);
   --cq-mint: #53e6d4;
   --cq-soft: #ebebed;
   --cq-carbon: #0f1417;
 
-  --cq-wine: #6045f4;
-  --cq-indigo: #53e6d4;
-  --cq-rust: #53e6d4;
-  --cq-mock-blue: #6045f4;
-  --cq-mock-coral: #53e6d4;
-  --cq-focus-ring: #6045f4;
-  --cq-selected: #6045f4;
+  --cq-wine: var(--brand-flame, #ff4b0b);
+  --cq-indigo: var(--brand-flame, #ff4b0b);
+  --cq-rust: var(--brand-flame-text, #a63d1e);
+  --cq-mock-blue: var(--brand-flame, #ff4b0b);
+  --cq-mock-coral: var(--brand-flame-text, #a63d1e);
+  --cq-focus-ring: var(--brand-flame, #ff4b0b);
+  --cq-selected: var(--brand-flame, #ff4b0b);
 
   --cq-ink-on-light: #0f1417;
   --cq-ink-on-light-muted: rgba(15, 20, 23, 0.62);
@@ -27,9 +27,9 @@
   --cq-blur-btn: 14px;
   --cq-blur-btn-2: 12px;
 
-  --sheet-heading: #6045f4;
+  --sheet-heading: var(--brand-flame-text, #a63d1e);
   --sheet-body: rgba(15, 20, 23, 0.88);
-  --sheet-kicker: rgba(96, 69, 244, 0.78);
+  --sheet-kicker: var(--brand-flame-text, #a63d1e);
   --sheet-muted: rgba(15, 20, 23, 0.55);
 
   min-height: 100vh;
@@ -39,9 +39,9 @@
   color: rgba(255, 255, 255, 0.92);
   background-color: #0f1417;
   background-image:
-    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(96, 69, 244, 0.22), transparent 55%),
+    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(255, 75, 11, 0.22), transparent 55%),
     radial-gradient(ellipse 90% 70% at 90% 15%, rgba(83, 230, 212, 0.1), transparent 50%),
-    radial-gradient(ellipse 100% 60% at 50% 100%, rgba(96, 69, 244, 0.08), transparent 55%),
+    radial-gradient(ellipse 100% 60% at 50% 100%, rgba(255, 75, 11, 0.08), transparent 55%),
     linear-gradient(165deg, #0f1417 0%, #121a22 35%, #0f1417 70%, #0c1014 100%);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
@@ -227,7 +227,7 @@
 .consultaRoot[data-live-map="true"]::before {
   opacity: 0.45;
   background:
-    radial-gradient(ellipse 100% 80% at 50% -20%, rgba(96, 69, 244, 0.18), transparent 55%),
+    radial-gradient(ellipse 100% 80% at 50% -20%, rgba(255, 75, 11, 0.18), transparent 55%),
     radial-gradient(ellipse 80% 60% at 100% 60%, rgba(15, 20, 23, 0.35), transparent 45%),
     radial-gradient(ellipse 70% 50% at 50% 0%, rgba(83, 230, 212, 0.08), transparent 65%);
 }
@@ -256,8 +256,8 @@
  */
 .consultaRoot[data-live-map="true"] #consulta-flujo {
   color: #0f1417;
-  --sheet-heading: #6045f4;
+  --sheet-heading: var(--brand-flame-text, #a63d1e);
   --sheet-body: rgba(15, 20, 23, 0.9);
-  --sheet-kicker: rgba(96, 69, 244, 0.85);
+  --sheet-kicker: rgba(255, 75, 11, 0.85);
   --sheet-muted: rgba(15, 20, 23, 0.58);
 }

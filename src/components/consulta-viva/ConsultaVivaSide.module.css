@@ -1,6 +1,6 @@
 .panel {
   border-radius: 12px;
-  border: 1px solid rgba(96, 69, 244, 0.16);
+  border: 1px solid rgba(255, 75, 11, 0.16);
   background: #ffffff;
   padding: 1.1rem 1.2rem;
   box-shadow: 0 8px 28px rgba(15, 20, 23, 0.08);
@@ -11,7 +11,7 @@
   font-size: 0.65rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(96, 69, 244, 0.85);
+  color: rgba(255, 75, 11, 0.85);
 }
 
 .title {
@@ -19,7 +19,7 @@
   font-size: 1.35rem;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
   line-height: 1.2;
 }
 
@@ -51,7 +51,7 @@
 
 .row {
   border-radius: 10px;
-  border: 1px solid rgba(96, 69, 244, 0.12);
+  border: 1px solid rgba(255, 75, 11, 0.12);
   background: rgba(235, 235, 237, 0.85);
   padding: 0.65rem 0.85rem;
 }
@@ -81,7 +81,7 @@
 
 .insightItem {
   border-radius: 10px;
-  border: 1px solid rgba(96, 69, 244, 0.12);
+  border: 1px solid rgba(255, 75, 11, 0.12);
   background: rgba(235, 235, 237, 0.85);
   padding: 0.65rem 0.85rem;
   font-size: 0.875rem;
@@ -91,7 +91,7 @@
 
 .activityItem {
   border-radius: 8px;
-  border: 1px solid rgba(96, 69, 244, 0.1);
+  border: 1px solid rgba(255, 75, 11, 0.1);
   background: #fafafb;
   padding: 0.5rem 0.75rem;
   font-size: 0.8125rem;

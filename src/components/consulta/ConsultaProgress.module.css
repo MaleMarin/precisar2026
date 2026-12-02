@@ -43,7 +43,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   font-variant-numeric: tabular-nums;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .remaining {
@@ -73,22 +73,22 @@
 }
 
 .segmentDoneBlue {
-  background: linear-gradient(90deg, #6045f4, #53e6d4);
+  background: linear-gradient(90deg, var(--brand-flame, #ff4b0b), #53e6d4);
   box-shadow: none;
 }
 
 .segmentDoneCoral {
-  background: linear-gradient(90deg, #53e6d4, #6045f4);
+  background: linear-gradient(90deg, #53e6d4, var(--brand-flame, #ff4b0b));
   box-shadow: none;
 }
 
 .segmentCurrentBlue {
-  background: linear-gradient(90deg, #6045f4, #53e6d4);
+  background: linear-gradient(90deg, var(--brand-flame, #ff4b0b), #53e6d4);
   box-shadow: none;
 }
 
 .segmentCurrentCoral {
-  background: linear-gradient(90deg, #53e6d4, #6045f4);
+  background: linear-gradient(90deg, #53e6d4, var(--brand-flame, #ff4b0b));
   box-shadow: none;
 }
 
@@ -105,7 +105,7 @@
 .fill {
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #6045f4, #7c5ff7 40%, #53e6d4);
+  background: var(--brand-flame, #ff4b0b);
   box-shadow: none;
   transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }

@@ -39,16 +39,16 @@ test.describe("locale routing", () => {
     expect(new URL(final.url()).pathname.replace(/\/+$/, "") || "/").toBe("/somos");
   });
 
-  test("/en/somos stays English", async ({ request }) => {
+  test("/en/somos redirects to Spanish", async ({ request }) => {
     const res = await request.get("/en/somos", { maxRedirects: 0 });
-    expect(res.status()).toBe(200);
-    expect(new URL(res.url()).pathname.replace(/\/+$/, "") || "/").toBe("/en/somos");
+    expect(res.status()).toBe(308);
+    expect(locationPath(res.headers().location)).toBe("/somos");
   });
 
-  test("/pt/somos stays Portuguese", async ({ request }) => {
+  test("/pt/somos redirects to Spanish", async ({ request }) => {
     const res = await request.get("/pt/somos", { maxRedirects: 0 });
-    expect(res.status()).toBe(200);
-    expect(new URL(res.url()).pathname.replace(/\/+$/, "") || "/").toBe("/pt/somos");
+    expect(res.status()).toBe(308);
+    expect(locationPath(res.headers().location)).toBe("/somos");
   });
 
   test("legacy URLs go to the modern path in one hop", async ({ request }) => {

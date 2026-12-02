@@ -14,11 +14,11 @@
  * fuerza --sheet-heading claro (#e8f0ff) y el panel del wizard a veces sigue blanco → texto invisible.
  */
 .stepHead .eyebrow {
-  color: rgba(96, 69, 244, 0.88);
+  color: rgba(255, 75, 11, 0.88);
 }
 
 .stepHead .prompt {
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
 }
 
 .stepHead .helper {
@@ -56,7 +56,7 @@
   letter-spacing: 0.28em;
   text-transform: uppercase;
   /* No usar vars del contentSheet (mapa vivo las pone claras) → texto invisible sobre panel blanco */
-  color: rgba(96, 69, 244, 0.88);
+  color: rgba(255, 75, 11, 0.88);
 }
 
 .prompt {
@@ -65,7 +65,7 @@
   font-weight: 700;
   letter-spacing: -0.042em;
   line-height: 1.18;
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
 }
 
 .helper {
@@ -100,11 +100,11 @@
  * a veces el orden de hojas deja la pregunta ilegible en producción.
  */
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .stepHead .eyebrow {
-  color: rgba(96, 69, 244, 0.9) !important;
+  color: rgba(255, 75, 11, 0.9) !important;
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .stepHead .prompt {
-  color: #6045f4 !important;
+  color: var(--brand-flame-text, #a63d1e) !important;
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .stepHead .helper {
@@ -150,7 +150,7 @@
 }
 
 .optionBtn:focus-visible {
-  outline: 2px solid #6045f4;
+  outline: 2px solid var(--brand-flame, #ff4b0b);
   outline-offset: 3px;
 }
 
@@ -169,9 +169,9 @@
 }
 
 .optionBtn[data-selected="true"] .optionLightCard {
-  border: 2px solid #6045f4;
+  border: 2px solid var(--brand-flame, #ff4b0b);
   box-shadow:
-    0 0 0 4px rgba(96, 69, 244, 0.12),
+    0 0 0 4px rgba(255, 75, 11, 0.12),
     0 12px 24px rgba(0, 0, 0, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
@@ -189,7 +189,7 @@
   margin-top: clamp(1rem, 2.5vw, 1.35rem);
   padding: 0.9rem 1rem 1rem;
   border-radius: 16px;
-  border: 1px solid rgba(96, 69, 244, 0.22);
+  border: 1px solid rgba(255, 75, 11, 0.22);
   background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
 }
@@ -220,14 +220,14 @@
 }
 
 .privacyLink {
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .privacyLink:hover {
-  color: #4b35c4;
+  color: var(--brand-on-flame, #070a12);
 }
 
 .navChrome {
@@ -286,7 +286,7 @@
 }
 
 .navGhost:focus-visible {
-  outline: 2px solid var(--cq-focus-ring, #6045f4);
+  outline: 2px solid var(--cq-focus-ring, var(--brand-flame, #ff4b0b));
   outline-offset: 2px;
 }
 
@@ -315,17 +315,17 @@
 }
 
 .navPrimarySolidInner {
-  border-radius: 999px;
-  padding: 0.95rem 1.5rem;
-  font-size: 0.625rem;
-  font-weight: 800;
-  letter-spacing: 0.2em;
+  border-radius: 4px;
+  min-height: 44px;
+  padding: 0.85rem 1.35rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #ffffff;
-  background: linear-gradient(135deg, #6045f4 0%, #4b35c4 52%, #53e6d4 100%);
-  box-shadow:
-    0 10px 30px rgba(96, 69, 244, 0.38),
-    0 4px 10px rgba(0, 0, 0, 0.12);
+  color: var(--brand-on-flame, #070a12);
+  background: var(--brand-flame, #ff4b0b);
+  box-shadow: none;
 }
 
 .navPrimaryLabel {
@@ -347,7 +347,7 @@
   color: var(--cq-ink-on-light, #0f1417);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(235, 235, 237, 0.95));
   border-radius: 12px;
-  border: 1px solid rgba(96, 69, 244, 0.14);
+  border: 1px solid rgba(255, 75, 11, 0.14);
   box-shadow: 0 4px 14px rgba(15, 20, 23, 0.08);
 }
 
@@ -371,7 +371,7 @@
   color: var(--cq-ink-on-light, #0f1417);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(235, 235, 237, 0.96));
   border-radius: 14px;
-  border: 1px solid rgba(96, 69, 244, 0.14);
+  border: 1px solid rgba(255, 75, 11, 0.14);
   box-shadow: 0 6px 20px rgba(15, 20, 23, 0.08);
 }
 
@@ -419,9 +419,9 @@
 }
 
 .textAreaWrap:focus-within .textAreaInner {
-  border-color: rgba(96, 69, 244, 0.45);
+  border-color: rgba(255, 75, 11, 0.45);
   box-shadow:
-    0 0 0 4px rgba(96, 69, 244, 0.1),
+    0 0 0 4px rgba(255, 75, 11, 0.1),
     0 12px 24px rgba(0, 0, 0, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
@@ -445,9 +445,9 @@
   #consulta-flujo
   .optionBtn[data-selected="true"]
   .optionLightCard {
-  border: 2px solid #6045f4;
+  border: 2px solid var(--brand-flame, #ff4b0b);
   box-shadow:
-    0 0 0 4px rgba(96, 69, 244, 0.12),
+    0 0 0 4px rgba(255, 75, 11, 0.12),
     0 12px 24px rgba(0, 0, 0, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }

@@ -49,7 +49,7 @@
   font-weight: 700;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: var(--sheet-kicker, rgba(96, 69, 244, 0.8));
+  color: var(--sheet-kicker, rgba(255, 75, 11, 0.8));
 }
 
 .heading {
@@ -58,7 +58,7 @@
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.2;
-  color: var(--sheet-heading, #6045f4);
+  color: var(--sheet-heading, var(--brand-flame, #ff4b0b));
 }
 
 .text {
@@ -99,9 +99,9 @@
   justify-content: center;
   font-size: 0.59375rem;
   font-weight: 800;
-  color: #ffffff;
-  background: linear-gradient(135deg, #6045f4, #53e6d4);
-  box-shadow: 0 4px 12px rgba(96, 69, 244, 0.35);
+  color: var(--brand-on-flame, #070a12);
+  background: var(--brand-flame, #ff4b0b);
+  box-shadow: 0 4px 12px rgba(255, 75, 11, 0.35);
 }
 
 .stepCopy {
@@ -129,11 +129,11 @@
 
 /* Dentro del flujo el panel suele ser claro: mantener tinta oscura (no heredar tema del contentSheet). */
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .kicker {
-  color: rgba(96, 69, 244, 0.85);
+  color: rgba(255, 75, 11, 0.85);
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .heading {
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .text {

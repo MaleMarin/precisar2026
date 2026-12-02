@@ -154,6 +154,12 @@ export function middleware(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
   if (pathname.includes(".")) return NextResponse.next();
 
+  const retiredLocale = firstPathSegment(pathname)?.toLowerCase();
+  if (retiredLocale === "en" || retiredLocale === "pt") {
+    const rest = pathname.split("/").filter(Boolean).slice(1).join("/");
+    return publicRedirect(request, rest ? `/${rest}` : "/", 308);
+  }
+
   const head = firstPathSegment(pathname);
   if (head && SKIP_LOCALE_PREFIX_SEGMENTS.has(head)) {
     if (isWwwHost(request)) return publicRedirect(request, pathname, 308);

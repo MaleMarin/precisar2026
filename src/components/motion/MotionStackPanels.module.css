@@ -109,7 +109,7 @@
 
 .stickyPanelAccent {
   background: var(--stack-accent);
-  color: #fff;
+  color: var(--brand-on-flame);
 }
 
 .stickyPanelAccent .kickerOnAccent {
@@ -137,14 +137,14 @@
   box-shadow: -4px 0 0 0 var(--brand-on-flame);
 }
 
-/* Sesiones naranjas (Saberes y Participa): todos los textos en blanco (Ana, 1 dic 2026). */
+/* Sesiones naranjas: texto negro. El blanco sobre #ff4b0b queda en 3,35:1. */
 [id="saberes"] .stickyPanelAccent .kickerOnAccent,
 [id="saberes"] .stickyPanelAccent .titleRow,
 [id="saberes"] .stickyPanelAccent .bodyOnAccent,
 [id="saberes"] .stickyPanelAccent .miniLabelDark,
 [id="participa"] .stickyPanelAccent .kickerOnAccent,
 [id="participa"] .stickyPanelAccent .bodyOnAccent {
-  color: #fff;
+  color: var(--brand-on-flame);
 }
 
 [id="saberes"] .stickyPanelAccent .titleRow {
@@ -153,16 +153,16 @@
 
 [id="saberes"] .stickyPanelAccent .kickerSquareOnAccent,
 [id="participa"] .stickyPanelAccent .kickerSquareOnAccent {
-  background: #fff;
+  background: var(--brand-on-flame);
 }
 
 [id="saberes"] .stickyPanelAccent .miniRowDark.miniRowMotion:hover {
-  box-shadow: -4px 0 0 0 #fff;
+  box-shadow: -4px 0 0 0 var(--brand-on-flame);
 }
 
 [id="saberes"] .stickyPanelAccent .recursosBtn {
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.7);
+  color: var(--brand-on-flame);
+  border-color: var(--brand-on-flame);
 }
 
 .stickyPanelNavy {
@@ -414,7 +414,7 @@
 }
 
 .bodyOnAccent {
-  color: rgba(255, 255, 255, 0.88);
+  color: var(--brand-on-flame);
 }
 
 .recorridoBridge {
@@ -472,15 +472,16 @@
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  padding: 1rem 1.25rem;
+  min-height: 44px;
+  padding: 0.85rem 1.35rem;
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
   border: 1px solid currentColor;
-  border-radius: 5px;
+  border-radius: 4px;
   cursor: pointer;
   box-shadow: none;
   transition:
@@ -1119,7 +1120,7 @@
 
 .participaEmphasis {
   font-weight: 500;
-  color: #fff;
+  color: var(--brand-on-flame);
 }
 
 .panelSection:not(:last-child) .stickyPanel {

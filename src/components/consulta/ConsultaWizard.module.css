@@ -13,7 +13,7 @@
   font-size: clamp(1.12rem, 2.6vw, 1.28rem);
   font-weight: 700;
   letter-spacing: -0.03em;
-  color: #6045f4;
+  color: var(--brand-flame-text, #a63d1e);
 }
 
 .completeText {
@@ -42,7 +42,7 @@
 }
 
 .restartBtn:focus-visible {
-  outline: 2px solid #6045f4;
+  outline: 2px solid var(--brand-flame, #ff4b0b);
   outline-offset: 4px;
 }
 

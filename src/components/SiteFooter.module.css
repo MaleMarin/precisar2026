@@ -179,9 +179,10 @@
   justify-content: center;
   min-height: 44px;
   border: none;
-  border-radius: 0;
+  border-radius: 4px;
   background: #d4d2cd;
   padding: 0.85rem 1.35rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -388,10 +389,11 @@
   justify-content: center;
   min-height: 44px;
   border: 1px solid var(--brand-flame);
-  border-radius: 999px;
+  border-radius: 4px;
   background: transparent;
-  padding: 0.65rem 1.75rem;
-  font-size: 0.6875rem;
+  padding: 0.65rem 1.35rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;

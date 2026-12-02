@@ -1,16 +1,16 @@
 /* Paleta alineada con /consulta: Royal Purple, Neon Mint, Soft Gray, Carbon Black */
 .root {
-  --cv-royal: #6045f4;
+  --cv-royal: var(--brand-flame, #ff4b0b);
   --cv-mint: #53e6d4;
   --cv-soft: #ebebed;
   --cv-carbon: #0f1417;
-  --cv-deep: #6045f4;
-  --cv-mid: #53e6d4;
-  --cv-accent: #6045f4;
+  --cv-deep: var(--brand-flame-text, #a63d1e);
+  --cv-mid: var(--brand-flame, #ff4b0b);
+  --cv-accent: var(--brand-flame, #ff4b0b);
   --cv-ink: rgba(15, 20, 23, 0.92);
   --cv-ink-muted: rgba(15, 20, 23, 0.58);
   --cv-surface: #ebebed;
-  --cv-border: rgba(96, 69, 244, 0.2);
+  --cv-border: rgba(255, 75, 11, 0.2);
   --cv-map-ocean: #ebebed;
 
   min-height: 100dvh;
@@ -27,7 +27,7 @@
 
 .hero {
   border-radius: 16px;
-  background: linear-gradient(145deg, #0f1417 0%, #6045f4 42%, #3d2ba8 78%, #53e6d4 100%);
+  background: #1a0706;
   padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem);
   margin-bottom: 1rem;
   border: 1px solid rgba(83, 230, 212, 0.28);
@@ -78,12 +78,12 @@
   color: var(--cv-deep);
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: rgba(96, 69, 244, 0.35);
+  text-decoration-color: rgba(255, 75, 11, 0.35);
   text-underline-offset: 0.15em;
 }
 
 .inlineLink:hover {
-  color: #4b35c4;
+  color: var(--brand-on-flame, #070a12);
   text-decoration-color: rgba(83, 230, 212, 0.45);
 }
 
@@ -141,15 +141,15 @@
 }
 
 .layerTab:hover {
-  border-color: rgba(96, 69, 244, 0.4);
+  border-color: rgba(255, 75, 11, 0.4);
   color: var(--cv-carbon);
 }
 
 .layerTabActive {
-  background: var(--cv-deep);
-  border-color: var(--cv-deep);
-  color: #fff;
-  box-shadow: 0 6px 20px rgba(96, 69, 244, 0.28);
+  background: var(--brand-flame, #ff4b0b);
+  border-color: var(--brand-flame, #ff4b0b);
+  color: var(--brand-on-flame, #070a12);
+  box-shadow: 0 6px 20px rgba(255, 75, 11, 0.28);
 }
 
 .layerTab:focus-visible {

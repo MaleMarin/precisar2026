@@ -175,7 +175,7 @@ export function SiteHeader() {
     "relative z-10 px-0.5 py-2 transition-colors duration-300 md:px-1",
     navOnHero || navHomeGlass
       ? "text-white/85 hover:text-white"
-      : "text-[var(--muted)] hover:text-[var(--fg)]",
+      : "text-[var(--text-secondary)] hover:text-[var(--fg)]",
   ].join(" ");
 
   const barClass =
@@ -236,6 +236,7 @@ export function SiteHeader() {
               ))}
             </nav>
             <div className={styles.navBarAside}>
+              {routing.locales.length > 1 ? (
               <div
                 className={`${styles.navLocaleGroup} ${onDarkNav ? styles.navLocaleGroupOnDark : ""}`}
                 role="group"
@@ -260,6 +261,7 @@ export function SiteHeader() {
                   </Fragment>
                 ))}
               </div>
+              ) : null}
               <a
                 href={EXTERNAL.botOnda}
                 target="_blank"
@@ -370,6 +372,7 @@ export function SiteHeader() {
                   </span>
                 </Link>
               ))}
+              {routing.locales.length > 1 ? (
               <div className="mt-6 border-t border-[var(--border)] pt-6">
                 <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[var(--muted)]">{tLang("switch")}</p>
                 <div className="mt-3 flex flex-wrap gap-2">
@@ -391,6 +394,7 @@ export function SiteHeader() {
                   ))}
                 </div>
               </div>
+              ) : null}
               <a
                 href={EXTERNAL.botOnda}
                 target="_blank"

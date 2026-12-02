@@ -6,7 +6,7 @@ import { useConsultaFlow } from "@/components/consulta/ConsultaFlowContext";
 
 const BLOCKS = [
   { n: "01", title: "Cómo te informas",          bg: "#ffffff", fg: "#0A0C12" },
-  { n: "02", title: "Confianza e información",    bg: "#F74603", fg: "#ffffff" },
+  { n: "02", title: "Confianza e información",    bg: "#ff4b0b", fg: "#070a12" },
   { n: "03", title: "Cómo procesas lo que llega", bg: "#DD0200", fg: "#ffffff" },
   { n: "04", title: "Tu contexto",                bg: "#1A0706", fg: "#ffffff" },
 ] as const;
@@ -28,7 +28,7 @@ export function ConsultaStackedLayout() {
         [data-consulta-stacked] #consulta-flujo [class*="prompt"] { color: #0a0c12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="eyebrow"] { color: rgba(10,12,18,0.5) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="helper"] { color: rgba(10,12,18,0.72) !important; }
-        [data-consulta-stacked] #consulta-flujo [class*="navPrimarySolidInner"] { background: #0a0c12 !important; }
+        [data-consulta-stacked] #consulta-flujo [class*="navPrimarySolidInner"] { background: #ff4b0b !important; color: #070a12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="fill"] { background: linear-gradient(90deg,#1A0706,#DD0200) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="segmentDone"],[data-consulta-stacked] #consulta-flujo [class*="segmentCurrent"] { background: #0a0c12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="navLightDock"] { background: rgba(255,255,255,0.96) !important; border: 1px solid rgba(0,0,0,0.06) !important; }
@@ -77,7 +77,7 @@ export function ConsultaStackedLayout() {
 
         {isIntro && (
           <div style={{ display: "flex", flexDirection: "column" as const, gap: "1.5rem", flex: 1, minWidth: 0, maxWidth: "100%" }}>
-            <p style={{ margin: 0, fontSize: 10, fontWeight: 700, letterSpacing: "0.25em", textTransform: "uppercase" as const, color: "rgba(247,70,3,0.85)" }}>
+            <p style={{ margin: 0, fontSize: 13, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase" as const, color: "#ff4b0b" }}>
               Precisar · Consulta ciudadana 2026
             </p>
             <div
@@ -94,9 +94,9 @@ export function ConsultaStackedLayout() {
                   margin: 0,
                   maxWidth: "100%",
                   minWidth: 0,
-                  fontSize: "clamp(1.8rem, 6.5vw + 0.4rem, 5.5rem)",
+                  fontSize: "clamp(1.8rem, 4vw, 3.25rem)",
                   fontWeight: 800,
-                  lineHeight: 0.93,
+                  lineHeight: 1.08,
                   letterSpacing: "-0.045em",
                   color: "#ffffff",
                   overflowWrap: "break-word",
@@ -108,7 +108,7 @@ export function ConsultaStackedLayout() {
               <p
                 style={{
                   margin: 0,
-                  fontSize: "clamp(1.38rem, 3.4vw, 1.95rem)",
+                  fontSize: "var(--copy-size)",
                   lineHeight: 1.55,
                   color: "rgba(255,255,255,0.88)",
                   maxWidth: "36rem",
@@ -121,7 +121,7 @@ export function ConsultaStackedLayout() {
             </div>
             <div style={{ marginTop: "auto", display: "flex", flexDirection: "column" as const, gap: "0.75rem", alignItems: "flex-start" }}>
               <ConsultaStartButton />
-              <a href="/legal/privacidad-consulta-2026" style={{ fontSize: 10, color: "rgba(255,255,255,0.25)", textDecoration: "none", letterSpacing: "0.08em", textTransform: "uppercase" as const }}>
+              <a href="/legal/privacidad-consulta-2026" style={{ fontSize: 13, color: "rgba(255,255,255,0.82)", textDecoration: "underline", textUnderlineOffset: 3, letterSpacing: "0.08em", textTransform: "uppercase" as const }}>
                 Política de privacidad →
               </a>
             </div>

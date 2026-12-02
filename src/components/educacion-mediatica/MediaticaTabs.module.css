@@ -7,7 +7,7 @@
   --mediatica-accent-text: var(--mediatica-accent);
   --mediatica-on-accent: #fff;
   --mediatica-bar: var(--brand-slate);
-  background: var(--bg, #f0f2f6);
+  background: var(--bg, #faf8f5);
   padding: clamp(3rem, 7vw, 5rem) clamp(1.25rem, 4vw, 2.75rem) clamp(4rem, 10vw, 6rem);
 }
 
@@ -119,8 +119,8 @@
 .tabBodyText {
   margin: 0;
   font-family: var(--font-sans-family), system-ui, sans-serif;
-  font-size: 1.1875rem;
-  line-height: 1.65;
+  font-size: var(--copy-size);
+  line-height: 1.55;
   color: var(--brand-charcoal, #3f3a42);
 }
 
