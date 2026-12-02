@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageSeo } from "@/lib/seo";
+import { PDFS } from "@/lib/site";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import shell from "@/components/programs/ProgramShell.module.css";
 
@@ -80,38 +81,84 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
         }
         .agendaAmiStatGrid {
           display: grid;
-          gap: clamp(1.5rem, 3vw, 2.5rem);
+          gap: clamp(1.75rem, 3vw, 2.5rem) clamp(1.25rem, 2vw, 2rem);
           grid-template-columns: minmax(0, 1fr);
           min-inline-size: 0;
           max-inline-size: 100%;
+          align-items: start;
         }
-        @media (min-width: 500px) {
+        @media (max-width: 639px) {
+          .agendaAmiPage .amiStatNum { white-space: normal; }
+        }
+        @media (min-width: 640px) {
           .agendaAmiStatGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
-        @media (min-width: 900px) {
+        @media (min-width: 1180px) {
           .agendaAmiStatGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
         }
-        .amiStatNum {
-          margin: 0;
-          font-size: clamp(2.25rem, 4.5vw, 3.25rem);
-          line-height: 1.02;
-          color: var(--ami-cream);
+        .amiStat {
+          display: flex;
+          flex-direction: column;
+          gap: 0.85rem;
           min-inline-size: 0;
           max-inline-size: 100%;
         }
-        .amiStatLabel {
-          margin: 0.5rem 0 0;
+        .agendaAmiPage .amiStatNum {
+          margin: 0;
+          font-family: var(--font-display), system-ui, sans-serif;
+          font-size: clamp(2rem, 3vw, 2.75rem);
+          font-weight: 800;
+          line-height: 1.2;
+          letter-spacing: -0.03em;
+          color: var(--ami-cream);
+          min-inline-size: 0;
+          max-inline-size: 100%;
+          white-space: nowrap;
+        }
+        .agendaAmiPage .amiStatUnit {
+          font-family: inherit;
+          font-size: 0.62em;
+          font-weight: 700;
+          letter-spacing: -0.02em;
+          line-height: 1;
+        }
+        .agendaAmiPage .amiStatLabel {
+          margin: 0;
+          font-family: var(--font-sans-family), system-ui, sans-serif;
           font-size: 0.8125rem;
           font-weight: 600;
-          letter-spacing: 0.12em;
+          letter-spacing: 0.06em;
+          line-height: 1.35;
           text-transform: uppercase;
-          color: rgba(245, 242, 236, 0.85);
+          color: rgba(245, 242, 236, 0.92);
         }
-        .amiStatDetail {
-          margin: 0.35rem 0 0;
+        .agendaAmiPage .amiStatDetail {
+          margin: -0.35rem 0 0;
+          font-family: var(--font-sans-family), system-ui, sans-serif;
           font-size: 0.9375rem;
           line-height: 1.45;
-          color: rgba(245, 242, 236, 0.72);
+          color: rgba(245, 242, 236, 0.78);
+        }
+        .agendaAmiDownload {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 1.75rem;
+          min-height: 44px;
+          padding: 0.85rem 1.35rem;
+          border-radius: 4px;
+          background: var(--brand-flame);
+          color: var(--brand-on-flame);
+          font-family: var(--font-mono, ui-monospace, monospace);
+          font-size: 0.8125rem;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          text-decoration: none;
+        }
+        .agendaAmiDownload:hover {
+          background: var(--brand-on-flame);
+          color: var(--brand-flame);
         }
         .agendaAmiTwoCol {
           display: grid;
@@ -475,13 +522,19 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
         data-program="ami-chile"
         style={{ ["--program-hero-from" as string]: "#0a0c12" }}
       >
-        <header className={shell.hero} style={{ background: "#0a0c12" }}>
+        <header
+          className={shell.hero}
+          style={{ background: "#0a0c12", minHeight: "auto", paddingTop: "clamp(7rem, 12vw, 9rem)" }}
+        >
           <div className={shell.heroInner}>
             <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
             <h1 className={shell.heroTitle} style={{ color: "#f5f2ec" }}>
               {t("heroTitle")}
             </h1>
             <p className="agendaAmiHeroSub">{t("heroSub")}</p>
+            <a className="agendaAmiDownload" href={PDFS.propuestaPoliticaAlfabetizacion} download="Agenda-AMI-Chile-Precisar.pdf">
+              {t("downloadCta")}
+            </a>
           </div>
         </header>
 
@@ -495,13 +548,20 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
               {t("statsHeading")}
             </h2>
             <div className="agendaAmiStatGrid">
-              {stats.map((stat) => (
-                <div key={stat.label}>
-                  <p className="amiStatNum">{stat.num}</p>
-                  <p className="amiStatLabel">{stat.label}</p>
-                  <p className="amiStatDetail">{stat.detail}</p>
-                </div>
-              ))}
+              {stats.map((stat) => {
+                const [head, ...rest] = stat.num.split(" ");
+                const unit = rest.join(" ");
+                return (
+                  <div key={stat.label} className="amiStat">
+                    <p className="amiStatNum">
+                      {head}
+                      {unit ? <span className="amiStatUnit"> {unit}</span> : null}
+                    </p>
+                    <p className="amiStatLabel">{stat.label}</p>
+                    <p className="amiStatDetail">{stat.detail}</p>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
