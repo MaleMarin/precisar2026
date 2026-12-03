@@ -672,7 +672,14 @@ export function MotionStackPanels({
       body: tPrecisando("stackBody"),
       icon: undefined,
       child: (
-        <MiniList dark glass glassExtraMargin reduceMotion={reduceMotion} items={precisandoLinks} />
+        <div className={styles.precisandoAside}>
+          <MiniList dark glass glassExtraMargin reduceMotion={reduceMotion} items={precisandoLinks} />
+          {PRECISANDO_ARTICLES_UNDER_CONSTRUCTION ? null : (
+            <Link href="/precisando/explora" className={styles.precisandoAllBtn}>
+              {tPrecisando("seeAll")}
+            </Link>
+          )}
+        </div>
       ),
     },
     {

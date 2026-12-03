@@ -1,5 +1,6 @@
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { ArticleMarkdown } from "@/components/ArticleMarkdown";
 import { ArticleJsonLd } from "@/components/precisando/ArticleJsonLd";
@@ -84,6 +85,7 @@ export default async function PrecisandoArticulo({ params }: Props) {
     permanentRedirect(localePath(locale, `/precisando/${encodeURI(post.slug)}`));
   }
 
+  const tPrecisando = await getTranslations("homePrecisando");
   const md = loadArticleMarkdown(post.slug);
   const canonical = absoluteLocaleUrl(locale, `/precisando/${post.slug}`);
   const schemaImage = post.socialImage ?? "/opengraph-image";
@@ -149,6 +151,12 @@ export default async function PrecisandoArticulo({ params }: Props) {
         <p className="mt-1 font-[family-name:var(--font-display)] text-lg font-medium text-[var(--fg)]">
           Equipo Precisar
         </p>
+        <Link
+          href="/precisando/explora"
+          className="mt-8 inline-flex items-center font-[family-name:var(--font-display)] text-lg font-medium text-[var(--brand-flame-text)] underline decoration-1 underline-offset-4 transition-opacity hover:opacity-85"
+        >
+          {tPrecisando("seeAll")}
+        </Link>
       </div>
     </ArticleTemplate>
   );
