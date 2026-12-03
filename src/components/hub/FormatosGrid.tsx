@@ -89,10 +89,10 @@ export function FormatosGrid() {
           tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
           title="PIXEL · Para espacios reducidos"
           specs={[
-            { label: "Espacio", value: "8–12 m²" },
-            { label: "Instalación", value: "45–60 min" },
-            { label: "Duración", value: "1–3 días" },
-            { label: "Audiencia", value: "50–100 / día" },
+            { label: "Espacio", value: "8 a 12 m²" },
+            { label: "Instalación", value: "45 a 60 min" },
+            { label: "Duración", value: "1 a 3 días" },
+            { label: "Audiencia", value: "50 a 100 / día" },
           ]}
           includes={[
             "2 carteles temáticos",
@@ -106,10 +106,10 @@ export function FormatosGrid() {
           tierStyle={{ backgroundColor: "var(--brand-flame)", color: "var(--brand-on-flame)" }}
           title="VECTOR · Para eventos medianos"
           specs={[
-            { label: "Espacio", value: "15–25 m²" },
-            { label: "Instalación", value: "2–3 horas" },
-            { label: "Duración", value: "3 días – 2 semanas" },
-            { label: "Audiencia", value: "100–300 / día" },
+            { label: "Espacio", value: "15 a 25 m²" },
+            { label: "Instalación", value: "2 a 3 horas" },
+            { label: "Duración", value: "3 días a 2 semanas" },
+            { label: "Audiencia", value: "100 a 300 / día" },
           ]}
           includes={[
             "3 carteles: algoritmos, desinformación (integridad informativa), bots",
@@ -123,10 +123,10 @@ export function FormatosGrid() {
           tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
           title="HOLO · Para instalaciones duraderas"
           specs={[
-            { label: "Espacio", value: "30–50 m²" },
-            { label: "Instalación", value: "4–6 horas" },
-            { label: "Duración", value: "2 semanas – permanente" },
-            { label: "Audiencia", value: "200–500 / día" },
+            { label: "Espacio", value: "30 a 50 m²" },
+            { label: "Instalación", value: "4 a 6 horas" },
+            { label: "Duración", value: "2 semanas a permanente" },
+            { label: "Audiencia", value: "200 a 500 / día" },
           ]}
           includes={[
             "6 carteles visuales frontales y laterales",

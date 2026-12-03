@@ -106,7 +106,7 @@ const STRIPS_BASE: Omit<CulturaDigitalStrip, "palette">[] = [
     slug: "bots-redes-falsas",
     h1: "Bots y redes falsas",
     subhead: "Opiniones que parecen humanas… pero no lo son.",
-    body: "No todo lo que ves en redes sociales proviene de personas reales. Muchas opiniones, comentarios o tendencias pueden ser impulsadas por bots —programas automáticos— o cuentas falsas que buscan manipular la conversación pública o viralizar ciertos temas. Esto puede afectar lo que crees que es popular o relevante.",
+    body: "No todo lo que ves en redes sociales proviene de personas reales. Muchas opiniones, comentarios o tendencias pueden ser impulsadas por bots, programas automáticos o cuentas falsas que buscan manipular la conversación pública o viralizar ciertos temas. Esto puede afectar lo que crees que es popular o relevante.",
     left_title: "Pregunta para reflexionar:",
     left_bullets: ["¿Te has cruzado con perfiles o mensajes sospechosos en redes sociales?"],
     right_title: "¿Qué puedes hacer?",
@@ -429,7 +429,7 @@ const STRIPS_BASE: Omit<CulturaDigitalStrip, "palette">[] = [
     slug: "diversidad-opinion",
     h1: "Diversidad de opinión",
     subhead: "Habitar la diferencia sin violencia.",
-    body: "Internet reúne a personas con ideas, culturas y experiencias diversas. Aceptar y respetar la diferencia —incluso cuando no estamos de acuerdo— enriquece la convivencia digital y ayuda a construir comunidades más justas y democráticas.",
+    body: "Internet reúne a personas con ideas, culturas y experiencias diversas. Aceptar y respetar la diferencia, incluso cuando no estamos de acuerdo, enriquece la convivencia digital y ayuda a construir comunidades más justas y democráticas.",
     left_title: "Pregunta para reflexionar:",
     left_bullets: [
       "¿Has dialogado con alguien que piensa muy distinto a ti en redes? ¿Cómo fue esa experiencia?",

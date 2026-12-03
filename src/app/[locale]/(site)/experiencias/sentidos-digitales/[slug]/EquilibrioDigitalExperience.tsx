@@ -230,11 +230,11 @@ export function EquilibrioDigitalExperience() {
         <section className={`${styles.card} ${styles.section}`} id="analisis">
           <h2 className={styles.h2}>Análisis de Resultados: ¿Hacia Dónde se Inclina tu Balanza?</h2>
           <p className={styles.bodyText}>
-            <strong>Mayoría A y B — Oportunidad de mejora:</strong> La tecnología podría estar ocupando un rol
+            <strong>Mayoría A y B: oportunidad de mejora.</strong> La tecnología podría estar ocupando un rol
             protagónico. Toca recalibrar y recuperar el control.
           </p>
           <p className={`${styles.bodyText} ${styles.marginTop14}`}>
-            <strong>Mayoría C y D — ¡Vas muy bien!:</strong> Mantienes una relación saludable entre tu vida
+            <strong>Mayoría C y D: ¡vas muy bien!</strong> Mantienes una relación saludable entre tu vida
             conectada y tu vida real. ¡Sigue así!
           </p>
         </section>
@@ -248,7 +248,7 @@ export function EquilibrioDigitalExperience() {
                 <div>
                   <strong>Misión “Crea tus Santuarios Libres de Tecnología”</strong>
                   <br />
-                  Elige al menos 3 espacios en casa y 2–3 momentos del día (comidas, primera hora, última hora)
+                  Elige al menos 3 espacios en casa y 2 a 3 momentos del día (comidas, primera hora, última hora)
                   y decláralos zonas libres de tecnología.
                 </div>
               </div>

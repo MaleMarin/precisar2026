@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Funcionarios públicos",
-  description: "Formación en educación mediática para la administración pública — Precisar.",
+  description: "Formación en educación mediática para la administración pública: Precisar.",
 };
 
 export default async function QueHacemosFuncionariosPage({ params }: { params: Promise<{ locale: string }> }){

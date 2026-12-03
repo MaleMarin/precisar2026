@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Aprender Digital",
-  description: "Programa para adultos y mayores — autonomía y criterio digital con Precisar.",
+  description: "Programa para adultos y mayores: autonomía y criterio digital con Precisar.",
 };
 
 export default async function QueHacemosAprenderPage({ params }: { params: Promise<{ locale: string }> }){

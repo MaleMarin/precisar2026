@@ -6,7 +6,7 @@ Este giro estratégico redefine el sentido y propósito, manteniendo intacta nue
 
 Vivimos en la era de la sobrecarga informativa. Cada día se generan aproximadamente **463 exabytes** de datos en todo el mundo, según estimaciones del Foro Económico Mundial.
 
-Para ponerlo en contexto, es una cantidad de información imposible de asimilar en una vida humana: se ha calculado que a una persona le tomaría unos **26 millones de años** verlo todo. Dado que es inviable consumir todo ese contenido diario, dependemos de que algoritmos —como los de redes sociales, buscadores y plataformas— filtren y prioricen la información por nosotros. El desafío, entonces, es entender **cómo funcionan esos filtros** y qué criterios utilizan para mostrarnos ciertos contenidos y ocultar otros. Existe una creciente demanda por comprender cómo los algoritmos filtran y presentan la información, ya que solo así podremos navegar con criterio propio la avalancha de datos que enfrentamos a diario.
+Para ponerlo en contexto, es una cantidad de información imposible de asimilar en una vida humana: se ha calculado que a una persona le tomaría unos **26 millones de años** verlo todo. Dado que es inviable consumir todo ese contenido diario, dependemos de que algoritmos, como los de redes sociales, buscadores y plataformas, filtren y prioricen la información por nosotros. El desafío, entonces, es entender **cómo funcionan esos filtros** y qué criterios utilizan para mostrarnos ciertos contenidos y ocultar otros. Existe una creciente demanda por comprender cómo los algoritmos filtran y presentan la información, ya que solo así podremos navegar con criterio propio la avalancha de datos que enfrentamos a diario.
 
 ## Brechas de comprensión lectora y habilidades digitales en Chile
 
@@ -28,21 +28,21 @@ La alfabetización mediática del siglo XXI debe abarcar estas dimensiones: ente
 
 Frente a este escenario, Precisar asume el rol de **traductor y guía** en el caos informativo actual. ¿Qué significa esto? Que toma ese flujo infinito de información que nos abruma a diario y lo convierte en **experiencias educativas interactivas** diseñadas para empoderar a las personas en el mundo digital.
 
-En Precisar desarrollamos herramientas, contenidos y actividades formativas que muestran cómo se produce y circula la información, y cómo las plataformas digitales la priorizan o visibilizan. El objetivo es **desmitificar** esos procesos: que el usuario común pueda ver qué hay detrás de una noticia viral, de un resultado destacado en Google o de una tendencia en redes sociales. Al hacer visible lo invisible —los criterios y mecanismos de la era digital— se busca que cada persona adquiera habilidades para acceder, analizar, crear y participar con confianza en la esfera digital.
+En Precisar desarrollamos herramientas, contenidos y actividades formativas que muestran cómo se produce y circula la información, y cómo las plataformas digitales la priorizan o visibilizan. El objetivo es **desmitificar** esos procesos: que el usuario común pueda ver qué hay detrás de una noticia viral, de un resultado destacado en Google o de una tendencia en redes sociales. Al hacer visible lo invisible, los criterios y mecanismos de la era digital, se busca que cada persona adquiera habilidades para acceder, analizar, crear y participar con confianza en la esfera digital.
 
 En términos de alfabetización mediática digital, se trata de cultivar las competencias clave: **acceder** a información de manera eficaz, **analizar** y evaluar críticamente su contenido, **crear** y compartir contenidos propios de forma responsable, y **participar** activamente en la vida cívica digital. Estas habilidades permiten a la ciudadanía pasar de ser un consumidor pasivo de información a un **actor informado y crítico** en el entorno digital.
 
-Precisar, con sus programas y recursos, promueve justamente ese salto cualitativo. En lugar de quedar abrumados o manipulados por la avalancha informativa, las personas aprenden a navegarla con criterio, convirtiéndose en ciudadanos digitales seguros, conscientes y comprometidos. En definitiva, la misión de Precisar es proveer las herramientas educativas para que la tecnología y la información trabajen **a favor** de las personas —ampliando sus oportunidades y derechos, y no en su contra. Al fomentar la alfabetización mediática digital como la habilidad esencial del siglo XXI, Precisar contribuye a construir una sociedad más resiliente, informada y participativa en plena era de la información infinita.
+Precisar, con sus programas y recursos, promueve justamente ese salto cualitativo. En lugar de quedar abrumados o manipulados por la avalancha informativa, las personas aprenden a navegarla con criterio, convirtiéndose en ciudadanos digitales seguros, conscientes y comprometidos. En definitiva, la misión de Precisar es proveer las herramientas educativas para que la tecnología y la información trabajen **a favor** de las personas, ampliando sus oportunidades y derechos, y no en su contra. Al fomentar la alfabetización mediática digital como la habilidad esencial del siglo XXI, Precisar contribuye a construir una sociedad más resiliente, informada y participativa en plena era de la información infinita.
 
 ## Fuentes
 
 - Foro Económico Mundial  
 - reasonwhy.es  
-- Subtel / Cadem — Encuesta Acceso y Uso de Internet 2024 (latercera.com)  
-- OCDE — Evaluación de competencias de adultos (2022–2023) (biobiochile.cl)  
-- Centro de Estudios de Telecomunicaciones de América Latina (cet.la) — MWC 2025 (elmostrador.cl)  
-- Precisar — educación mediática (precisar.net)  
+- Subtel / Cadem: Encuesta Acceso y Uso de Internet 2024 (latercera.com) 
+- OCDE: Evaluación de competencias de adultos (2022 a 2023) (biobiochile.cl) 
+- Centro de Estudios de Telecomunicaciones de América Latina (cet.la): MWC 2025 (elmostrador.cl) 
+- Precisar: educación mediática (precisar.net) 
 - Myojung Chung (2025), *Esfera Comunicacional* (esferacomunicacional.ar)  
 - Orquídea Comunicación (2025) (orquideacomunicacio.com)  
-- Vladimir Cortés (Article 19) — Alfabetización digital (*Americas Dialogue*)  
+- Vladimir Cortés (Article 19): Alfabetización digital (*Americas Dialogue*) 
 - Entrevistas y material de referencia citado en la versión editorial original.

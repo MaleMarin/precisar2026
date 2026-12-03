@@ -14,6 +14,6 @@ Si bien las autoridades médicas aún no reconocen formalmente el consumo proble
 
 ## Intervención y relevancia
 
-Los investigadores señalan que la colaboración con las grandes plataformas tecnológicas —como **Meta** o **Google**— podría ser clave para diseñar estrategias que identifiquen a usuarios con este perfil de uso problemático. Así, sería posible ajustar los algoritmos y ofrecer experiencias digitales que disminuyan la exposición y el impacto de la desinformación (integridad informativa), por ejemplo, mediante opciones personalizadas para usuarios en tratamiento.
+Los investigadores señalan que la colaboración con las grandes plataformas tecnológicas, como **Meta** o **Google**, podría ser clave para diseñar estrategias que identifiquen a usuarios con este perfil de uso problemático. Así, sería posible ajustar los algoritmos y ofrecer experiencias digitales que disminuyan la exposición y el impacto de la desinformación (integridad informativa), por ejemplo, mediante opciones personalizadas para usuarios en tratamiento.
 
 Este estudio es pionero en su enfoque, pues no solo examina la relación entre consumo de redes y desinformación (integridad informativa), sino que también aporta evidencias sobre cómo la adicción conductual influye en los comportamientos digitales. Su relevancia radica en ofrecer una base para intervenciones dirigidas a reducir la propagación de *fake news* en un entorno cada vez más marcado por la dependencia tecnológica.

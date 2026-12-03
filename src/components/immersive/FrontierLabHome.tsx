@@ -32,7 +32,7 @@ const H_SLIDES = [
   {
     n: "01",
     title: "Ritmo",
-    body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit — el scroll aquí no libera, conduce.",
+    body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit: el scroll aquí no libera, conduce.",
   },
   {
     n: "02",
@@ -209,7 +209,7 @@ export function FrontierLabHome() {
             </h1>
             <p className={styles.heroLead}>
               Una pieza pensada como galería: tipografía serif, luz cálida, escultura digital suave y
-              scroll coreografiado. Nada de ruido innecesario — solo presencia, ritmo y detalle.
+              scroll coreografiado. Nada de ruido innecesario: solo presencia, ritmo y detalle.
             </p>
             <div className={styles.ctaRow}>
               <a href="#a-galeria" className={styles.ctaPrimary}>

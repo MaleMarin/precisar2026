@@ -18,7 +18,7 @@ export const PREGUNTAS_VIDA_DIGITAL: PreguntaTarjeta[] = [
   {
     pregunta: "¿Compartiste algo hoy sin verificarlo antes?",
     reflexion:
-      "Compartir es un gesto editorial mínimo: amplifica. Pausar un minuto —fuente, fecha, tono emocional— es cuidar a quienes nos leen.",
+      "Compartir es un gesto editorial mínimo: amplifica. Pausar un minuto, y mirar la fuente, la fecha y el tono emocional, es cuidar a quienes nos leen.",
   },
   {
     pregunta: "¿Hay una app que uses más de lo que quisieras?",
@@ -118,7 +118,7 @@ export const PREGUNTAS_VIDA_DIGITAL: PreguntaTarjeta[] = [
   {
     pregunta: "¿Qué harías si te hackearan una cuenta?",
     reflexion:
-      "Tener un plan simple —cerrar sesiones, avisar contactos, revisar correo de recuperación— reduce el daño. Pensarlo antes es más barato que lamentarlo después.",
+      "Tener un plan simple, como cerrar sesiones, avisar a los contactos y revisar el correo de recuperación, reduce el daño. Pensarlo antes es más barato que lamentarlo después.",
   },
   {
     pregunta: "¿Le has explicado a alguien mayor cómo usar una app?",
@@ -153,6 +153,6 @@ export const PREGUNTAS_VIDA_DIGITAL: PreguntaTarjeta[] = [
   {
     pregunta: "¿Qué quieres que diga internet de ti en 10 años?",
     reflexion:
-      "La reputación se construye con constancia. Lo que publicamos hoy —y lo que elegimos no publicar— cuenta la historia que otros leerán mañana.",
+      "La reputación se construye con constancia. Lo que publicamos hoy, y lo que elegimos no publicar, cuenta la historia que otros leerán mañana.",
   },
 ];

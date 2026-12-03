@@ -56,7 +56,7 @@ export const SENTIDOS_CONTENT: SentidoContent[] = [
     body: [
       "El equilibrio digital conecta cuerpo y mente con el uso de dispositivos: postura, sueño, pausas y la relación entre vida presencial y vida en pantalla.",
       "Es el sentido que nos recuerda que la ciudadanía digital sostenible no es estar siempre conectado, sino conectarse con intención.",
-      "Pequeñas rutinas —apagar avisos, caminar sin teléfono, acordar reglas en el hogar— restauran el equilibrio cuando el entorno nos empuja al exceso.",
+      "Pequeñas rutinas, como apagar avisos, caminar sin teléfono y acordar reglas en el hogar, restauran el equilibrio cuando el entorno nos empuja al exceso.",
     ],
   },
   {

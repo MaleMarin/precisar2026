@@ -4,7 +4,7 @@ Desde Santiago hasta Dubrovnik: cómo Precisar aporta una estrategia diferenciad
 
 
 
-El 27 de octubre de 2025, en conmemoración del Día Mundial de las Ciudades y la Semana Mundial de la AMI, ciudades piloto de cuatro continentes —incluyendo Jambi (Indonesia), Dubrovnik (Croacia), Al Rayyan (Qatar), Ramallah (Palestina), y Johannesburgo (Sudáfrica), entre otras— participaron en el evento internacional organizado en colaboración con la UNESCO bajo el lema "Ciudades MIL: Conectando comunidades a través de la información y la cultura". Esta iniciativa busca empoderar a los ciudadanos con herramientas de pensamiento crítico y comunicación ética, integrando la alfabetización mediática, la preservación cultural y la innovación digital en las políticas urbanas, en línea con los Objetivos de Desarrollo Sostenible de las Naciones Unidas, para construir sociedades más resilientes, informadas e inclusivas.
+El 27 de octubre de 2025, en conmemoración del Día Mundial de las Ciudades y la Semana Mundial de la AMI, ciudades piloto de cuatro continentes, incluyendo Jambi (Indonesia), Dubrovnik (Croacia), Al Rayyan (Qatar), Ramallah (Palestina), y Johannesburgo (Sudáfrica), entre otras, participaron en el evento internacional organizado en colaboración con la UNESCO bajo el lema "Ciudades MIL: Conectando comunidades a través de la información y la cultura". Esta iniciativa busca empoderar a los ciudadanos con herramientas de pensamiento crítico y comunicación ética, integrando la alfabetización mediática, la preservación cultural y la innovación digital en las políticas urbanas, en línea con los Objetivos de Desarrollo Sostenible de las Naciones Unidas, para construir sociedades más resilientes, informadas e inclusivas.
 
 
 
@@ -18,7 +18,7 @@ Alton Grizzle, representante de UNESCO y arquitecto de la iniciativa MIL Cities,
 
 
 
-Grizzle explicó que 3.9 mil millones de personas viven actualmente en ciudades, y se proyecta que 2.5 mil millones más se sumen para 2050, alcanzando el 70% de la población mundial. En este contexto, UNESCO MIL Cities busca crear "ciudades de luz" —fuertes, innovadoras, de verdad, libertad, paz, confianza y amor— donde la AMI se integre creativamente en espacios físicos y virtuales.
+Grizzle explicó que 3.9 mil millones de personas viven actualmente en ciudades, y se proyecta que 2.5 mil millones más se sumen para 2050, alcanzando el 70% de la población mundial. En este contexto, UNESCO MIL Cities busca crear "ciudades de luz", fuertes, innovadoras, de verdad, libertad, paz, confianza y amor, donde la AMI se integre creativamente en espacios físicos y virtuales.
 
 
 

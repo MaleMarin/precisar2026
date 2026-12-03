@@ -5,7 +5,7 @@ import { rootPageSeo } from "@/lib/seo";
 
 export const metadata: Metadata = rootPageSeo({
   pathname: "/consulta-viva",
-  title: "Mapa vivo de la consulta — Precisar",
+  title: "Mapa vivo de la consulta: Precisar",
   description:
     "Resultados en tiempo real de la consulta ciudadana «¿Cómo te informas hoy?» en América Latina y el Caribe. Explora por país, cruza datos y suma tu señal al mapa.",
 });

@@ -264,7 +264,7 @@ const THEMES: Omit<CourseModule, "n">[] = [
     themeTitle: "Compromiso: qué haré distinto mañana",
     lead: "Micro-hábitos de verificación y participación informada.",
     contentOutline: [
-      "Elegir 2–3 hábitos concretos y realistas.",
+      "Elegir 2 a 3 hábitos concretos y realistas.",
       "Compartir solo lo verificado; corregir en público cuando equivoques.",
       "Vínculo con Participa y otros programas Precisar.",
     ],

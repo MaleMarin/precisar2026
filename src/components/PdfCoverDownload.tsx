@@ -78,7 +78,7 @@ export function PdfCoverDownload({
           target="_blank"
           rel="noreferrer"
           className={styles.coverLink}
-          aria-label={`${ctaLabel} — ${coverAlt}`}
+          aria-label={`${ctaLabel}: ${coverAlt}`}
         >
           {coverInner}
         </a>

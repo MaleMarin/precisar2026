@@ -17,7 +17,7 @@ export const SABERES_RESOURCES: SaberesResource[] = [
   {
     title: "Inteligencia Artificial en el Aula: Qué, Cómo y Para Qué",
     body:
-      "Guía práctica para incorporar la IA en educación de forma responsable y equitativa—detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.",
+      "Guía práctica para incorporar la IA en educación de forma responsable y equitativa: detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.",
     href: PDFS.saberesIaAula1,
     label: "DESCARGA",
   },

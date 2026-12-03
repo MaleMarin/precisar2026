@@ -224,7 +224,7 @@ Ajustar las plataformas y capacitaciones según los resultados.
 
 Compartir experiencias de éxito y fracaso para que otras instituciones aprendan y reciclen recursos.
 
-Es momento de dejar de lado el entusiasmo fácil y poner en marcha un plan que transforme promesas en cambios reales. Cada paso—desde garantizar el acceso a un dispositivo y una conexión estable hasta capacitar a los docentes con miras críticas y éticas—debe estar pensado para que la IA sea una herramienta que potencie el aprendizaje, no un adorno pasajero. Solo así lograremos que algoritmos y plataformas dejen de ser un recurso más en la sala de máquinas y se conviertan en aliados de profesores y estudiantes, capaces de reducir brechas y ofrecer oportunidades a quienes más lo necesitan.
+Es momento de dejar de lado el entusiasmo fácil y poner en marcha un plan que transforme promesas en cambios reales. Cada paso, desde garantizar el acceso a un dispositivo y una conexión estable hasta capacitar a los docentes con miras críticas y éticas, debe estar pensado para que la IA sea una herramienta que potencie el aprendizaje, no un adorno pasajero. Solo así lograremos que algoritmos y plataformas dejen de ser un recurso más en la sala de máquinas y se conviertan en aliados de profesores y estudiantes, capaces de reducir brechas y ofrecer oportunidades a quienes más lo necesitan.
 
 
 

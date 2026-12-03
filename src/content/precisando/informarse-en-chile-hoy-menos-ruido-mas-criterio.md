@@ -34,7 +34,7 @@ La dieta informativa real no funciona con una sola fuente. Redes sociales, telev
 
 El informe también revela algo que las métricas suelen ocultar: el **60,7%** de las respuestas llegó por canales orgánicos, fuera de la pauta pagada. Las personas reenviaron el enlace a sus comunidades. Un estudio sobre cómo nos informamos se volvió, él mismo, un ejemplo de cómo se comparte información en la que se confía.
 
-Y el perfil que más participó —adultos mayores de 55 y 65 años— contradice el relato de que ese público «no está en digital». Están. Pero con condiciones distintas de entrada. Cuando el diseño los respeta, responden.
+Y el perfil que más participó, adultos mayores de 55 y 65 años, contradice el relato de que ese público «no está en digital». Están. Pero con condiciones distintas de entrada. Cuando el diseño los respeta, responden.
 
 > La campaña no descubrió que las personas mayores están fuera. Confirmó que están dentro, pero con otras condiciones de entrada.
 

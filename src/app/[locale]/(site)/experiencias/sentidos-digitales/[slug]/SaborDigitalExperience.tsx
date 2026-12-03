@@ -250,12 +250,12 @@ export function SaborDigitalExperience() {
         <section className={`${styles.card} ${styles.section}`} id="analisis">
           <h2 className={styles.h2}>Análisis de Resultados: El Diagnóstico de tu Sabor Digital</h2>
           <p className={styles.bodyText}>
-            <strong>Mayoría A y B — Paladar en entrenamiento:</strong> Es común consumir información sin
+            <strong>Mayoría A y B: paladar en entrenamiento.</strong> Es común consumir información sin
             muchos filtros o verificación. Tienes una gran oportunidad para descubrir nuevos “sabores” y
             refinar tus gustos.
           </p>
           <p className={`${styles.bodyText} ${styles.marginTop14}`}>
-            <strong>Mayoría C y D — ¡Gourmet digital!:</strong> Paladar refinado: eres crítico con lo que
+            <strong>Mayoría C y D: ¡gourmet digital!</strong> Paladar refinado: eres crítico con lo que
             consumes y buscas activamente contenido de calidad que te aporte valor.
           </p>
         </section>

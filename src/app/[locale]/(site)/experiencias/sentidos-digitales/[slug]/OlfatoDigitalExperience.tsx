@@ -278,13 +278,13 @@ export function OlfatoDigitalExperience() {
         <section className={`${styles.card} ${styles.section}`} id="resultado">
           <h2 className={styles.h2}>Análisis de Resultados: ¿Cómo está tu Olfato Digital?</h2>
           <p className={styles.bodyText}>
-            <strong>Mayoría A y B</strong> — <em>Oportunidad de mejora:</em> podrías estar expuesto/a a{" "}
+            <strong>Mayoría A y B:</strong> <em>oportunidad de mejora.</em> Podrías estar expuesto/a a{" "}
             <strong>phishing</strong> y <strong>desinformación (integridad informativa)</strong>. Refuerza hábitos de verificación:
             desconfía de premios, evita tocar enlaces desconocidos, contrasta en un <strong>buscador</strong> y
             revisa medios u organismos oficiales antes de compartir o pagar.
           </p>
           <p className={`${styles.bodyText} ${styles.marginTop14}`}>
-            <strong>Mayoría C y D</strong> — <em>¡Vas muy bien!</em> Mantienes un criterio de verificación
+            <strong>Mayoría C y D:</strong> <em>¡Vas muy bien!</em> Mantienes un criterio de verificación
             sólido: confirmas identidad, compruebas fuentes y no compartes sin validar. Sigue así y ayuda a tu
             red a incorporar estos buenos hábitos.
           </p>
@@ -297,7 +297,7 @@ export function OlfatoDigitalExperience() {
             <div className={styles.step}>
               <div className={styles.badge}>D1</div>
               <div>
-                <strong>Misión “Nariz Alerta” — Día 1:</strong> Guarda 3 ejemplos de ofertas o mensajes
+                <strong>Misión “Nariz Alerta”, día 1:</strong> Guarda 3 ejemplos de ofertas o mensajes
                 sospechosos y subraya las pistas de urgencia.
               </div>
             </div>
@@ -342,7 +342,7 @@ export function OlfatoDigitalExperience() {
                   <strong>Checklist:</strong> RUT/razón social, políticas, medios de pago.
                 </li>
                 <li>
-                  <strong>Comparación:</strong> revisa precios en 2–3 tiendas confiables.
+                  <strong>Comparación:</strong> revisa precios en 2 a 3 tiendas confiables.
                 </li>
                 <li>
                   <strong>Soporte:</strong> valida teléfono y tiempos de respuesta reales.

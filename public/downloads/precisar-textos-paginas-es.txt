@@ -190,15 +190,15 @@ Conoce nuestros programas:
 
 Conoce la propuesta
 
-Ciudades Conectadas con Sentido — Talleres y acompañamiento a municipios para fortalecer habilidades digitales en comunidad.
+Ciudades Conectadas con Sentido: talleres y acompañamiento a municipios para fortalecer habilidades digitales en comunidad.
 
-Hub Digital Consciente — Experiencias inmersivas de cultura digital para todas las edades, adaptables a cualquier espacio.
+Hub Digital Consciente: experiencias inmersivas de cultura digital para todas las edades, adaptables a cualquier espacio.
 
-Aprender Digital: Nunca es Tarde — Un programa para personas mayores que quieren conectarse con más seguridad y autonomía.
+Aprender Digital: Nunca es Tarde, un programa para personas mayores que quieren conectarse con más seguridad y autonomía.
 
-Educación mediática para docentes — Herramientas y recursos para que los docentes lleven el pensamiento crítico al aula.
+Educación mediática para docentes: herramientas y recursos para que los docentes lleven el pensamiento crítico al aula.
 
-Curso para Servidores Públicos — Formación práctica en habilidades digitales para quienes trabajan en el Estado.
+Curso para Servidores Públicos: formación práctica en habilidades digitales para quienes trabajan en el Estado.
 
 Bot Onda:
 
@@ -580,7 +580,7 @@ Verificar con varias fuentes y entender sesgos/algoritmos.
 Comunicación
 ============================================================================
 
-Eje Comunicación — educación mediática: ecosistema mediático, libertad de expresión, medios, desinformación (integridad informativa) y redes.
+Eje Comunicación, educación mediática: ecosistema mediático, libertad de expresión, medios, desinformación (integridad informativa) y redes.
 
 Comunicación
 
@@ -588,7 +588,7 @@ Contenido principal
 
 Defender la libertad de expresión con responsabilidad.
 
-Eje Comunicación — educación mediática: ecosistema mediático, libertad de expresión, medios, desinformación (integridad informativa) y redes.
+Eje Comunicación, educación mediática: ecosistema mediático, libertad de expresión, medios, desinformación (integridad informativa) y redes.
 
 Este eje es una invitación a pensar la comunicación no solo como algo que recibimos, sino también
             como algo que creamos, compartimos y transformamos.
@@ -606,7 +606,7 @@ La comunicación no es neutra:
 
 Lo que propone este eje es mirar con lupa el camino que recorre la información, cuestionar quién
             la produce, por qué y con qué intención. También invita a fortalecer el derecho a expresarnos, a
-            informarnos de manera libre y a reconocer cuándo ese derecho está en riesgo —por la censura, la
+            informarnos de manera libre y a reconocer cuándo ese derecho está en riesgo, por la censura, la
             desinformación (integridad informativa) o la invisibilización de ciertas comunidades.
 
 Participar en experiencias comunicativas propias, como medios comunitarios.
@@ -621,14 +621,14 @@ Salir de burbujas y polarizaciones para escuchar otras miradas.
 Cultura
 ============================================================================
 
-Eje Cultura — educación mediática: diversidad cultural, representación mediática, cultura digital, participación, diálogo y derecho a comunicar.
+Eje Cultura, educación mediática: diversidad cultural, representación mediática, cultura digital, participación, diálogo y derecho a comunicar.
 
 Contenido principal
 
 Cultura es identidad, memoria y creación. La educación mediática permite habitar ese espacio con
             conciencia y voz propia.
 
-Eje Cultura — educación mediática: diversidad cultural, representación mediática, cultura digital, participación, diálogo y derecho a comunicar.
+Eje Cultura, educación mediática: diversidad cultural, representación mediática, cultura digital, participación, diálogo y derecho a comunicar.
 
 En el entorno digital, la cultura se multiplica y cambia de forma rápidamente. Las narrativas
             juveniles, los contenidos virales, las expresiones de pueblos originarios, el activismo de mujeres,
@@ -652,13 +652,13 @@ Un enfoque cultural de la educación mediática permite reconocer el derecho a c
 Educación
 ============================================================================
 
-Eje Educación — educación mediática: pensamiento crítico, aula, producción, evaluación de información y vida digital.
+Eje Educación, educación mediática: pensamiento crítico, aula, producción, evaluación de información y vida digital.
 
 Aprender a lo largo de la vida para convivir en un entorno digital crítico, consciente y activo
 
 Contenido principal
 
-Eje Educación — educación mediática: pensamiento crítico, aula, producción, evaluación de información y vida digital.
+Eje Educación, educación mediática: pensamiento crítico, aula, producción, evaluación de información y vida digital.
 
 El apoyo a docentes y educadores con herramientas, metodologías y contenidos contextualizados.
 
@@ -713,25 +713,25 @@ Chile hiperconectado y críticamente desprotegido: agenda para alfabetización m
 
 ≈ 28% de la población
 
-1 · Marco institucional —
+1 · Marco institucional:
 
 1 · Marco institucional chileno
 
 2 · Formación inicial en Chile
 
-2 · Integración curricular —
+2 · Integración curricular:
 
 3 · Formación continua en Chile
 
-3 · Implementación territorial —
+3 · Implementación territorial:
 
 4 · Recursos pedagógicos chilenos
 
-4 · Recursos y ecosistema —
+4 · Recursos y ecosistema:
 
-5 · Monitoreo y evidencia —
+5 · Monitoreo y evidencia:
 
-6 · Marco regulatorio —
+6 · Marco regulatorio:
 
 Activar 2FA en tus cuentas
 
@@ -739,7 +739,7 @@ Actualización en amenazas (IA generativa). Metodologías activas y red de docen
 
 Administrar privacidad y permisos en redes y móviles.
 
-adultos — tendencia al alza
+adultos, tendencia al alza
 
 Agenda AMI · Chile
 
@@ -780,7 +780,7 @@ Autonomía técnica y seguridad operativa.
 
 Bienestar: 53% con soledad digital
 
-BRECHAS ETARIAS — Cada grupo (NNA, adultos, mayores) requiere enfoques diferenciados.
+BRECHAS ETARIAS: cada grupo (NNA, adultos, mayores) requiere enfoques diferenciados.
 
 Capacidades críticas sobre medios, mensajes y fuentes.
 
@@ -809,7 +809,7 @@ Conectividad: 80% con plan de datos propio
 
 Configurar seguridad: contraseñas, 2FA, copias de seguridad.
 
-CONFUSIÓN CONCEPTUAL — AMI reducida a uso de herramientas (alfabetización digital) en vez de
+CONFUSIÓN CONCEPTUAL: AMI reducida a uso de herramientas (alfabetización digital) en vez de
                 pensamiento crítico sobre información y medios.
 
 Consolidar gobernanza.
@@ -874,21 +874,21 @@ Evaluar y ajustar pilotos.
 
 Exposición: 27% vio contenidos violentos
 
-FASE 1 — INSTITUCIONALIZACIÓN
+FASE 1: INSTITUCIONALIZACIÓN
 
-FASE 2 — PILOTAJE
+FASE 2: PILOTAJE
 
-FASE 3 — ESCALAMIENTO
+FASE 3: ESCALAMIENTO
 
-Financiamiento 2025–2026 asegurado.
+Financiamiento 2025 a 2026 asegurado.
 
-Financiar y medir para escalar — Inversión sostenible en lo que funciona, con evaluación rigurosa.
+Financiar y medir para escalar: inversión sostenible en lo que funciona, con evaluación rigurosa.
 
 Formación docente (inicial y continua).
 
 Fractura social: brechas digitales no resueltas.
 
-FRAGMENTACIÓN INSTITUCIONAL — 35+ actores valiosos pero sin coordinación ni gobernanza conjunta.
+FRAGMENTACIÓN INSTITUCIONAL: 35+ actores valiosos pero sin coordinación ni gobernanza conjunta.
 
 Fraudes a personas mayores
 
@@ -930,7 +930,7 @@ La sociedad algorítmica chilena sin brújula crítica.
 
 La sociedad chilena digitalmente empoderada.
 
-Legislar para institucionalizar — AMI como derecho ciudadano con marco normativo específico.
+Legislar para institucionalizar: AMI como derecho ciudadano con marco normativo específico.
 
 ley-marco-heading
 
@@ -957,7 +957,7 @@ Observatorio Nacional AMI. Indicadores en SIMCE y ENDDEIE.
 Para entender AMI, primero es muy importante entender la diferencia entre la Alfabetización Digital y la
               Alfabetización Mediática e Informacional
 
-Pasar de acceso a competencias críticas — Chile ya tiene conectividad; ahora ciudadanos digitalmente
+Pasar de acceso a competencias críticas: Chile ya tiene conectividad; ahora ciudadanos digitalmente
                 competentes.
 
 Pensamiento crítico y ciudadanía informada.
@@ -1030,7 +1030,7 @@ Vulnerabilidad masiva: estafas con IA generativa afectan especialmente a persona
 Tecnología
 ============================================================================
 
-Eje Tecnología — educación mediática: algoritmos, privacidad, brecha digital, IA y uso consciente de plataformas.
+Eje Tecnología, educación mediática: algoritmos, privacidad, brecha digital, IA y uso consciente de plataformas.
 
 Aquí, la Educación Mediática se vuelve una práctica de autonomía. Porque quien no entiende cómo
             opera la tecnología, queda expuesto a manipulaciones invisibles: la lógica de los algoritmos, la
@@ -1038,7 +1038,7 @@ Aquí, la Educación Mediática se vuelve una práctica de autonomía. Porque qu
 
 Contenido principal
 
-Eje Tecnología — educación mediática: algoritmos, privacidad, brecha digital, IA y uso consciente de plataformas.
+Eje Tecnología, educación mediática: algoritmos, privacidad, brecha digital, IA y uso consciente de plataformas.
 
 Este eje aborda cómo la tecnología modela nuestra forma de informarnos, comunicarnos y participar en
             la vida digital. No se trata solo de usar dispositivos, sino de entender cómo influyen en lo que
@@ -1679,7 +1679,7 @@ Libertad de Expresión y Derecho a la Información
 Lo que propone este eje es mirar con lupa el camino que recorre la información,
         cuestionar quién la produce, por qué y con qué intención. También invita a
         fortalecer el derecho a expresarnos, a informarnos de manera libre y a reconocer
-        cuándo ese derecho está en riesgo —por la censura, la desinformación (integridad informativa) o la
+        cuándo ese derecho está en riesgo, por la censura, la desinformación (integridad informativa) o la
         invisibilización de ciertas comunidades.
 
 Medios de Comunicación
@@ -2368,7 +2368,7 @@ Prepara a tus estudiantes para un presente
 
 Producción de Contenidos Digitales y Ciudadanía
 
-Profundiza en cómo los algoritmos y la Inteligencia Artificial influyen en lo que vemos en línea, desde redes sociales hasta motores de búsqueda. Analizaremos los sesgos inherentes a la IA y su impacto en la información, y te daremos herramientas para enseñar a tus estudiantes a evaluar críticamente el contenido generado o filtrado por estas tecnologías. Además, aprenderás a establecer condiciones de uso claras —como acuerdos de responsabilidad digital, criterios de selección de fuentes automatizadas y proyectos colaborativos docente-estudiante— que fomenten un entorno seguro y reflexivo para explorar la IA en el aula.
+Profundiza en cómo los algoritmos y la Inteligencia Artificial influyen en lo que vemos en línea, desde redes sociales hasta motores de búsqueda. Analizaremos los sesgos inherentes a la IA y su impacto en la información, y te daremos herramientas para enseñar a tus estudiantes a evaluar críticamente el contenido generado o filtrado por estas tecnologías. Además, aprenderás a establecer condiciones de uso claras, como acuerdos de responsabilidad digital, criterios de selección de fuentes automatizadas y proyectos colaborativos entre docente y estudiante, que fomenten un entorno seguro y reflexivo para explorar la IA en el aula.
 
 Programas · Docentes
 
@@ -2666,22 +2666,22 @@ Usar herramientas gratuitas para saber si una foto es real o si es antigua.
 Aprender Digital
 ============================================================================
 
-Programa para adultos y mayores — autonomía y criterio digital con Precisar.
+Programa para adultos y mayores: autonomía y criterio digital con Precisar.
 
 ¿Representas a un municipio, junta de vecinos o centro comunitario? Llevamos el programa a tu espacio.
 
 Aprender Digital
 
-Programa para adultos y mayores — autonomía y criterio digital con Precisar.
+Programa para adultos y mayores: autonomía y criterio digital con Precisar.
 
 
 ============================================================================
 Ciudades
 ============================================================================
 
-Cultura digital para toda la ciudad — programas municipales Precisar.
+Cultura digital para toda la ciudad: programas municipales Precisar.
 
-Cultura digital para toda la ciudad — programas municipales Precisar.
+Cultura digital para toda la ciudad: programas municipales Precisar.
 
 Modular, flexible y 100% adaptable a las prioridades de tu municipio.
 
@@ -2690,7 +2690,7 @@ Modular, flexible y 100% adaptable a las prioridades de tu municipio.
 Formación en pensamiento crítico
 ============================================================================
 
-Talleres concretos de verificación y algoritmos — Precisar.
+Talleres concretos de verificación y algoritmos: Precisar.
 
 ¿Quién dice esto? ¿Por qué? ¿Algún otro medio serio lo confirma?
 
@@ -2756,7 +2756,7 @@ Reconocer el efecto de la «burbuja de filtros» en tu consumo diario
 
 Reconocer las señales de alerta más comunes en titulares falsos
 
-Talleres concretos de verificación y algoritmos — Precisar.
+Talleres concretos de verificación y algoritmos: Precisar.
 
 Un mundo hecho para ti
 
@@ -2767,13 +2767,13 @@ Usar búsqueda inversa de imágenes desde tu celular
 Funcionarios públicos
 ============================================================================
 
-Formación en educación mediática para la administración pública — Precisar.
+Formación en educación mediática para la administración pública: Precisar.
 
 Adaptamos el programa a las necesidades específicas de tu institución. Propuesta formal con inversión y logística incluidas.
 
 Consideramos esta capacitación una inversión estratégica en la resiliencia de la administración pública.
 
-Formación en educación mediática para la administración pública — Precisar.
+Formación en educación mediática para la administración pública: Precisar.
 
 Funcionarios públicos
 
@@ -2782,11 +2782,11 @@ Funcionarios públicos
 Hub Digital Consciente
 ============================================================================
 
-La cultura digital entra por la puerta — instalación itinerante Precisar.
+La cultura digital entra por la puerta: instalación itinerante Precisar.
 
 Hub Digital Consciente
 
-La cultura digital entra por la puerta — instalación itinerante Precisar.
+La cultura digital entra por la puerta: instalación itinerante Precisar.
 
 Trabajamos con municipios, universidades, organizaciones sociales y empresas.
 
@@ -2857,7 +2857,7 @@ Este recurso reúne 30 preguntas que invitan a observar con más atención nuest
 
 Guía Práctica de Primeros Pasos en Educación Mediática e Informacional en Chile
 
-Guía práctica para incorporar la IA en educación de forma responsable y equitativa —detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.
+Guía práctica para incorporar la IA en educación de forma responsable y equitativa: detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.
 
 Guía práctica sobre el uso consciente de la IA. Explica qué es la IA, cómo la usamos en la vida cotidiana y los principales riesgos asociados. Incluye ejemplos prácticos y consejos de seguridad.
 
@@ -2915,7 +2915,7 @@ Capacidades para sostener este trabajo en el tiempo
 
 Co-diseñamos con el contexto
 
-Colaboramos con municipios, comunidades educativas, organizaciones de la sociedad civil, servicios públicos, medios y redes territoriales para traducir un problema complejo —la desigual capacidad de comprender, evaluar y usar información— en herramientas, metodologías y recursos concretos, adaptados a contextos reales.
+Colaboramos con municipios, comunidades educativas, organizaciones de la sociedad civil, servicios públicos, medios y redes territoriales para traducir un problema complejo, la desigual capacidad de comprender, evaluar y usar información, en herramientas, metodologías y recursos concretos, adaptados a contextos reales.
 
 Combinamos claridad, tecnología y sentido público
 

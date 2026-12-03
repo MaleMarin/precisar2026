@@ -114,7 +114,7 @@ export function PrecisarStudioHome({ children }: PrecisarStudioHomeProps) {
               <p className={styles.kicker}>Iniciativas</p>
               <h2 className={styles.display}>Programas</h2>
               <p className={styles.lead}>
-                Líneas de trabajo a escala territorial, escolar y ciudadana — pensadas para el
+                Líneas de trabajo a escala territorial, escolar y ciudadana, pensadas para el
                 criterio, no para el ruido.
               </p>
             </ScrollReveal>
@@ -183,7 +183,7 @@ export function PrecisarStudioHome({ children }: PrecisarStudioHomeProps) {
                 entorno mediático con herramientas compartidas.
               </p>
               <p className={styles.pull}>
-                De la conexión a la comprensión — educación mediática y cultura digital.
+                De la conexión a la comprensión: educación mediática y cultura digital.
               </p>
             </ScrollReveal>
           </div>

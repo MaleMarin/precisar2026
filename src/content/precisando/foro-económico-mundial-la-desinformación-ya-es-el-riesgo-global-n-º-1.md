@@ -10,7 +10,7 @@ El informe  reencuadra la alfabetización mediática e informacional (AMI) como 
 
 Las cinco etapas del ciclo de vida de la desinformación (integridad informativa)
 
-Los expertos del Foro Económico Mundial describen la desinformación (integridad informativa) como una cadena de cinco eslabones consecutivos –pre‑creación, creación, distribución, consumo y posconsumo– que marcan dónde y cómo intervenir para frenar el daño antes de que se vuelva sistémico:
+Los expertos del Foro Económico Mundial describen la desinformación (integridad informativa) como una cadena de cinco eslabones consecutivos: pre‑creación, creación, distribución, consumo y posconsumo. Esos eslabones marcan dónde y cómo intervenir para frenar el daño antes de que se vuelva sistémico:
 
 
 
@@ -50,7 +50,7 @@ Atacar este momento cuesta menos que combatir una falsedad viralizada.
 
 
 
-Herramientas –cada vez más baratas y potentes, como la IA generativa– producen textos, imágenes o deepfakes listos para atraer clics y emociones.
+Herramientas, cada vez más baratas y potentes, como la IA generativa, producen textos, imágenes o deepfakes listos para atraer clics y emociones.
 
 
 

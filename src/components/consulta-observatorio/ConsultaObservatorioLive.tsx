@@ -262,7 +262,7 @@ function Legend({ selQ }: { selQ: number }) {
       { c: "#4E0722", l: "1★ Nada" },
       { c: "#D03F37", l: "2★ Poca" },
       { c: "#9D2A80", l: "3★ Intermedia" },
-      { c: "#155D84", l: "4–5★ Alta" },
+      { c: "#155D84", l: "4 a 5★ Alta" },
     ];
     const lx = [28, 108, 198, 308];
     return (
@@ -519,7 +519,7 @@ function SidePanel({
                   className={styles.profileScaleValue}
                   style={{ color: scaleColor(d.avg) }}
                 >
-                  {d.avg > 0 ? `${d.avg.toFixed(1)}★` : "—"}
+                  {d.avg > 0 ? `${d.avg.toFixed(1)}★` : "sin dato"}
                 </span>
               </div>
             );
@@ -530,7 +530,7 @@ function SidePanel({
                 <span style={{ fontSize: 12, color: "rgba(255,255,255,0.22)" }}>
                   p{qi + 1} {q.s}
                 </span>
-                <span style={{ fontSize: 12, color: "rgba(255,255,255,0.18)" }}>—</span>
+                <span style={{ fontSize: 12, color: "rgba(255,255,255,0.18)" }}>sin dato</span>
               </div>
             );
           }

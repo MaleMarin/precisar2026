@@ -161,7 +161,12 @@ function HomeSaberesAside({ reduceMotion, items }: { reduceMotion: boolean; item
 function HomeBotOndaAside({ reduceMotion }: { reduceMotion: boolean }) {
   const tBot = useTranslations("homeBotOnda");
   const tPrograms = useTranslations("homePrograms");
-  const ondaLine = (name: string, desc: string) => `${name} — ${desc.replace(/\.+$/, "")}`;
+  const ondaLine = (name: string, desc: string) => {
+    const clean = desc.replace(/\.+$/, "");
+    const lead = clean ? clean.charAt(0).toLowerCase() + clean.slice(1) : clean;
+    const punct = lead.includes(":") ? ", " : ": ";
+    return `${name}${punct}${lead}`;
+  };
   const items: MiniListItem[] = [
     {
       label: ondaLine(tPrograms("stackBotOndaManoName"), tPrograms("stackBotOndaManoDesc")),

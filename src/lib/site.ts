@@ -261,7 +261,7 @@ export const SABERES_NAV_LINKS: NavItem[] = [
 const PRECISANDO_MAIN_FOOTER_HREF = PRECISANDO_ARTICLES_UNDER_CONSTRUCTION ? "/#precisando" : "/precisando/explora";
 
 const PRECISANDO_BLOG_FOOTER_LINKS: NavItem[] = PRECISANDO_ARTICLES_UNDER_CONSTRUCTION
-  ? [{ label: "Precisando — en construcción", href: "/#precisando" }]
+  ? [{ label: "Precisando: en construcción", href: "/#precisando" }]
   : [
       {
         label: "PISA 2025: cuando comprender se vuelve una urgencia democrática",
@@ -351,7 +351,7 @@ export const FOOTER_COLUMNS: { title: string; links: NavItem[] }[] = [
     ],
   },
   {
-    title: "Blog — Precisando",
+    title: "Blog: Precisando",
     links: PRECISANDO_BLOG_FOOTER_LINKS,
   },
   {

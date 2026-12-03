@@ -22,7 +22,7 @@ const RECURSOS = [
   {
     titulo: "Inteligencia Artificial en el Aula: Qué, Cómo y Para Qué",
     descripcion:
-      "Guía práctica para incorporar la IA en educación de forma responsable y equitativa —detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.",
+      "Guía práctica para incorporar la IA en educación de forma responsable y equitativa: detalla oportunidades y riesgos, criterios éticos y de privacidad, requerimientos de infraestructura y formación docente, y pasos de gobernanza para centros y autoridades.",
     portada: "/covers/portada-ia-en-aula.png",
     pdf: "/recursos-ia-en-aula.pdf",
   },

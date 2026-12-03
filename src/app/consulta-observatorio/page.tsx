@@ -4,7 +4,7 @@ import { rootPageSeo } from "@/lib/seo";
 
 export const metadata: Metadata = rootPageSeo({
   pathname: "/consulta-observatorio",
-  title: "Observatorio de la consulta — Precisar",
+  title: "Observatorio de la consulta: Precisar",
   description:
     "Panel en vivo del observatorio de Precisar: seguimiento de respuestas de la consulta ciudadana «¿Cómo te informas hoy?» actualizadas en tiempo real.",
 });

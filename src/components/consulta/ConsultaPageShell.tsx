@@ -21,7 +21,7 @@ export function ConsultaPageShell({ children, variant = "default" }: ConsultaPag
     >
       <div className={styles.consultaLayoutRow}>
         <aside className={styles.consultaSideMark} aria-label="Precisar">
-          <Link className={styles.consultaSideMarkLink} href="/" title="Precisar — inicio">
+          <Link className={styles.consultaSideMarkLink} href="/" title="Precisar: inicio">
             <img
               className={styles.consultaSideMarkImg}
               src={CONSULTA_BRAND_WORDMARK_SRC}
@@ -35,7 +35,7 @@ export function ConsultaPageShell({ children, variant = "default" }: ConsultaPag
         <div className={styles.consultaMainStack}>
           <main id="contenido-principal" tabIndex={-1} className={styles.main}>
             <div className={styles.consultaBrandBar}>
-              <Link className={styles.consultaBrandLink} href="/" title="Precisar — inicio">
+              <Link className={styles.consultaBrandLink} href="/" title="Precisar: inicio">
                 <img
                   className={styles.consultaBrandLogo}
                   src={CONSULTA_BRAND_WORDMARK_SRC}

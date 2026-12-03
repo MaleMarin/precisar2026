@@ -12,7 +12,7 @@ Lo que emergió fue un llamado urgente a transformar el conocimiento acumulado e
 
 El Problema de la Implementación: Del Conocimiento a la Política
 
-Uno de los hallazgos más reveladores presentados durante la jornada proviene de un estudio reciente del capítulo latinoamericano y caribeño de GAPMIL, que mapeó cerca de 100 iniciativas de alfabetización mediática en la región. Aunque la viabilidad percibida para convertir estas iniciativas en políticas públicas es relativamente alta —con una calificación promedio de 3.7 sobre 5—, solo el 15% de estas iniciativas han resultado en recomendaciones formales de política o documentos oficiales.
+Uno de los hallazgos más reveladores presentados durante la jornada proviene de un estudio reciente del capítulo latinoamericano y caribeño de GAPMIL, que mapeó cerca de 100 iniciativas de alfabetización mediática en la región. Aunque la viabilidad percibida para convertir estas iniciativas en políticas públicas es relativamente alta, con una calificación promedio de 3.7 sobre 5, solo el 15% de estas iniciativas han resultado en recomendaciones formales de política o documentos oficiales.
 
 
 
@@ -74,7 +74,7 @@ Una Agenda Común para el Futuro
 
 La sesión concluyó con un mensaje claro: América Latina y el Caribe tienen una dirección común para el futuro de la alfabetización mediática, definida por tres desafíos interconectados que deben abordarse simultáneamente. El éxito requerirá más que buenas ideas y estudios; demandará cooperación multisectorial y una combinación estratégica de recursos públicos, privados y de la sociedad civil para garantizar sostenibilidad e innovación.
 
-En la región se ha observado que la financiación pública local proporciona estabilidad, mientras que la colaboración internacional —generalmente a través de organizaciones privadas o de la sociedad civil— impulsa la experimentación y la creatividad. La clave no es depender exclusivamente de una u otra fuente, sino combinarlas estratégicamente.
+En la región se ha observado que la financiación pública local proporciona estabilidad, mientras que la colaboración internacional, generalmente a través de organizaciones privadas o de la sociedad civil, impulsa la experimentación y la creatividad. La clave no es depender exclusivamente de una u otra fuente, sino combinarlas estratégicamente.
 
 
 

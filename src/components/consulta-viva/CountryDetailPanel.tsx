@@ -31,10 +31,10 @@ export function CountryDetailPanel({ signal }: Props) {
           {signal.dominantSource ? SOURCE_LABELS[signal.dominantSource] : "Todavía no alcanza para una lectura clara"}
         </Row>
         <Row label="Confianza (promedio)">
-          {signal.avgTrust != null ? signal.avgTrust.toFixed(1) : "—"}
+          {signal.avgTrust != null ? signal.avgTrust.toFixed(1) : "sin dato"}
         </Row>
         <Row label="Preocupación principal">
-          {signal.topConcern ? CONCERN_LABELS[signal.topConcern] : "—"}
+          {signal.topConcern ? CONCERN_LABELS[signal.topConcern] : "sin dato"}
         </Row>
         <Row label="Respuestas recientes">{signal.responsesRecent}</Row>
         <Row label="Respuestas en total">{signal.responsesTotal}</Row>

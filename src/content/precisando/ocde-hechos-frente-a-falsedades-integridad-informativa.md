@@ -8,7 +8,7 @@ El informe, lanzado en 2024, plantea un ambicioso plan de acción para pasar de 
 
 ## Transparencia y pluralidad: el antídoto contra la monocultura mediática
 
-La receta es clara: diversificar voces y abrir las ventanas de los algoritmos. El informe señala la urgencia de impulsar medios independientes —especialmente locales y comunitarios— y demandar cuentas a las grandes plataformas digitales, obligándolas a desvelar cómo filtran, priorizan o silencian contenidos. Solo así evitaremos el “efecto caja de resonancia” que encierra a las audiencias en burbujas informativas.
+La receta es clara: diversificar voces y abrir las ventanas de los algoritmos. El informe señala la urgencia de impulsar medios independientes, especialmente locales y comunitarios, y demandar cuentas a las grandes plataformas digitales, obligándolas a desvelar cómo filtran, priorizan o silencian contenidos. Solo así evitaremos el “efecto caja de resonancia” que encierra a las audiencias en burbujas informativas.
 
 ## Educación y cocreación: activando la resiliencia social
 

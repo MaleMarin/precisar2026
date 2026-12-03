@@ -38,7 +38,7 @@ Ese contraste es importante. Prohibir celulares puede ayudar a ordenar la sala, 
 
 No es sólo un dato educativo. Es una señal de alerta para la democracia.
 
-No porque PISA mida democracia —no lo hace—, sino porque la vida democrática necesita ciudadanos capaces de entender información pública, comparar fuentes, reconocer manipulación, evaluar promesas, ejercer derechos y tomar decisiones con cierta autonomía.
+No porque PISA mida democracia, no lo hace, sino porque la vida democrática necesita ciudadanos capaces de entender información pública, comparar fuentes, reconocer manipulación, evaluar promesas, ejercer derechos y tomar decisiones con cierta autonomía.
 
 Una ciudadanía que no comprende bien la información queda más expuesta a la desinformación, a la manipulación y a decisiones tomadas sin suficiente criterio. En tiempos de inteligencia artificial, plataformas y contenidos automatizados, leer no es apenas una habilidad escolar: es una forma de defensa democrática.
 

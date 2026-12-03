@@ -10,7 +10,7 @@ En este artículo, analizaremos el ecosistema de la información en la era digit
 
 1. El ecosistema de la información en la Era Digital
 
-La tecnología ha revolucionado la forma en que nos comunicamos en la Era Digital. No solo en el formato – a través de emojis, memes, tuits y GIFs – sino también en las fuentes de información – redes sociales, foros, medios digitales – y en la rapidez con la que consumimos dicha información. Hoy, las noticias y las tendencias se propagan a una velocidad asombrosa, permitiéndonos estar al tanto de lo que ocurre en cualquier parte del mundo en cuestión de segundos.
+La tecnología ha revolucionado la forma en que nos comunicamos en la Era Digital. No solo en el formato, a través de emojis, memes, tuits y GIFs, sino también en las fuentes de información, redes sociales, foros, medios digitales, y en la rapidez con la que consumimos dicha información. Hoy, las noticias y las tendencias se propagan a una velocidad asombrosa, permitiéndonos estar al tanto de lo que ocurre en cualquier parte del mundo en cuestión de segundos.
 
 
 

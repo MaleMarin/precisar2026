@@ -4,7 +4,7 @@ Por experiencias menos genéricas y más auténticas y verdaderas, que reflejen 
 
 
 
-Desde los primeros walkmans —que cada uno hacia sus propias playlists en cassettes— hasta los smartphones actuales que anticipan los deseos, la promesa siempre fue la misma: generar experiencias personales, únicas, memorables.
+Desde los primeros walkmans, que cada uno hacia sus propias playlists en cassettes, hasta los smartphones actuales que anticipan los deseos, la promesa siempre fue la misma: generar experiencias personales, únicas, memorables.
 
 
 

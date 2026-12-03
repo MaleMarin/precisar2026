@@ -9,7 +9,7 @@ function linesForMulti(label: string, values?: string[]): string {
 export function formatConsultaForEmail(answers: ConsultaAnswers): string {
   const d = answers.p12;
   return [
-    "Nueva respuesta — Consulta ciudadana Precisar (precisar.net/consulta)",
+    "Nueva respuesta: Consulta ciudadana Precisar (precisar.net/consulta)",
     "",
     linesForMulti("P1 · Fuentes de información", answers.p1),
     linesForMulti("P2 · Temas de interés", answers.p2),
@@ -26,14 +26,14 @@ export function formatConsultaForEmail(answers: ConsultaAnswers): string {
     answers.p11?.trim() || "(vacío)",
     "",
     "Datos demográficos:",
-    `  País: ${d?.pais ?? "—"}`,
-    `  Región: ${d?.region ?? "—"}`,
-    `  Entorno: ${d?.entorno ?? "—"}`,
-    `  Edad: ${d?.edad ?? "—"}`,
-    `  Género: ${d?.genero ?? "—"}`,
-    `  Educación: ${d?.educacion ?? "—"}`,
-    `  Idioma: ${d?.idioma ?? "—"}`,
-    `  Correo: ${d?.correo ?? "—"}`,
+    `  País: ${d?.pais ?? "sin dato"}`,
+    `  Región: ${d?.region ?? "sin dato"}`,
+    `  Entorno: ${d?.entorno ?? "sin dato"}`,
+    `  Edad: ${d?.edad ?? "sin dato"}`,
+    `  Género: ${d?.genero ?? "sin dato"}`,
+    `  Educación: ${d?.educacion ?? "sin dato"}`,
+    `  Idioma: ${d?.idioma ?? "sin dato"}`,
+    `  Correo: ${d?.correo ?? "sin dato"}`,
     "",
     "También guardado en Firestore → colección consulta_respuestas (proyecto Encuesta Información).",
   ].join("\n");

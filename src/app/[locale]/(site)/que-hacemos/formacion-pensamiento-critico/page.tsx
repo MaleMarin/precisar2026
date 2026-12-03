@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Formación en pensamiento crítico",
-  description: "Talleres concretos de verificación y algoritmos — Precisar.",
+  description: "Talleres concretos de verificación y algoritmos: Precisar.",
 };
 
 const taller01 = {

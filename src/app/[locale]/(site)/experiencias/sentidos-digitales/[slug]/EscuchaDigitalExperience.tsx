@@ -281,7 +281,7 @@ export function EscuchaDigitalExperience() {
             <div className={styles.step}>
               <div className={styles.badge}>D1</div>
               <div>
-                <strong>Misión “Detox de Notificaciones” — Día 1:</strong> Conviértete en detective. Anota
+                <strong>Misión “Detox de Notificaciones”, día 1:</strong> Conviértete en detective. Anota
                 cada notificación que recibes y, más importante, cómo te hace sentir.
               </div>
             </div>
@@ -311,7 +311,7 @@ export function EscuchaDigitalExperience() {
                   <strong>Conviértete en DJ:</strong> diseña playlists para foco/relax/ejercicio.
                 </li>
                 <li>
-                  <strong>Top 3 de Podcasts:</strong> elige 3–5 que aporten valor.
+                  <strong>Top 3 de Podcasts:</strong> elige 3 a 5 que aporten valor.
                 </li>
                 <li>
                   <strong>Agenda momentos de silencio:</strong> reserva “citas con el silencio”.

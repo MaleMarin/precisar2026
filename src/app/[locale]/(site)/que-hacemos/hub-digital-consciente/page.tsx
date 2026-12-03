@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Hub Digital Consciente",
-  description: "La cultura digital entra por la puerta — instalación itinerante Precisar.",
+  description: "La cultura digital entra por la puerta: instalación itinerante Precisar.",
 };
 
 export default async function QueHacemosHubPage({ params }: { params: Promise<{ locale: string }> }){

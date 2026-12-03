@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Ciudades",
-  description: "Cultura digital para toda la ciudad — programas municipales Precisar.",
+  description: "Cultura digital para toda la ciudad: programas municipales Precisar.",
 };
 
 export default async function QueHacemosCiudadesPage({ params }: { params: Promise<{ locale: string }> }){

@@ -50,7 +50,7 @@ const TRUST_LABELS: Record<number, string> = {
 
 export function trustLabel(level: number): string {
   const n = Math.round(level);
-  return TRUST_LABELS[n] ?? "—";
+  return TRUST_LABELS[n] ?? "sin dato";
 }
 
 export function concernLabel(c: ConcernType): string {
