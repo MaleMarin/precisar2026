@@ -227,7 +227,7 @@
 }
 
 .privacyLink:hover {
-  color: var(--brand-on-flame, #070a12);
+  color: #070a12;
 }
 
 .navChrome {

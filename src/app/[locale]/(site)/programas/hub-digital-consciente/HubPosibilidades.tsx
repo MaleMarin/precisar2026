@@ -66,7 +66,7 @@ export function HubPosibilidades() {
               </p>
               <p
                 className={styles.hubSlideNum}
-                style={onFlame ? { color: "rgba(7, 10, 18, 0.62)" } : undefined}
+                style={onFlame ? { color: "rgba(255, 255, 255, 0.72)" } : undefined}
               >
                 {numLabel}
               </p>

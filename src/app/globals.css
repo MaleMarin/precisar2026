@@ -12,8 +12,8 @@
   --brand-charcoal: #3f3a42;
   --brand-slate: #76828e;
   --brand-flame: #ff4b0b;
-  /* Texto e iconos pequeños sobre relleno flame (WCAG AA). */
-  --brand-on-flame: #070a12;
+  /* Texto e iconos sobre relleno naranja. */
+  --brand-on-flame: #ffffff;
   /* Texto/enlaces pequeños sobre fondos claros. Reutiliza el flame oscuro ya presente en Escucha. */
   --brand-flame-text: #a63d1e;
 
@@ -724,7 +724,7 @@ body {
 }
 
 .prec-btn--primary:hover {
-  background: var(--brand-on-flame);
+  background: #070a12;
   color: var(--brand-flame);
   border-color: var(--brand-flame);
 }

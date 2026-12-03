@@ -216,7 +216,7 @@ export default async function AprenderDigitalPage({ params }: { params: Promise<
             fontSize: "11px",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "rgba(7, 10, 18, 0.72)",
+            color: "rgba(255, 255, 255, 0.82)",
             margin: "0 0 1rem",
           }}
         >

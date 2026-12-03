@@ -179,7 +179,7 @@
 }
 
 .ctaPrimary:hover {
-  background: var(--brand-on-flame, #070a12);
+  background: #070a12;
   color: var(--brand-flame, #ff4b0b);
 }
 

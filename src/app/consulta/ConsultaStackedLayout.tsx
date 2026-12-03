@@ -6,7 +6,7 @@ import { useConsultaFlow } from "@/components/consulta/ConsultaFlowContext";
 
 const BLOCKS = [
   { n: "01", title: "Cómo te informas",          bg: "#ffffff", fg: "#0A0C12" },
-  { n: "02", title: "Confianza e información",    bg: "#ff4b0b", fg: "#070a12" },
+  { n: "02", title: "Confianza e información",    bg: "#ff4b0b", fg: "#ffffff" },
   { n: "03", title: "Cómo procesas lo que llega", bg: "#DD0200", fg: "#ffffff" },
   { n: "04", title: "Tu contexto",                bg: "#1A0706", fg: "#ffffff" },
 ] as const;
@@ -28,7 +28,7 @@ export function ConsultaStackedLayout() {
         [data-consulta-stacked] #consulta-flujo [class*="prompt"] { color: #0a0c12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="eyebrow"] { color: rgba(10,12,18,0.5) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="helper"] { color: rgba(10,12,18,0.72) !important; }
-        [data-consulta-stacked] #consulta-flujo [class*="navPrimarySolidInner"] { background: #ff4b0b !important; color: #070a12 !important; }
+        [data-consulta-stacked] #consulta-flujo [class*="navPrimarySolidInner"] { background: #ff4b0b !important; color: #ffffff !important; }
         [data-consulta-stacked] #consulta-flujo [class*="fill"] { background: linear-gradient(90deg,#1A0706,#DD0200) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="segmentDone"],[data-consulta-stacked] #consulta-flujo [class*="segmentCurrent"] { background: #0a0c12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="navLightDock"] { background: rgba(255,255,255,0.96) !important; border: 1px solid rgba(0,0,0,0.06) !important; }

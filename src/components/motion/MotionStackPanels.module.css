@@ -137,7 +137,7 @@
   box-shadow: -4px 0 0 0 var(--brand-on-flame);
 }
 
-/* Sesiones naranjas: texto negro. El blanco sobre #ff4b0b queda en 3,35:1. */
+/* Sesiones naranjas: el texto usa --brand-on-flame (blanco). */
 [id="saberes"] .stickyPanelAccent .kickerOnAccent,
 [id="saberes"] .stickyPanelAccent .titleRow,
 [id="saberes"] .stickyPanelAccent .bodyOnAccent,
@@ -449,7 +449,7 @@
   border: 1px solid #fff;
   border-radius: 5px;
   background: #fff;
-  color: var(--brand-on-flame, #070a12);
+  color: #070a12;
   font-family: var(--font-sans-family), sans-serif;
   font-size: 1rem;
   font-weight: 600;
@@ -465,6 +465,7 @@
 .precisandoAllBtn:hover {
   background: var(--brand-flame);
   border-color: var(--brand-flame);
+  color: #fff;
   transform: translateY(-2px);
 }
 

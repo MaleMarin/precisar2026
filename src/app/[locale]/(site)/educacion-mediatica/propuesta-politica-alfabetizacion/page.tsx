@@ -157,7 +157,7 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
           text-decoration: none;
         }
         .agendaAmiDownload:hover {
-          background: var(--brand-on-flame);
+          background: #070a12;
           color: var(--brand-flame);
         }
         .agendaAmiTwoCol {

@@ -342,8 +342,8 @@ export default function HubCylinder() {
               onClick={closeExpand}
               className={styles.closeBtn}
               style={{
-                color: expIsFlame ? "rgba(7,10,18,0.72)" : isLight ? "rgba(245,242,236,0.6)" : "rgba(10,12,18,0.5)",
-                borderColor: expIsFlame ? "rgba(7,10,18,0.28)" : isLight ? "rgba(245,242,236,0.25)" : "rgba(10,12,18,0.2)",
+                color: expIsFlame ? "rgba(255,255,255,0.82)" : isLight ? "rgba(245,242,236,0.6)" : "rgba(10,12,18,0.5)",
+                borderColor: expIsFlame ? "rgba(255,255,255,0.4)" : isLight ? "rgba(245,242,236,0.25)" : "rgba(10,12,18,0.2)",
               }}
             >
               {t("backToHub")}
@@ -351,7 +351,7 @@ export default function HubCylinder() {
             <p
               className={styles.expandCounter}
               style={{
-                color: expIsFlame ? "rgba(7,10,18,0.45)" : isLight ? "rgba(245,242,236,0.3)" : "rgba(10,12,18,0.3)",
+                color: expIsFlame ? "rgba(255,255,255,0.55)" : isLight ? "rgba(245,242,236,0.3)" : "rgba(10,12,18,0.3)",
               }}
             >
               {String(expandedIdx + 1).padStart(2, "0")} / {N}
@@ -388,8 +388,8 @@ export default function HubCylinder() {
               <p
                 className={styles.groupLabel}
                 style={{
-                  color: expIsFlame ? "rgba(7,10,18,0.72)" : isLight ? "rgba(245,242,236,0.7)" : "var(--brand-flame-text)",
-                  borderTopColor: expIsFlame ? "rgba(7,10,18,0.14)" : isLight ? "rgba(245,242,236,0.1)" : "rgba(10,12,18,0.1)",
+                  color: expIsFlame ? "rgba(255,255,255,0.82)" : isLight ? "rgba(245,242,236,0.7)" : "var(--brand-flame-text)",
+                  borderTopColor: expIsFlame ? "rgba(255,255,255,0.22)" : isLight ? "rgba(245,242,236,0.1)" : "rgba(10,12,18,0.1)",
                 }}
               >
                 {group.label}
@@ -398,7 +398,7 @@ export default function HubCylinder() {
                 {group.items.map((item, ii) => {
                   const itemStyle = {
                     color: expIsFlame ? "var(--brand-on-flame)" : isLight ? "#F5F2EC" : "rgba(10,12,18,0.68)",
-                    borderBottomColor: expIsFlame ? "rgba(7,10,18,0.14)" : isLight ? "rgba(245,242,236,0.1)" : "rgba(10,12,18,0.1)",
+                    borderBottomColor: expIsFlame ? "rgba(255,255,255,0.22)" : isLight ? "rgba(245,242,236,0.1)" : "rgba(10,12,18,0.1)",
                   } as const;
                   const dotStyle = {
                     background: expIsFlame ? "var(--brand-on-flame)" : isLight ? "#F5F2EC" : "var(--brand-flame)",
@@ -443,8 +443,8 @@ export default function HubCylinder() {
                 type="button"
                 className={styles.expandNavBtn}
                 style={{
-                  color: expIsFlame ? "rgba(7,10,18,0.72)" : isLight ? "rgba(245,242,236,0.6)" : "rgba(10,12,18,0.5)",
-                  borderColor: expIsFlame ? "rgba(7,10,18,0.28)" : isLight ? "rgba(245,242,236,0.2)" : "rgba(10,12,18,0.15)",
+                  color: expIsFlame ? "rgba(255,255,255,0.82)" : isLight ? "rgba(245,242,236,0.6)" : "rgba(10,12,18,0.5)",
+                  borderColor: expIsFlame ? "rgba(255,255,255,0.4)" : isLight ? "rgba(245,242,236,0.2)" : "rgba(10,12,18,0.15)",
                 }}
                 onClick={() => {
                   setExpandedIdx(expandedIdx - 1);

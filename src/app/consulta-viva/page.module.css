@@ -83,7 +83,7 @@
 }
 
 .inlineLink:hover {
-  color: var(--brand-on-flame, #070a12);
+  color: #070a12;
   text-decoration-color: rgba(83, 230, 212, 0.45);
 }
 
