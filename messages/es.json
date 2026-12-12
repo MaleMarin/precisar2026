@@ -1063,9 +1063,9 @@
   "programsHub": {
     "metaTitle": "Revela",
     "metaDescription": "Revela, de Precisar: experiencias interactivas para comprender el mundo digital. Muestras portátiles para plazas, bibliotecas, espacios educativos, empresas y territorios.",
-    "heroEyebrow": "■ REVELA · PROGRAMA 02",
-    "heroTitle": "Haz visible lo invisible",
-    "heroSub": "Experiencias interactivas para comprender el mundo digital.",
+    "heroEyebrow": "■ PROGRAMA 02",
+    "heroTitle": "Revela",
+    "heroSub": "Haz visible lo invisible.",
     "statSub": "Diseñada para cualquier espacio.",
     "body1": "Revela es una iniciativa de Precisar que invita a experimentar y descubrir cómo la información, los algoritmos y la inteligencia artificial intervienen en nuestra vida cotidiana. A través de experiencias interactivas, participativas e itinerantes, permite hacer visible aquello que normalmente no vemos, fortaleciendo nuestra capacidad de comprender, cuestionar y decidir con autonomía.",
     "body2": "No solo exponemos contenidos; creamos espacios de diálogo y acción. Traducimos conceptos complejos, como la desinformación (integridad informativa), la IA y la privacidad, en experiencias sensoriales accesibles que impulsan el uso responsable de la tecnología en la ciudadanía.",
@@ -1074,7 +1074,7 @@
     "cylinder": {
       "topTitle": "Revela",
       "topHint": "arrastra para girar",
-      "clickHint": "click para leer →",
+      "clickHint": "haz clic para leer →",
       "prevSection": "Sección anterior",
       "nextSection": "Sección siguiente",
       "sectionsAria": "Secciones",
@@ -1095,7 +1095,7 @@
       "sections": [
         {
           "kicker": "01 · Introducción",
-          "title": "Cultura digital\nque viaja",
+          "title": "Haz visible\nlo invisible",
           "subItinerantes": true,
           "subSuffix": " Para cualquier espacio.",
           "body": "En Revela nos sumergimos en la cultura digital a través de muestras interactivas y temáticas. Cada una es portátil y está diseñada para explorar cómo los medios y la tecnología influyen en nuestra sociedad, llevando el conocimiento directamente a eventos, municipios, espacios públicos y más.",
@@ -1217,7 +1217,7 @@
           "kicker": "05 · Personalización",
           "title": "Ediciones\ntemáticas",
           "sub": "Desinformación (integridad informativa) · IA · Comunitaria",
-          "body": "Revela ofrece tres paquetes modulares, Pixel, Vector y Holo, que se ajustan al espacio, la duración y el público del evento.",
+          "body": "Revela se adapta a cada comunidad: ediciones temáticas, una edición comunitaria y componentes a la carta.",
           "groups": [
             {
               "label": "Ediciones temáticas",
