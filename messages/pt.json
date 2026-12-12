@@ -1172,24 +1172,24 @@
       "sections": [
         {
           "kicker": "O que você vê",
-          "title": "O que você vê",
-          "sub": "Recebemos a realidade ou uma forma de contá-la?",
-          "body": "Descubra como as decisões sobre o que mostrar, omitir e apresentar influenciam nossa percepção.",
+          "title": "Como a informação é construída?",
+          "sub": "",
+          "body": "Compreenda como imagens, palavras e dados influenciam nossa interpretação.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "Fora do quadro.",
-                  "text": "Uma fotografia pode contar histórias diferentes conforme o que mostramos. Experimente enquadramentos e descubra a importância do contexto."
+                  "name": "Fora do quadro",
+                  "text": "Observe uma fotografia recortada e descubra a imagem completa. Aprenda por que o contexto importa."
                 },
                 {
-                  "name": "A fábrica de notícias.",
-                  "text": "Seja editor. Escolha títulos, fotografias e fontes. Descubra como se constrói uma notícia e por que um acontecimento pode ser apresentado de formas diferentes."
+                  "name": "A fábrica de notícias",
+                  "text": "Receba os mesmos fatos que outros participantes, escolha títulos, fotos e fontes e compare os resultados. Descubra decisões editoriais."
                 },
                 {
-                  "name": "Os números também contam histórias.",
-                  "text": "Experimente gráficos, porcentagens e escalas. Descubra como a apresentação dos dados muda nossa interpretação."
+                  "name": "Os mesmos dados, histórias diferentes",
+                  "text": "Mude a escala, as cores ou o período de um gráfico sem alterar os dados originais. Aprenda a interpretar sua apresentação."
                 }
               ]
             }
@@ -1199,24 +1199,24 @@
         },
         {
           "kicker": "O que escolhe você",
-          "title": "O que escolhe você",
-          "sub": "Por que vemos o que vemos?",
-          "body": "Cada busca, recomendação e conteúdo nas telas segue determinadas regras e decisões.",
+          "title": "Quem decide o que você vê?",
+          "sub": "",
+          "body": "Descubra as regras, a personalização e a ordem dos conteúdos nas telas.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "A máquina que escolhe.",
-                  "text": "Mude as regras de uma máquina de classificação e descubra como funciona um algoritmo."
+                  "name": "A máquina que escolhe",
+                  "text": "Mude as regras de uma máquina de classificação de fichas. Compreenda como funciona um algoritmo."
                 },
                 {
-                  "name": "Mesmo dia, realidades diferentes.",
-                  "text": "Compare duas plataformas simuladas e descubra por que pessoas diferentes podem receber informações distintas."
+                  "name": "Sua tela não é a minha",
+                  "text": "Compare duas redes sociais simuladas com interesses diferentes. Descubra a personalização da informação."
                 },
                 {
                   "name": "Quem aparece primeiro?",
-                  "text": "Experimente resultados de busca organizados por critérios diferentes e descubra por que o primeiro nem sempre é o mais adequado."
+                  "text": "Ordene resultados de busca por popularidade, relevância, publicidade ou atualidade. Avalie fontes além de sua posição."
                 }
               ]
             }
@@ -1226,24 +1226,24 @@
         },
         {
           "kicker": "O que parece real",
-          "title": "O que parece real",
-          "sub": "Como sabemos de onde vem o que vemos e ouvimos?",
-          "body": "A inteligência artificial transforma nossas possibilidades de aprender, criar e acessar informações. Também levanta novas perguntas sobre autenticidade e confiança.",
+          "title": "O que a inteligência artificial pode fazer?",
+          "sub": "",
+          "body": "Explore possibilidades, limites e usos com autonomia.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "O museu do que nunca aconteceu.",
-                  "text": "Explore imagens, relatos e documentos de acontecimentos fictícios. Descubra como foram criados e aprenda a investigar sua origem."
+                  "name": "O museu do que nunca aconteceu",
+                  "text": "Investigue imagens, documentos e áudios de acontecimentos fictícios. Aprenda a verificar a origem de conteúdos sintéticos."
                 },
                 {
-                  "name": "A mesma pergunta.",
-                  "text": "Compare respostas geradas por inteligência artificial. Aprenda a solicitar fontes, reconhecer limitações e formular perguntas melhores."
+                  "name": "A IA tem razão?",
+                  "text": "Compare respostas de IA com fontes. Pratique a verificação de afirmações e o reconhecimento de erros."
                 },
                 {
-                  "name": "A IA que ajuda.",
-                  "text": "Descubra como usar essas ferramentas para compreender documentos, aprender, organizar informações e resolver situações cotidianas com autonomia."
+                  "name": "A IA que ajuda",
+                  "text": "Pratique o uso da IA para compreender uma carta, organizar informações ou aprender algo novo."
                 }
               ]
             }
@@ -1253,24 +1253,24 @@
         },
         {
           "kicker": "O que você deixa",
-          "title": "O que você deixa",
-          "sub": "O que acontece com as informações que compartilhamos?",
-          "body": "Interações com certos serviços digitais podem deixar rastros. Compreendê-los ajuda a tomar melhores decisões sobre privacidade.",
+          "title": "O que sabem sobre você?",
+          "sub": "",
+          "body": "Compreenda o valor dos dados pessoais e como proteger sua privacidade.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "A conta invisível.",
-                  "text": "Use um serviço digital simulado e receba uma conta que mostra não dinheiro, mas os dados que poderia entregar em troca."
+                  "name": "A conta invisível",
+                  "text": "Use um serviço fictício e receba uma conta com os dados que poderia entregar em vez de dinheiro."
                 },
                 {
                   "name": "Aceitar tudo?",
-                  "text": "Experimente permissões, aplicativos e configurações de privacidade. Descubra quais informações precisa compartilhar e quais pode proteger."
+                  "text": "Decida quais permissões conceder a aplicativos simulados. Aprenda a revisar acessos à localização, microfone e contatos."
                 },
                 {
-                  "name": "Sua identidade em peças.",
-                  "text": "Reconstrua um perfil fictício a partir de pequenos fragmentos de informação. Descubra como os dados podem se combinar para formar uma imagem de alguém."
+                  "name": "As peças da sua identidade",
+                  "text": "Reúna fragmentos de informação de uma pessoa fictícia e descubra como se constrói um perfil digital."
                 }
               ]
             }
@@ -1280,24 +1280,24 @@
         },
         {
           "kicker": "O que prende sua atenção",
-          "title": "O que prende sua atenção",
-          "sub": "Quem decide quanto tempo ficamos diante de uma tela?",
-          "body": "Explore como o design de aplicativos, as emoções e os hábitos influenciam nossa atenção e decisões.",
+          "title": "Quem controla sua atenção?",
+          "sub": "",
+          "body": "Reconheça como o design e as emoções influenciam hábitos e decisões.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "O túnel sem fim.",
-                  "text": "Compare dois aplicativos simulados com objetivos diferentes. Descubra como o design pode influenciar o tempo de uso."
+                  "name": "Mais cinco minutos?",
+                  "text": "Compare dois aplicativos simulados: um ajuda a concluir uma tarefa e o outro busca prolongar a interação."
                 },
                 {
-                  "name": "O botão das emoções.",
-                  "text": "Explore como mensagens diferentes sobre um mesmo acontecimento provocam reações distintas."
+                  "name": "O botão das emoções",
+                  "text": "Compare mensagens que provocam medo, indignação, curiosidade ou entusiasmo. Reconheça sua influência nas decisões."
                 },
                 {
                   "name": "Você compartilharia?",
-                  "text": "Enfrente situações cotidianas, mensagens surpreendentes, ofertas e conteúdos suspeitos. Decida o que fazer e descubra ferramentas para agir com segurança."
+                  "text": "Decida se vai compartilhar, verificar ou ignorar mensagens simuladas de familiares, instituições e comércios. Pratique a verificação."
                 }
               ]
             }
@@ -1307,24 +1307,24 @@
         },
         {
           "kicker": "O que você pode mudar",
-          "title": "O que você pode mudar",
-          "sub": "A tecnologia também pode ser construída de outra forma.",
-          "body": "Não somos apenas consumidores de informação e tecnologia. Podemos criar, participar e contribuir para melhorar nossa sociedade.",
+          "title": "O que podemos mudar?",
+          "sub": "",
+          "body": "Participe, crie e colabore para melhorar nossa relação com a tecnologia.",
           "groups": [
             {
               "label": "Experiências",
               "items": [
                 {
-                  "name": "Crie sua própria plataforma.",
-                  "text": "Imagine uma plataforma digital e decida suas regras, como protegeria dados e quais ferramentas ofereceria."
+                  "name": "Se a rede social fosse sua",
+                  "text": "Desenhe regras de uma plataforma imaginária: publicidade, privacidade, recomendações e conteúdos enganosos."
                 },
                 {
-                  "name": "Gerações conectadas.",
-                  "text": "Compartilhe conhecimentos e resolva desafios com pessoas de diferentes idades. Todas as gerações têm algo a ensinar e aprender."
+                  "name": "Gerações conectadas",
+                  "text": "Resolva um desafio com pessoas de diferentes idades, trocando informações e habilidades."
                 },
                 {
-                  "name": "O que preciso compreender.",
-                  "text": "Compartilhe voluntariamente perguntas, experiências e dificuldades. Um espaço de escuta para conhecer necessidades reais."
+                  "name": "Sua voz conta",
+                  "text": "Identifique um problema da comunidade, investigue informações, construa uma proposta e decida como comunicá-la de forma responsável."
                 }
               ]
             }
@@ -1545,48 +1545,50 @@
         "label": "05. Uma experiência, muitas formas de chegar",
         "title": "Revela se adapta ao seu espaço.",
         "paras": [
-          "Uma biblioteca, praça, escola, centro cultural ou espaço de trabalho pode se transformar em um lugar de descoberta.",
-          "Revela é concebido como um programa modular e itinerante. As experiências podem ser organizadas em diferentes formatos conforme o espaço, as necessidades do público e os objetivos de aprendizagem."
+          "Os seis temas definem o que aprender. As 18 experiências são as atividades. Os formatos são maneiras de reuni-las e levá-las às pessoas.",
+          "Uma estação pode receber várias experiências. Selecionamos e adaptamos conteúdos ao público, espaço, tempo e recursos disponíveis."
         ],
         "formats": [
           {
             "name": "Revela em uma caixa",
-            "tagline": "Pequena por fora. Grande em descobertas.",
+            "tagline": "Pequena por fora. Grande em descobertas",
             "paras": [
-              "Uma proposta de materiais transportáveis que reúne atividades, objetos, jogos, cartões, recursos digitais e guias de facilitação.",
-              "Pensada para que bibliotecas, instituições de ensino e organizações comunitárias possam desenvolver suas próprias experiências."
+              "Uma caixa educativa reutilizável com módulos intercambiáveis: cartas, objetos, jogos, cartazes dobráveis, casos cotidianos e missões.",
+              "Inclui manual de facilitação, alternativas acessíveis, recursos imprimíveis e baixáveis e instrumentos de avaliação. Pensada principalmente para funcionar sem conexão ou equipamentos da Precisar.",
+              "Pode ser temática, personalizada ou integral, com módulos de atualização e possíveis empréstimos. As adaptações físicas exigem validação."
             ],
             "status": "Formato em desenvolvimento."
           },
           {
             "name": "Revela Essencial",
-            "tagline": "Grandes perguntas em pequenos espaços.",
+            "tagline": "Grandes perguntas em pequenos espaços",
             "paras": [
-              "Uma instalação compacta que combina experiências selecionadas, materiais visuais e atividades interativas.",
-              "Pensada para bibliotecas, salas comunitárias, instituições de ensino e espaços de circulação."
+              "Instalação compacta de montagem rápida com cartazes, uma tela audiovisual e duas experiências interativas.",
+              "Para bibliotecas, feiras, salas comunitárias e espaços educativos. Pode incluir objetos manipuláveis, guias, atividades facilitadas e avaliação breve."
             ]
           },
           {
             "name": "Revela Experiência",
-            "tagline": "Um percurso para descobrir e compartilhar.",
+            "tagline": "Um percurso para descobrir e compartilhar",
             "paras": [
-              "Diferentes estações interativas permitem explorar informações, inteligência artificial, algoritmos e nossa relação com a tecnologia.",
-              "Pensada para centros culturais, municípios, universidades, instituições e encontros comunitários."
+              "Percurso modular com três cartazes, três telas audiovisuais e três estações interativas que podem receber atividades diferentes.",
+              "Para municípios, universidades, centros culturais e empresas. Permite missões, oficinas, conversas e avaliação conforme o espaço e o público."
             ]
           },
           {
             "name": "Revela Imersivo",
-            "tagline": "Entre, experimente e olhe de outra forma.",
+            "tagline": "Entre, experimente e olhe de outra forma",
             "paras": [
-              "Um percurso amplo que combina instalações, objetos interativos, conteúdos audiovisuais, simulações e espaços de conversa.",
-              "Pensado para exposições de maior duração, centros culturais e espaços educativos."
+              "Percurso amplo com cartazes visuais, três telas audiovisuais, quatro estações interativas e uma área central de conversa.",
+              "Para exposições de longa duração e programas territoriais. Pode incluir objetos, missões colaborativas, escuta, projeções e experiências sensoriais conforme viabilidade e orçamento."
             ]
           },
           {
             "name": "Revela em casa",
-            "tagline": "A curiosidade não termina quando você sai.",
+            "tagline": "A curiosidade não termina quando você sai",
             "paras": [
-              "Uma futura plataforma de experiências interativas, jogos e recursos educativos para continuar descobrindo de qualquer lugar."
+              "A futura plataforma em precisar.net/revela oferecerá jogos, simulações, materiais imprimíveis e guias para aprender de qualquer lugar.",
+              "Também poderá servir de suporte comum às estações digitais das instalações. Não exige visita prévia a uma exposição."
             ],
             "status": "Em desenvolvimento."
           }
