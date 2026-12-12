@@ -8,6 +8,8 @@ import styles from "./RevelaPage.module.css";
 import HubCylinder from "./HubCylinder";
 
 type Item = { name: string; text: string };
+type ExperienceGroup = { title: string; sub?: string; body: string; groups: { label: string; items: (string | Item)[] }[] };
+type TechnicalFormat = { id: string; items: string[]; espacio: string; instalacion: string; duracion: string; audiencia: string };
 type LinkItem = Item & { href: string };
 type Format = { name: string; tagline: string; paras: string[]; status?: string };
 type Block = {
@@ -99,8 +101,35 @@ function TwoCol({
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
-  setRequestLocale((await params).locale);
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations("programsHub");
+  if (!t.has("page")) {
+    return (
+      <div className={shell.page} data-program="hub">
+        <header className={shell.hero} aria-labelledby="hub-hero-title">
+          <div className={shell.heroInner}>
+            <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
+            <h1 id="hub-hero-title" className={shell.heroTitle}>{t("heroTitle")}</h1>
+            <p className={shell.heroSub}>{t("heroSub")}</p>
+          </div>
+        </header>
+        <section className={`${shell.queEs} ${shell.padSection}`}>
+          <div className={shell.inner}>
+            <p className={shell.bodyText}>{t("body1")}</p>
+            <p className={shell.bodyText}>{t("body2")}</p>
+          </div>
+        </section>
+        <section aria-label={t("interactiveAria")}><HubCylinder /></section>
+        <section className={shell.cta}>
+          <div className={shell.ctaInner}>
+            <h2 className={shell.ctaTitle}>{t("ctaTitle")}</h2>
+            <FooterContactLink className={shell.ctaBtn}>{t("ctaTitle")}</FooterContactLink>
+          </div>
+        </section>
+      </div>
+    );
+  }
   const page = t.raw("page") as Record<string, Block> & {
     introTitle: string;
     intro: string[];
@@ -108,18 +137,44 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     closing: { title: string; desc: string; by: string; motto: string };
   };
   const { s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13 } = page;
+  const experiences = t.raw("cylinder.sections") as ExperienceGroup[];
+  const technical = t.raw("modelos.items") as TechnicalFormat[];
+  const ui = locale === "pt" ? {
+    explore:"Explorar as experiências", contact:"Leve Revela ao seu espaço", index:"Nesta página", method:"Como aprendemos", formats:"Formatos", inclusion:"Acessibilidade", catalog:"Ver experiências", carousel:"Explorar no carrossel", specs:"Especificações técnicas", estimated:"Estimativas de projeto, sujeitas à validação. Não representam participação efetiva.", space:"Espaço", setup:"Montagem", duration:"Duração", capacity:"Capacidade estimada por dia", panelNote:"Quantidade e disposição de painéis e cartazes a confirmar."
+  } : locale === "en" ? {
+    explore:"Explore the experiences", contact:"Bring Revela to your space", index:"On this page", method:"How we learn", formats:"Formats", inclusion:"Accessibility", catalog:"View experiences", carousel:"Explore in the carousel", specs:"Technical specifications", estimated:"Design estimates, subject to validation. These are not actual attendance figures.", space:"Space", setup:"Setup", duration:"Duration", capacity:"Estimated daily capacity", panelNote:"The number and arrangement of panels and posters are to be confirmed."
+  } : {
+    explore:"Explora las experiencias", contact:"Lleva Revela a tu espacio", index:"En esta página", method:"Cómo aprendemos", formats:"Formatos", inclusion:"Accesibilidad", catalog:"Ver experiencias", carousel:"Explorar en el carrusel", specs:"Especificaciones técnicas", estimated:"Estimaciones de diseño, sujetas a validación. No corresponden a cifras de participación efectiva.", space:"Espacio", setup:"Montaje", duration:"Duración", capacity:"Capacidad diaria estimada", panelNote:"Cantidad y disposición de paneles y carteles por confirmar."
+  };
+  const formatNames: Record<string, string> = { pixel:s05.formats?.[1]?.name ?? "Pixel", vector:s05.formats?.[2]?.name ?? "Vector", holo:s05.formats?.[3]?.name ?? "Holo" };
 
   return (
     <div className={shell.page} data-program="hub">
-      <header className={shell.hero} aria-labelledby="hub-hero-title">
-        <div className={shell.heroInner}>
-          <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
-          <h1 id="hub-hero-title" className={shell.heroTitle}>
-            {t("heroTitle")}
-          </h1>
-          <p className={shell.heroSub}>{t("heroSub")}</p>
+      <header className={`${shell.hero} ${styles.revelaHero}`} aria-labelledby="hub-hero-title">
+        <div className={`${shell.heroInner} ${styles.heroLayout}`}>
+          <div className={styles.heroCopy}>
+            <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
+            <h1 id="hub-hero-title" className={`${shell.heroTitle} ${styles.heroName}`}>{t("heroTitle")}</h1>
+            <p className={styles.heroSlogan}>{t("heroSub")}</p>
+            <p className={styles.heroDescriptor}>{page.introTitle}</p>
+            <div className={styles.heroActions}>
+              <a href="#revela-02" className={styles.primaryAction}>{ui.explore} <span aria-hidden="true">↓</span></a>
+              <a href="#hub-cta-title" className={styles.secondaryAction}>{ui.contact}</a>
+            </div>
+          </div>
+          <div className={styles.heroArtwork} aria-hidden="true">
+            <div className={styles.artFrameA} /><div className={styles.artFrameB} /><div className={styles.artFrameC} />
+            <div className={styles.artCenter}>?</div><div className={styles.artDot} />
+          </div>
         </div>
       </header>
+      <nav className={styles.sectionNav} aria-label={ui.index}>
+        <div className={styles.navInner}>
+          <a href="#revela-02">{ui.explore}</a><a href="#revela-03">{ui.method}</a>
+          <a href="#revela-04">{ui.inclusion}</a><a href="#revela-05">{ui.formats}</a>
+          <a href="#hub-cta-title">{ui.contact}</a>
+        </div>
+      </nav>
 
       <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-intro">
         <div className={`${styles.inner} ${styles.grid}`}>
@@ -144,9 +199,37 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
 
-      <section aria-label={t("interactiveAria")} style={{ background: "#1a1d26" }}>
-        <HubCylinder />
-        <p className={styles.note}>{s02.note}</p>
+      <section className={styles.catalog} aria-label={t("interactiveAria")}>
+        <div className={styles.inner}>
+          <div className={styles.experienceGrid}>
+            {experiences.map((group, i) => (
+              <details key={group.title} className={styles.experienceCard} data-theme={i % 3}>
+                <summary className={styles.experienceSummary}>
+                  <span className={styles.expNumber}>{String(i + 1).padStart(2, "0")}</span>
+                  <span className={styles.expArt} data-art={i} aria-hidden="true"><i /><i /><i /></span>
+                  <span className={styles.expTitle}>{group.title.replace(/\n/g, " ")}</span>
+                  {group.sub ? <span className={styles.expQuestion}>{group.sub}</span> : null}
+                  <span className={styles.expLink}>{ui.catalog} <span aria-hidden="true">+</span></span>
+                </summary>
+                <div className={styles.expDetails}>
+                  <p>{group.body}</p>
+                  {group.groups.map((g) => (
+                    <div key={g.label}>
+                      <h3>{g.label}</h3>
+                      <ul>{g.items.map((item, index) => (
+                        <li key={index}>{typeof item === "string" ? item : <><strong>{item.name}</strong> {item.text}</>}</li>
+                      ))}</ul>
+                    </div>
+                  ))}
+                </div>
+              </details>
+            ))}
+          </div>
+          <p className={styles.catalogNote}>{s02.note}</p>
+          <details className={styles.optionalCarousel}>
+            <summary>{ui.carousel}</summary><HubCylinder />
+          </details>
+        </div>
       </section>
 
       <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-03">
@@ -194,6 +277,25 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
               </div>
             ))}
           </div>
+          <details className={styles.techDetails}>
+            <summary>{ui.specs}</summary>
+            <p className={styles.para}>{ui.estimated}</p>
+            <div className={styles.techGrid}>
+              {technical.map((f) => (
+                <article key={f.id} className={styles.techCard}>
+                  <h3 className={styles.cardTitle}>{formatNames[f.id]}</h3>
+                  <dl>
+                    <dt>{ui.space}</dt><dd>{f.espacio}</dd>
+                    <dt>{ui.setup}</dt><dd>{f.instalacion}</dd>
+                    <dt>{ui.duration}</dt><dd>{f.duracion}</dd>
+                    <dt>{ui.capacity}</dt><dd>{f.audiencia}</dd>
+                  </dl>
+                  <ul>{f.items.map((item) => <li key={item}>{item}</li>)}</ul>
+                  {f.id === "holo" ? <p className={styles.cardText}>{ui.panelNote}</p> : null}
+                </article>
+              ))}
+            </div>
+          </details>
         </div>
       </section>
 
