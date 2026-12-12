@@ -73,7 +73,7 @@
     "ccLicenseName": "Creative Commons Atribución 4.0 Internacional (CC BY 4.0)",
     "ccLicenseAfter": ".",
     "newsletterHeading": "Newsletter",
-    "newsletterTitle": "Hay conversaciones que no caben en un post.",
+    "newsletterTitle": "Hay conversaciones que no caben en un post",
     "newsletterBody": "Únete a nuestra comunidad y recibe análisis más profundos, recursos exclusivos y perspectivas del entorno digital.",
     "newsletterThanks": "Tu suscripción quedó registrada.",
     "newsletterErrorTimeout": "No pudimos enviar la información. Inténtalo nuevamente.",
@@ -216,13 +216,13 @@
     "cultura": "Cultura"
   },
   "homeMarquee": {
-    "headline": "La información no llega sola.",
+    "headline": "La información no llega sola",
     "headlineLines": [
       "La",
       "información",
       "no",
       "llega",
-      "sola."
+      "sola"
     ],
     "bridgeBefore": "Para ",
     "bridgeName": "Precisar",
@@ -933,7 +933,7 @@
       "heroTitleLine2": "en el ecosistema digital",
       "heroSub": "Herramientas para identificar, analizar y verificar la información que circula en el mundo digital.",
       "heroStatLabel": "talleres disponibles",
-      "statWord": "Crítico.",
+      "statWord": "Crítico",
       "statSub": "Competente. Informado.",
       "introParas": [
         "Para enfrentar este desafío, se han creado cursos diseñados para transformar a los participantes en consumidores críticos y competentes, entregándoles las herramientas necesarias para identificar, analizar y verificar la información que encuentran en el ecosistema digital actual.",
@@ -1050,7 +1050,7 @@
           "desc": "Al dominar el pensamiento crítico, tus colaboradores se convierten en agentes de apoyo en sus comunidades y familias, contribuyendo a una sociedad mejor informada."
         }
       ],
-      "ctaTitle": "Adapta el programa a las necesidades específicas de tu institución.",
+      "ctaTitle": "Adapta el programa a las necesidades específicas de tu institución",
       "ctaSteps": [
         "01 Solicita una propuesta detallada.",
         "02 Coordinamos una presentación.",
@@ -1068,7 +1068,7 @@
     "body1": "En el Hub Digital Consciente transformamos la cultura digital en experiencias tangibles. A través de muestras interactivas y portátiles, exploramos el impacto de la tecnología en nuestra sociedad, llevando el conocimiento especializado directamente a eventos, municipios y espacios públicos.",
     "body2": "No solo exponemos contenidos; creamos espacios de diálogo y acción. Traducimos conceptos complejos, como la desinformación (integridad informativa), la IA y la privacidad, en experiencias sensoriales accesibles que impulsan el uso responsable de la tecnología en la ciudadanía.",
     "interactiveAria": "Exploración interactiva del Hub Digital Consciente",
-    "ctaTitle": "Lleva el Hub Digital Consciente a tu espacio.",
+    "ctaTitle": "Lleva el Hub Digital Consciente a tu espacio",
     "cylinder": {
       "topTitle": "El Hub en 360°",
       "topHint": "arrastra para girar",
@@ -1495,7 +1495,7 @@
         "text": "Diseñamos el programa a medida de las necesidades específicas de tu organización."
       }
     ],
-    "ctaTitle": "Lleva este programa a tu institución pública.",
+    "ctaTitle": "Lleva este programa a tu institución pública",
     "ctaAside": "Estamos listos para adaptar el programa a las necesidades específicas de tu institución. Contáctanos para coordinar.",
     "collaborateCta": "Colabora con nosotros"
   },
@@ -2725,7 +2725,7 @@
   "notFound": {
     "metaTitle": "No encontramos esta página",
     "label": "ERROR 404",
-    "title": "NO ENCONTRAMOS ESTA PÁGINA.",
+    "title": "NO ENCONTRAMOS ESTA PÁGINA",
     "body": "Puede que el enlace haya cambiado o que la dirección no exista.",
     "cta": "VOLVER AL INICIO →"
   }

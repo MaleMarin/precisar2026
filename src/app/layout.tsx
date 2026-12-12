@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, IBM_Plex_Mono, Inter, Syne } from "next/font/google";
+import { DM_Sans, IBM_Plex_Mono, Inter, Urbanist } from "next/font/google";
 import "@/styles/precisar-design-tokens.css";
 import "./globals.css";
 import rootShell from "./root-layout.module.css";
@@ -15,7 +15,7 @@ const sans = DM_Sans({
   weight: ["400", "500", "600", "700"],
 });
 
-const display = Syne({
+const display = Urbanist({
   variable: "--font-display-family",
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
