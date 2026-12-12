@@ -1173,24 +1173,24 @@
       "sections": [
         {
           "kicker": "What you see",
-          "title": "What you see",
-          "sub": "Do we receive reality or a way of telling it?",
-          "body": "Discover how decisions about what to show, omit and present shape our perception.",
+          "title": "How is information constructed?",
+          "sub": "",
+          "body": "Understand how images, words and data shape interpretation.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "Out of frame.",
-                  "text": "The same photograph can tell different stories depending on what we show. Try different frames and discover the importance of context."
+                  "name": "Out of frame",
+                  "text": "Look at a cropped photograph and then discover the full image. Learn why context matters."
                 },
                 {
-                  "name": "The news factory.",
-                  "text": "Become an editor. Choose headlines, photographs and sources. Discover how news is constructed and why one event can be presented in different ways."
+                  "name": "The news factory",
+                  "text": "Receive the same facts as other participants, choose headlines, photographs and sources, and compare the results. Discover editorial decisions."
                 },
                 {
-                  "name": "Numbers tell stories too.",
-                  "text": "Experiment with charts, percentages and scales. Discover how data presentation can change interpretation."
+                  "name": "Same data, different stories",
+                  "text": "Change a chart’s scale, colours or time period without altering the original data. Learn to interpret its presentation."
                 }
               ]
             }
@@ -1200,24 +1200,24 @@
         },
         {
           "kicker": "What chooses you",
-          "title": "What chooses you",
-          "sub": "Why do we see what we see?",
-          "body": "Every search, recommendation and piece of content on our screens follows certain rules and decisions.",
+          "title": "Who decides what you see?",
+          "sub": "",
+          "body": "Explore the rules, personalisation and ranking behind screen content.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "The choosing machine.",
-                  "text": "Change the rules of a sorting machine and discover how an algorithm works."
+                  "name": "The choosing machine",
+                  "text": "Change the rules of a token-sorting machine. Understand how an algorithm works."
                 },
                 {
-                  "name": "Same day, different realities.",
-                  "text": "Compare two simulated platforms and discover why different people can receive different information."
+                  "name": "Your screen is not mine",
+                  "text": "Compare two simulated social feeds based on different interests. Discover personalisation."
                 },
                 {
                   "name": "Who comes first?",
-                  "text": "Experiment with search results organised by different criteria and discover why the first result is not always the most suitable."
+                  "text": "Rank search results by popularity, relevance, advertising or recency. Evaluate sources beyond their ranking."
                 }
               ]
             }
@@ -1227,24 +1227,24 @@
         },
         {
           "kicker": "What seems real",
-          "title": "What seems real",
-          "sub": "How do we know where what we see and hear comes from?",
-          "body": "Artificial intelligence is transforming how we learn, create and access information. It also raises new questions about authenticity and trust.",
+          "title": "What can artificial intelligence do?",
+          "sub": "",
+          "body": "Explore its opportunities, limitations and responsible use.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "The museum of what never happened.",
-                  "text": "Explore images, stories and documents about fictional events. Discover how they were created and learn to investigate their origins."
+                  "name": "The museum of what never happened",
+                  "text": "Investigate images, documents and audio of fictional events. Learn to check the origin of synthetic content."
                 },
                 {
-                  "name": "The same question.",
-                  "text": "Compare different AI-generated answers. Learn to ask for sources, recognise limitations and ask better questions."
+                  "name": "Is AI right?",
+                  "text": "Compare AI answers against sources. Practise checking claims and recognising errors."
                 },
                 {
-                  "name": "AI that helps.",
-                  "text": "Discover how these tools can help you understand documents, learn, organise information and handle everyday situations more autonomously."
+                  "name": "AI that helps",
+                  "text": "Practise using AI to understand a letter, organise information or learn something new."
                 }
               ]
             }
@@ -1254,24 +1254,24 @@
         },
         {
           "kicker": "What you leave behind",
-          "title": "What you leave behind",
-          "sub": "What happens to the information we share?",
-          "body": "Interactions with certain digital services can leave traces. Understanding them helps us make better privacy decisions.",
+          "title": "What do they know about you?",
+          "sub": "",
+          "body": "Understand the value of personal data and how to protect privacy.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "The invisible bill.",
-                  "text": "Use a simulated digital service and receive a bill showing not money but the data you might give in return."
+                  "name": "The invisible bill",
+                  "text": "Use a fictional service and receive a receipt showing the data you might provide instead of money."
                 },
                 {
                   "name": "Accept everything?",
-                  "text": "Experiment with permissions, applications and privacy settings. Discover what information you need to share and what you can protect."
+                  "text": "Choose permissions for simulated apps. Learn to review location, microphone and contact access."
                 },
                 {
-                  "name": "Your identity in pieces.",
-                  "text": "Reconstruct a fictional profile from small pieces of information. Discover how data can be combined to build a picture of a person."
+                  "name": "The pieces of your identity",
+                  "text": "Combine small pieces of fictional personal information and discover how a digital profile is built."
                 }
               ]
             }
@@ -1281,24 +1281,24 @@
         },
         {
           "kicker": "What captures your attention",
-          "title": "What captures your attention",
-          "sub": "Who decides how long we stay in front of a screen?",
-          "body": "Explore how application design, emotions and habits can influence attention and decisions.",
+          "title": "Who controls your attention?",
+          "sub": "",
+          "body": "Recognise how design and emotions influence habits and decisions.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "The endless tunnel.",
-                  "text": "Compare two simulated applications with different goals. Discover how design can influence the time you spend using them."
+                  "name": "Five more minutes?",
+                  "text": "Compare two simulated apps: one helps complete a task, the other seeks to prolong interaction."
                 },
                 {
-                  "name": "The emotion button.",
-                  "text": "Explore how different messages about the same event can trigger different reactions."
+                  "name": "The emotion button",
+                  "text": "Compare messages that evoke fear, anger, curiosity or enthusiasm. Recognise their influence on decisions."
                 },
                 {
                   "name": "Would you share it?",
-                  "text": "Face everyday situations, surprising messages, offers and suspicious content. Decide what to do and discover tools to act more safely."
+                  "text": "Decide whether to share, check or ignore simulated messages from family, institutions and businesses. Practise verification."
                 }
               ]
             }
@@ -1308,24 +1308,24 @@
         },
         {
           "kicker": "What you can change",
-          "title": "What you can change",
-          "sub": "Technology can be built differently.",
-          "body": "We are not only consumers of information and technology. We can create, participate and contribute to improving society.",
+          "title": "What can we change?",
+          "sub": "",
+          "body": "Participate, create and collaborate to improve our relationship with technology.",
           "groups": [
             {
               "label": "Experiences",
               "items": [
                 {
-                  "name": "Design your own platform.",
-                  "text": "Imagine a digital platform and decide its rules, how it would protect data and what tools it would offer."
+                  "name": "If the social network were yours",
+                  "text": "Design the rules of an imaginary platform: advertising, privacy, recommendations and misleading content."
                 },
                 {
-                  "name": "Connected generations.",
-                  "text": "Share knowledge and solve challenges with people of different ages. Every generation has something to teach and learn."
+                  "name": "Connected generations",
+                  "text": "Solve a challenge with people of different ages, exchanging information and skills."
                 },
                 {
-                  "name": "What I need to understand.",
-                  "text": "Voluntarily share questions, experiences and difficulties. A listening space for understanding people's real needs."
+                  "name": "Your voice matters",
+                  "text": "Identify a community problem, investigate information, build a proposal and decide how to communicate it responsibly."
                 }
               ]
             }
@@ -1546,48 +1546,50 @@
         "label": "05. One experience, many ways to reach people",
         "title": "Revela adapts to your space.",
         "paras": [
-          "A library, square, school, cultural centre or workplace can become a place of discovery.",
-          "Revela is designed as a modular, travelling programme. Experiences can be arranged in different formats according to the space, audience needs and learning goals."
+          "The six topics define what to learn. The 18 experiences are the activities. Formats are ways to bring them together and reach people.",
+          "One station can host several experiences. We select and adapt content to the audience, space, time and available resources."
         ],
         "formats": [
           {
             "name": "Revela in a box",
-            "tagline": "Small outside. Big on discoveries.",
+            "tagline": "Small outside. Big on discoveries",
             "paras": [
-              "A proposal for portable materials including activities, objects, games, cards, digital resources and facilitation guides.",
-              "Designed so libraries, educational institutions and community organisations can run their own experiences."
+              "A reusable educational box with interchangeable modules: activity cards, objects, games, foldable posters, everyday cases and missions.",
+              "Includes a facilitation manual, accessible alternatives, printable and downloadable resources and evaluation tools. Designed primarily for offline use without Precisar equipment.",
+              "Thematic, customised or comprehensive boxes, update modules and possible loans. Physical adaptations require validation."
             ],
             "status": "Format in development."
           },
           {
             "name": "Revela Essential",
-            "tagline": "Big questions in small spaces.",
+            "tagline": "Big questions in small spaces",
             "paras": [
-              "A compact installation combining selected experiences, visual materials and interactive activities.",
-              "Designed for libraries, community rooms, educational institutions and circulation areas."
+              "A compact, quick-to-assemble installation with posters, one audiovisual screen and two interactive experiences.",
+              "For libraries, fairs, community rooms and educational spaces. Can include hands-on objects, guides, facilitated activities and short evaluations."
             ]
           },
           {
             "name": "Revela Experience",
-            "tagline": "A journey to discover and share.",
+            "tagline": "A journey to discover and share",
             "paras": [
-              "Interactive stations explore information, artificial intelligence, algorithms and our relationship with technology.",
-              "Designed for cultural centres, municipalities, universities, institutions and community gatherings."
+              "A modular journey with three posters, three audiovisual screens and three interactive stations that can host different activities.",
+              "For municipalities, universities, cultural centres and companies. Supports missions, workshops, conversations and evaluation depending on space and audience."
             ]
           },
           {
             "name": "Revela Immersive",
-            "tagline": "Enter, experiment and see differently.",
+            "tagline": "Enter, experiment and see differently",
             "paras": [
-              "An extended journey combining installations, interactive objects, audiovisual content, simulations and conversation spaces.",
-              "Designed for longer exhibitions, cultural centres and educational spaces."
+              "An extended journey with visual posters, three audiovisual screens, four interactive stations and a central conversation area.",
+              "For longer exhibitions and local programmes. Can include objects, collaborative missions, listening, projections and sensory experiences subject to feasibility and budget."
             ]
           },
           {
             "name": "Revela at home",
-            "tagline": "Curiosity does not end when you leave.",
+            "tagline": "Curiosity does not end when you leave",
             "paras": [
-              "A future platform of interactive experiences, games and educational resources to keep discovering from anywhere."
+              "The future platform at precisar.net/revela will offer games, simulations, printable materials and guides for learning anywhere.",
+              "It may also provide shared software for digital installation stations. No previous exhibition visit required."
             ],
             "status": "In development."
           }
