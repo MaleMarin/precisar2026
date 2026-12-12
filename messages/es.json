@@ -137,7 +137,7 @@
     "cta": "Conoce nuestros programas:",
     "tileCta": "Conoce la propuesta",
     "stackLinkCiudades": "Ciudades Conectadas con Sentido: talleres y acompañamiento a municipios para fortalecer habilidades digitales en comunidad",
-    "stackLinkHub": "Revela: experiencias interactivas para comprender nuestra vida digital, pensadas para todas las generaciones y adaptables a cualquier espacio",
+    "stackLinkHub": "Revela: Experiencias interactivas para comprender nuestra vida digital.",
     "stackLinkAprender": "Aprender Digital: Nunca es Tarde, un programa para personas mayores que quieren conectarse con más seguridad y autonomía",
     "stackLinkPensamientoCritico": "Educación mediática para docentes: herramientas y recursos para que los docentes lleven el pensamiento crítico al aula",
     "stackLinkFuncionarios": "Curso para Servidores Públicos: formación práctica en habilidades digitales para quienes trabajan en el Estado",
@@ -156,7 +156,7 @@
       },
       "hub": {
         "title": "Revela",
-        "body": "Experiencias interactivas para comprender nuestra vida digital. A través de instalaciones interactivas, juegos, objetos, historias y actividades participativas, hacemos visible cómo se construye la información, cómo funcionan los algoritmos, qué puede hacer la inteligencia artificial y de qué manera la tecnología interviene en nuestra vida cotidiana."
+        "body": "Experiencias interactivas para comprender nuestra vida digital. Explora cómo la información, los algoritmos y la inteligencia artificial intervienen en nuestras decisiones mediante juegos, instalaciones y actividades participativas."
       },
       "aprender": {
         "title": "Aprender Digital: Nunca es Tarde",
@@ -1061,14 +1061,14 @@
     }
   },
   "programsHub": {
-    "metaTitle": "Revela",
+    "metaTitle": "Revela — Haz visible lo invisible",
     "metaDescription": "Revela, de Precisar: experiencias interactivas para comprender nuestra vida digital. Para bibliotecas, plazas, escuelas, centros culturales y espacios de trabajo.",
     "heroEyebrow": "■ PROGRAMA 02",
     "heroTitle": "Revela",
     "heroSub": "Haz visible lo invisible.",
-    "statSub": "Diseñada para cualquier espacio.",
+    "statSub": "Formatos adaptables a distintos espacios.",
     "body1": "Revela es una iniciativa de Precisar que invita a experimentar y descubrir cómo la información, los algoritmos y la inteligencia artificial intervienen en nuestra vida cotidiana. A través de experiencias interactivas, participativas e itinerantes, permite hacer visible aquello que normalmente no vemos, fortaleciendo nuestra capacidad de comprender, cuestionar y decidir con autonomía.",
-    "body2": "No solo exponemos contenidos; creamos espacios de diálogo y acción. Traducimos conceptos complejos, como la desinformación (integridad informativa), la IA y la privacidad, en experiencias sensoriales accesibles que impulsan el uso responsable de la tecnología en la ciudadanía.",
+    "body2": "No solo exponemos contenidos; creamos espacios de diálogo y acción. Traducimos conceptos complejos, como la desinformación e integridad informativa, la IA y la privacidad, en experiencias sensoriales accesibles que impulsan el uso responsable de la tecnología en la ciudadanía.",
     "interactiveAria": "Seis formas de mirar lo que normalmente no vemos",
     "ctaTitle": "Lleva Revela a tu espacio",
     "cylinder": {
@@ -1264,13 +1264,13 @@
         "espacio": "Espacio",
         "instalacion": "Instalación",
         "duracion": "Duración",
-        "audiencia": "Audiencia"
+        "audiencia": "Capacidad diaria estimada"
       },
       "items": [
         {
           "id": "pixel",
           "nivel": "Básico",
-          "nombre": "PIXEL",
+          "nombre": "Revela Esencial",
           "subtitulo": "Espacios reducidos",
           "items": [
             "2 Carteles temáticos",
@@ -1285,7 +1285,7 @@
         {
           "id": "vector",
           "nivel": "Estándar",
-          "nombre": "VECTOR",
+          "nombre": "Revela Experiencia",
           "subtitulo": "Eventos medianos",
           "items": [
             "3 Carteles temáticos",
@@ -1300,17 +1300,17 @@
         {
           "id": "holo",
           "nivel": "Completo",
-          "nombre": "HOLO",
+          "nombre": "Revela Inmersivo",
           "subtitulo": "Instalaciones duraderas",
           "items": [
-            "6 Carteles visuales",
+            "6 carteles visuales previstos; distribución de paneles por confirmar",
             "3 Animaciones de video",
             "4 Aplicaciones interactivas",
             "Zona central de reflexión"
           ],
           "espacio": "30 a 50 m²",
           "instalacion": "4 a 6 horas",
-          "duracion": "2 semanas a permanente",
+          "duracion": "Desde 2 semanas; instalación permanente sujeta a evaluación",
           "audiencia": "200 a 500/día"
         }
       ]
@@ -1329,7 +1329,7 @@
         },
         {
           "title": "Puntos de encuentro temáticos",
-          "desc": "Crea estaciones dedicadas a la privacidad, la IA, la desinformación (integridad informativa) o la ética digital, permitiendo que los visitantes transiten libremente entre ellas."
+          "desc": "Crea estaciones dedicadas a la privacidad, la IA, la desinformación e integridad informativa o la ética digital, permitiendo que los visitantes transiten libremente entre ellas."
         },
         {
           "title": "Rutas autoguiadas",
@@ -1371,7 +1371,7 @@
         {
           "id": "tematicas",
           "label": "Ediciones temáticas",
-          "content": "Profundiza en áreas específicas: IA, desinformación (integridad informativa), privacidad digital, incorporando contenidos y tecnologías especializadas como estaciones de realidad virtual o simulaciones avanzadas."
+          "content": "Profundiza en áreas específicas: IA, desinformación e integridad informativa, privacidad digital, incorporando contenidos y tecnologías especializadas como estaciones de realidad virtual o simulaciones avanzadas."
         },
         {
           "id": "comunitaria",
