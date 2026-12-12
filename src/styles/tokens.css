@@ -3,7 +3,7 @@
  * Tipografía display: Urbanist vía --font-display-family en layout.
  */
 :root {
-  --color-bg: #0a0c12;
+  --color-bg: var(--navy-900);
   --color-bg-light: #faf8f5;
   --color-text-dark: #0a0c12;
   --color-text-light: #f2f5f8;

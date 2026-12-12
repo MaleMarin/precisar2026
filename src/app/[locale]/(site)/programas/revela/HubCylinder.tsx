@@ -14,7 +14,7 @@ import "@/app/globals-hub-print.css";
 import styles from "./HubCylinder.module.css";
 import { HubDownloadButton } from "./HubDownloadButton";
 
-type GroupItem = string | { text: string; pdf?: string };
+type GroupItem = string | { text: string; pdf?: string; name?: string };
 type HubGroup = { id?: string; label: string; items: GroupItem[] };
 type HubSection = {
   kicker: string;
@@ -358,14 +358,16 @@ export default function HubCylinder() {
             </p>
           </div>
 
-          <p
-            className={styles.expandKicker}
-            style={{
-              color: expIsFlame ? "var(--brand-on-flame)" : isLight ? "#F5F2EC" : "var(--brand-flame-text)",
-            }}
-          >
-            {exp.kicker}
-          </p>
+          {exp.kicker !== exp.title ? (
+            <p
+              className={styles.expandKicker}
+              style={{
+                color: expIsFlame ? "var(--brand-on-flame)" : isLight ? "#F5F2EC" : "var(--brand-flame-text)",
+              }}
+            >
+              {exp.kicker}
+            </p>
+          ) : null}
           <h2 className={styles.expandTitle} style={{ color: exp.tc }}>
             {exp.title.split("\n").map((l, i, lines) => (
               <span key={i}>
@@ -374,6 +376,17 @@ export default function HubCylinder() {
               </span>
             ))}
           </h2>
+          {exp.sub ? (
+            <p
+              className={styles.expandBody}
+              style={{
+                fontWeight: 600,
+                color: expIsFlame ? "var(--brand-on-flame)" : isLight ? "#F5F2EC" : "#0A0C12",
+              }}
+            >
+              {exp.sub}
+            </p>
+          ) : null}
           <p
             className={styles.expandBody}
             style={{
@@ -421,6 +434,10 @@ export default function HubCylinder() {
                         >
                           {text}
                         </a>
+                      ) : typeof item !== "string" && item.name ? (
+                        <span>
+                          <strong>{item.name}</strong> {text}
+                        </span>
                       ) : (
                         text
                       )}
@@ -488,15 +505,23 @@ export default function HubCylinder() {
 
         {CONTENT.map((section, i) => (
           <div key={i} className={i > 0 ? "hub-print-section" : undefined}>
-            <h2>{section.kicker}</h2>
+            {section.kicker !== section.title ? <h2>{section.kicker}</h2> : null}
             <h1>{section.title.replace(/\n/g, " ")}</h1>
+            {section.sub ? (
+              <p>
+                <strong>{section.sub}</strong>
+              </p>
+            ) : null}
             <p>{section.body}</p>
             {section.groups.map((group, gi) => (
               <div key={gi}>
                 <h2>{group.label}</h2>
                 <ul>
                   {group.items.map((item, ii) => (
-                    <li key={ii}>{itemText(item)}</li>
+                    <li key={ii}>
+                      {typeof item !== "string" && item.name ? <strong>{item.name} </strong> : null}
+                      {itemText(item)}
+                    </li>
                   ))}
                 </ul>
               </div>

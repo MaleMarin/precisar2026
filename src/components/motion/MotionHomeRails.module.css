@@ -1,5 +1,5 @@
 .wrap {
-  background: var(--color-bg, #0e0e0e);
+  background: var(--color-bg, var(--navy-900));
   color: var(--color-text-light, #f0f0ec);
 }
 
@@ -10,7 +10,7 @@
 }
 
 .blockAlt {
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 88%, #1a1a1a);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 88%, var(--navy-900));
 }
 
 .blockHead {
@@ -149,7 +149,7 @@
   text-decoration: none;
   color: inherit;
   border: 1px solid color-mix(in oklab, var(--color-text-light, #f0f0ec) 12%, transparent);
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 40%, #121212);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 40%, var(--navy-900));
   transition:
     border-color 0.3s ease,
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),

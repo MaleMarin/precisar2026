@@ -1,0 +1,327 @@
+/* Página de Revela: secciones editoriales alrededor del carrusel. */
+
+.section {
+  padding: clamp(3.5rem, 7vw, 6rem) clamp(1.5rem, 6vw, 4rem);
+}
+
+.cream {
+  background: #f5f2ec;
+  color: #0a0c12;
+}
+
+.dark {
+  background: var(--navy-900);
+  color: #f5f2ec;
+}
+
+.navy {
+  background: #023661;
+  color: #f5f2ec;
+}
+
+.flame {
+  background: var(--brand-flame);
+  color: var(--brand-on-flame);
+}
+
+.inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+.label {
+  margin: 0 0 1rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brand-flame-text);
+}
+
+.dark .label,
+.navy .label {
+  color: var(--accent-on-dark);
+}
+
+.flame .label {
+  color: var(--brand-on-flame);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: clamp(1.9rem, 3.4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: var(--type-display-tracking, -0.035em);
+  text-wrap: balance;
+}
+
+.introTitle {
+  margin: 0;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--brand-flame-text);
+  text-wrap: balance;
+}
+
+.body p,
+.para {
+  margin: 0 0 1.1rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--copy-size, clamp(1rem, 1.2vw, 1.125rem));
+  line-height: 1.7;
+}
+
+.body p:last-child {
+  margin-bottom: 0;
+}
+
+.strong {
+  font-weight: 700;
+}
+
+.lead {
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 1.5rem 0 0;
+}
+
+.list {
+  margin: 0.5rem 0 1.25rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.list li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--copy-size, clamp(1rem, 1.2vw, 1.125rem));
+  line-height: 1.6;
+}
+
+.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-flame);
+}
+
+.flame .list li::before {
+  background: var(--brand-on-flame);
+}
+
+.note {
+  margin: 1.5rem auto 0;
+  max-width: 72rem;
+  padding: 0 clamp(1.5rem, 6vw, 4rem) clamp(2rem, 4vw, 3rem);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgba(245, 242, 236, 0.75);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1px;
+  margin-top: clamp(2rem, 4vw, 3rem);
+  background: rgba(1, 27, 48, 0.1);
+}
+
+@media (min-width: 640px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .cards > .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards3 > .card:last-child:nth-child(3n + 2) {
+    grid-column: span 2;
+  }
+}
+
+.dark .cards,
+.navy .cards {
+  background: rgba(245, 242, 236, 0.12);
+}
+
+.card {
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  background: #f5f2ec;
+}
+
+.dark .card {
+  background: var(--navy-900);
+}
+
+.navy .card {
+  background: #023661;
+}
+
+.cardNum {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--brand-flame-text);
+}
+
+.cardTitle {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.cardTagline {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--copy-size, 1rem);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--brand-flame-text);
+}
+
+.cardText {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  line-height: 1.6;
+}
+
+.cardText:last-child {
+  margin-bottom: 0;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--brand-flame-text);
+}
+
+.linkCard {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.2s ease;
+}
+
+.linkCard:hover .cardTitle {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.steps {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.steps li {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--copy-size, 1rem);
+  line-height: 1.6;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  padding: 14px 24px;
+  border-radius: 4px;
+  background: #f5f2ec;
+  color: #0a0c12;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.navy .button {
+  background: var(--brand-flame);
+  color: var(--brand-on-flame);
+}
+
+.closing {
+  text-align: center;
+}
+
+.closingTitle {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display, system-ui, sans-serif);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.closing p {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: var(--copy-size, 1rem);
+  line-height: 1.6;
+}
+
+.motto {
+  margin-top: 1.25rem !important;
+  font-size: 12px !important;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-on-dark);
+}

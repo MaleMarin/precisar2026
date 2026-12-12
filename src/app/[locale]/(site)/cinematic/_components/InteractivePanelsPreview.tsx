@@ -163,7 +163,7 @@ function MagneticButton({
         x.set(0);
         y.set(0);
       }}
-      className="group relative inline-flex overflow-hidden border border-black bg-black px-6 py-4 text-[11px] uppercase tracking-[0.34em] text-white"
+      className="group relative inline-flex overflow-hidden border border-black bg-[var(--navy-900)] px-6 py-4 text-[11px] uppercase tracking-[0.34em] text-white"
     >
       <motion.span style={{ x: sx, y: sy }} className="relative z-10">
         {children}
@@ -217,7 +217,7 @@ function ProgressHUD({ active }: { active: string }) {
   return (
     <div className="fixed bottom-8 right-6 top-24 z-40 hidden w-28 lg:block">
       <div className="relative h-full">
-        <div className="absolute right-3 top-0 h-full w-px bg-black/10" />
+        <div className="absolute right-3 top-0 h-full w-px bg-[var(--navy-900)]/10" />
         {chapters.map((chapter, index) => {
           const isActive = active === chapter.id;
           return (
@@ -235,7 +235,7 @@ function ProgressHUD({ active }: { active: string }) {
                 {chapter.label}
               </motion.div>
               <motion.div
-                animate={{ scale: isActive ? 2.2 : 1, backgroundColor: isActive ? "#000" : "#fff" }}
+                animate={{ scale: isActive ? 2.2 : 1, backgroundColor: isActive ? "#011b30" : "#fff" }}
                 transition={{ duration: 0.35, ease: EASE }}
                 className="h-2.5 w-2.5 rounded-full border border-black"
               />
@@ -258,7 +258,7 @@ function HeroConstellation({ reduceMotion }: { reduceMotion: boolean }) {
         reduceMotion ? (
           <span
             key={p.id}
-            className="absolute rounded-full bg-black/30"
+            className="absolute rounded-full bg-[var(--navy-900)]/30"
             style={{
               left: `${p.x}%`,
               top: `${p.y}%`,
@@ -276,7 +276,7 @@ function HeroConstellation({ reduceMotion }: { reduceMotion: boolean }) {
               ease: "easeInOut",
               delay: p.id * 0.03,
             }}
-            className="absolute rounded-full bg-black"
+            className="absolute rounded-full bg-[var(--navy-900)]"
             style={{ left: `${p.x}%`, top: `${p.y}%`, width: `${p.s * 2}px`, height: `${p.s * 2}px` }}
           />
         )
@@ -436,11 +436,11 @@ function ChapterPanel({
           className="absolute inset-0"
           style={{ background: glow }}
         />
-        <motion.div style={{ opacity: veilOpacity }} className="absolute inset-0 bg-black" />
+        <motion.div style={{ opacity: veilOpacity }} className="absolute inset-0 bg-[var(--navy-900)]" />
 
         <motion.div
           style={{ scaleY: railScale, transformOrigin: "top center", left: chapter.accentX }}
-          className="absolute top-0 h-[55vh] w-px -translate-x-1/2 bg-black/18"
+          className="absolute top-0 h-[55vh] w-px -translate-x-1/2 bg-[var(--navy-900)]/18"
         />
 
         <motion.div

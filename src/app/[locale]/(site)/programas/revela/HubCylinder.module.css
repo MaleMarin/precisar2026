@@ -3,7 +3,7 @@
   height: 100vh;
   position: relative;
   overflow: hidden;
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   cursor: grab;
 }
 .wrap:active { cursor: grabbing; }

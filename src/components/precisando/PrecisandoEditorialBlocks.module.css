@@ -22,7 +22,7 @@
   overflow: hidden;
   border-radius: 4px;
   border: 1px solid var(--border);
-  background: var(--bg-elevated, rgba(0, 0, 0, 0.04));
+  background: var(--bg-elevated, rgba(1, 27, 48, 0.04));
 }
 
 @media (min-width: 768px) {

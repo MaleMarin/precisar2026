@@ -113,7 +113,7 @@
   text-transform: uppercase;
   text-decoration: none;
   color: var(--bg);
-  background: var(--fg);
+  background: var(--navy-800);
   border-radius: 0.25rem;
   transition: opacity 0.2s ease;
 }
@@ -152,5 +152,5 @@
 }
 
 .onDark .coverEmbedShell {
-  background: color-mix(in oklab, #fff 10%, #0a0c12);
+  background: color-mix(in oklab, #fff 10%, var(--navy-900));
 }

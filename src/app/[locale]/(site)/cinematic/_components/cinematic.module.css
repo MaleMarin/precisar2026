@@ -17,7 +17,7 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 0.85rem clamp(1rem, 4vw, 2.5rem);
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 62%, transparent);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 62%, transparent);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid color-mix(in oklab, var(--color-text-light, #f0f0ec) 8%, transparent);
 }
@@ -133,5 +133,5 @@
   pointer-events: none;
   background:
     radial-gradient(ellipse 70% 50% at 50% 50%, color-mix(in oklab, var(--color-accent, #e63c2f) 18%, transparent), transparent),
-    var(--color-bg, #0e0e0e);
+    var(--color-bg, var(--navy-900));
 }

@@ -3,7 +3,7 @@
   min-height: 100vh;
 }
 .hero {
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   padding: clamp(4rem, 8vw, 7rem)
     clamp(2rem, 6vw, 5rem)
     clamp(3rem, 6vw, 5rem);
@@ -13,7 +13,7 @@
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brand-flame);
+  color: var(--accent-on-dark);
   margin: 0 0 1rem;
 }
 .titulo {

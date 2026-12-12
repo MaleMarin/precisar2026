@@ -48,7 +48,7 @@
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .scaleLightCard {
-  background: rgba(15, 20, 23, 0.94);
+  background: rgba(1, 27, 48, 0.94);
   border: 1px solid rgba(83, 230, 212, 0.16);
   box-shadow:
     0 10px 24px rgba(0, 0, 0, 0.35),

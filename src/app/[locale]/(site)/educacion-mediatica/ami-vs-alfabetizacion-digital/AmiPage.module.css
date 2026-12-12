@@ -5,7 +5,7 @@
 
 /* HERO */
 .hero {
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 6vw, 5rem) clamp(3rem, 6vw, 5rem);
   text-align: left;
   width: 100%;
@@ -64,7 +64,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1px;
-  background: rgba(10, 12, 18, 0.1);
+  background: rgba(1, 27, 48, 0.1);
   min-inline-size: 0;
   max-inline-size: 100%;
 }
@@ -238,7 +238,7 @@
 .tablaHead {
   display: grid;
   grid-template-columns: minmax(0, 180px) minmax(0, 1fr) minmax(0, 1fr);
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
 }
 
 .tablaFila {
@@ -301,7 +301,7 @@
 
 /* EJERCICIO */
 .ejercicioSection {
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 6vw, 4rem);
   min-inline-size: 0;
   max-inline-size: 100%;
@@ -488,7 +488,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
-  background: rgba(10, 12, 18, 0.08);
+  background: rgba(1, 27, 48, 0.08);
   max-width: 960px;
   margin-top: 2.5rem;
 }

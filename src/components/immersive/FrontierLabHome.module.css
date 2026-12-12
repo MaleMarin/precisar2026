@@ -315,7 +315,7 @@
 }
 
 .ctaPrimary {
-  background: linear-gradient(135deg, var(--a-gold), color-mix(in oklab, var(--a-gold) 70%, #000));
+  background: linear-gradient(135deg, var(--a-gold), color-mix(in oklab, var(--a-gold) 70%, var(--navy-900)));
   color: var(--a-bg);
   border: 1px solid transparent;
   box-shadow: 0 0 0 0 color-mix(in oklab, var(--a-gold) 0%, transparent);

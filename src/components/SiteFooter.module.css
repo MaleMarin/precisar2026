@@ -1,8 +1,8 @@
 /* Footer precisar.net — estructura editorial: marca + newsletter → nav|contacto → legal */
 
 .footer {
-  --footer-bg: var(--surface-dark, #1a1d26);
-  --footer-bg-legal: #151821;
+  --footer-bg: var(--surface-dark, var(--navy-900));
+  --footer-bg-legal: var(--navy-900);
   --footer-line: rgba(255, 255, 255, 0.09);
 
   flex-shrink: 0;
@@ -46,7 +46,7 @@
 .brandLogoLink:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: -4px;
-  box-shadow: inset 0 0 0 6px var(--surface-dark, #1a1d26);
+  box-shadow: inset 0 0 0 6px var(--surface-dark, #011b30);
 }
 
 .brandLogo {
@@ -303,7 +303,7 @@
   font-size: 0.5625rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  color: var(--accent);
+  color: var(--accent-on-dark);
   padding: 0.2rem 0.45rem;
   border: 1px solid color-mix(in oklab, var(--accent) 55%, transparent);
   border-radius: 2px;
@@ -388,7 +388,7 @@
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  border: 1px solid var(--brand-flame);
+  border: 1px solid var(--accent-on-dark);
   border-radius: 4px;
   background: transparent;
   padding: 0.65rem 1.35rem;
@@ -397,7 +397,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand-flame);
+  color: var(--accent-on-dark);
   cursor: pointer;
   transition:
     border-color 0.2s ease,
@@ -418,7 +418,7 @@
 
 /* ─── Franja AlmaMundi: puerta antes del legal ─── */
 .almaBand {
-  background: #202430;
+  background: var(--navy-850);
   border-top: 1px solid var(--footer-line);
 }
 
@@ -589,7 +589,7 @@
   font-size: 0.5rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 
 .legalMeta {
@@ -663,5 +663,5 @@
 .footer .brandLogoLink:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: -4px;
-  box-shadow: inset 0 0 0 6px var(--surface-dark, #1a1d26);
+  box-shadow: inset 0 0 0 6px var(--surface-dark, #011b30);
 }

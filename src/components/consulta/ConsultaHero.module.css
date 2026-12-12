@@ -20,7 +20,7 @@
   inset: 0;
   z-index: 0;
   border-radius: inherit;
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   pointer-events: none;
 }
 

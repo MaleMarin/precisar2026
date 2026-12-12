@@ -1,5 +1,5 @@
 .page {
-  background: var(--color-bg, #0e0e0e);
+  background: var(--color-bg, var(--navy-900));
   color: var(--color-text-light, #f0f0ec);
   min-height: 100vh;
   position: relative;
@@ -17,7 +17,7 @@
   gap: 1rem;
   padding: 0.75rem clamp(1rem, 4vw, 2.5rem);
   padding-right: clamp(5.5rem, 16vw, 8.5rem);
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 58%, transparent);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 58%, transparent);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid color-mix(in oklab, var(--color-text-light, #f0f0ec) 10%, transparent);
 }
@@ -79,9 +79,9 @@
   z-index: 1;
   background: linear-gradient(
     to top,
-    var(--color-bg, #0e0e0e) 0%,
-    color-mix(in oklab, var(--color-bg, #0e0e0e) 35%, transparent) 45%,
-    color-mix(in oklab, var(--color-bg, #0e0e0e) 15%, transparent) 100%
+    var(--color-bg, var(--navy-900)) 0%,
+    color-mix(in oklab, var(--color-bg, var(--navy-900)) 35%, transparent) 45%,
+    color-mix(in oklab, var(--color-bg, var(--navy-900)) 15%, transparent) 100%
   );
   pointer-events: none;
 }
@@ -160,7 +160,7 @@
 }
 
 .heroCtaPrimary:hover {
-  background: color-mix(in oklab, var(--color-accent, #e63c2f) 82%, #000);
+  background: color-mix(in oklab, var(--color-accent, #e63c2f) 82%, var(--navy-900));
   border-color: color-mix(in oklab, var(--color-accent, #e63c2f) 82%, #000);
   color: #fff;
   transform: translateY(-2px);
@@ -170,7 +170,7 @@
 .heroCtaGhost {
   border-color: color-mix(in oklab, var(--color-text-light, #f0f0ec) 45%, transparent);
   color: var(--color-text-light, #f0f0ec);
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 25%, transparent);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 25%, transparent);
 }
 
 .heroCtaGhost:hover {
@@ -205,7 +205,7 @@
   inset: 0;
   z-index: 0;
   overflow: hidden;
-  background: var(--color-bg, #0e0e0e);
+  background: var(--color-bg, var(--navy-900));
 }
 
 .heroMediaImg {
@@ -422,7 +422,7 @@
 }
 
 .contactSection {
-  background: color-mix(in oklab, var(--color-bg, #0e0e0e) 92%, #1a1a1a);
+  background: color-mix(in oklab, var(--color-bg, var(--navy-900)) 92%, var(--navy-900));
 }
 
 .formWrap {
@@ -439,7 +439,7 @@
 .siteFooter {
   padding: clamp(3rem, 10vw, 5rem) clamp(1.25rem, 4vw, 3rem);
   border-top: 1px solid color-mix(in oklab, var(--color-text-light, #f0f0ec) 10%, transparent);
-  background: var(--color-bg, #0e0e0e);
+  background: var(--color-bg, var(--navy-900));
 }
 
 .footerInner {

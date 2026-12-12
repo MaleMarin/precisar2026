@@ -6,7 +6,7 @@ export default function QueHacemosLayout({ children }: { children: ReactNode }) 
     <div
       className="min-w-0"
       style={{
-        backgroundColor: "#1a1d26",
+        backgroundColor: "var(--navy-900)",
         color: "#ffffff",
         fontFamily: "var(--font-body)",
         minHeight: "100%",

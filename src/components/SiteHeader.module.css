@@ -363,6 +363,11 @@
   }
 }
 
+/* Sobre la barra azul (portada y héroes oscuros): acento con contraste AA. */
+.navOndaNavBadgeOnDark {
+  color: var(--accent-on-dark);
+}
+
 /* Logo onda a color (`logo onda.png`): sin invertir en barra oscura */
 .navOndaMarkImg {
   filter: none;

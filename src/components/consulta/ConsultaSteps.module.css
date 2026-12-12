@@ -453,7 +453,7 @@
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .navLightDock {
-  background: rgba(15, 20, 23, 0.78);
+  background: rgba(1, 27, 48, 0.78);
   border: 1px solid rgba(83, 230, 212, 0.2);
   box-shadow:
     0 16px 36px rgba(0, 0, 0, 0.45),
@@ -469,7 +469,7 @@
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .stepPanelInner {
-  background: rgba(15, 20, 23, 0.94);
+  background: rgba(1, 27, 48, 0.94);
   border: 1px solid rgba(83, 230, 212, 0.18);
   box-shadow:
     0 12px 28px rgba(0, 0, 0, 0.38),
@@ -477,7 +477,7 @@
 }
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .textAreaInner {
-  background: rgba(15, 20, 23, 0.94);
+  background: rgba(1, 27, 48, 0.94);
   border: 1px solid rgba(83, 230, 212, 0.18);
 }
 
@@ -491,7 +491,7 @@
 
 :global([data-consulta-page][data-live-map="true"]) #consulta-flujo .completionRestart {
   color: rgba(255, 255, 255, 0.94);
-  background: rgba(15, 20, 23, 0.88);
+  background: rgba(1, 27, 48, 0.88);
   border: 1px solid rgba(83, 230, 212, 0.22);
 }
 
@@ -515,7 +515,7 @@
   color: rgba(10, 12, 18, 0.75) !important;
 }
 :global([data-consulta-page][data-live-map="true"]) [data-consulta-stacked] #consulta-flujo .navPrimarySolidInner {
-  background: #0a0c12 !important;
+  background: var(--navy-900) !important;
   box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 4px 10px rgba(0,0,0,0.12) !important;
 }
 :global([data-consulta-page][data-live-map="true"]) [data-consulta-stacked] #consulta-flujo .navLightDock {
