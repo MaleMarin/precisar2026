@@ -131,7 +131,7 @@
     "title": "Programas",
     "stackKicker": "01 · Programas",
     "stackLabel": "Iniciativas",
-    "stackHeadline": "Conectados hay millones\nCon criterio, todavía faltan muchos",
+    "stackHeadline": "Conectados hay millones\ncon criterio, todavía faltan muchos",
     "body": "Diseñamos herramientas, contenidos y experiencias formativas, presenciales y digitales, que fortalecen el pensamiento crítico, la seguridad digital y el compromiso ciudadano.",
     "cta": "Conoce nuestros programas:",
     "tileCta": "Conoce la propuesta",
@@ -190,7 +190,7 @@
   },
   "homeSaberes": {
     "stackKicker": "02 · Saberes",
-    "stackHeadline": "Saber no es acumular datos. Es saber qué hacer con ellos",
+    "stackHeadline": "Saber no es acumular datos, es saber qué hacer con ellos",
     "stackBody": "Conocimiento abierto sobre cultura digital.",
     "recursosCta": "Material para descargar →",
     "links": {
@@ -201,7 +201,7 @@
   },
   "homeBotOnda": {
     "stackKicker": "03 · Bot Onda",
-    "stackHeadline": "Onda no solo responde\nTambién escucha",
+    "stackHeadline": "Onda no solo responde,\ntambién escucha",
     "stackBody": "Onda en Mano, Onda Civita y Onda Profes: tres conversaciones en el chat para orientarte sin sustituir tu juicio.\nServicio en beta.",
     "ctaOpenChat": "Pregúntale a Onda →"
   },
