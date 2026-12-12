@@ -1125,9 +1125,9 @@
   "programsHub": {
     "metaTitle": "Revela",
     "metaDescription": "Revela, da Precisar: experiências interativas para compreender o mundo digital. Mostras portáteis para praças, bibliotecas, espaços educativos, empresas e territórios.",
-    "heroEyebrow": "■ REVELA · PROGRAMA 02",
-    "heroTitle": "Torne visível o invisível",
-    "heroSub": "Experiências interativas para compreender o mundo digital.",
+    "heroEyebrow": "■ PROGRAMA 02",
+    "heroTitle": "Revela",
+    "heroSub": "Torne visível o invisível.",
     "statSub": "Concebida para qualquer espaço.",
     "body1": "Revela é uma iniciativa da Precisar que convida a experimentar e descobrir como a informação, os algoritmos e a inteligência artificial intervêm no nosso dia a dia. Por meio de experiências interativas, participativas e itinerantes, torna visível aquilo que normalmente não vemos, fortalecendo a nossa capacidade de compreender, questionar e decidir com autonomia.",
     "body2": "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação (integridade informativa), a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
@@ -1157,7 +1157,7 @@
       "sections": [
         {
           "kicker": "01 · Introdução",
-          "title": "Cultura digital\nque viaja",
+          "title": "Torne visível\no invisível",
           "subItinerantes": true,
           "subSuffix": " Para qualquer espaço.",
           "body": "Em Revela mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
@@ -1279,7 +1279,7 @@
           "kicker": "05 · Personalização",
           "title": "Edições\ntemáticas",
           "sub": "Desinformação (integridade informativa) · IA · Comunitária",
-          "body": "Revela oferece três pacotes modulares, Pixel, Vector e Holo, que se ajustam ao espaço, duração e público do evento.",
+          "body": "Revela adapta-se a cada comunidade: edições temáticas, uma edição comunitária e componentes à la carte.",
           "groups": [
             {
               "label": "Edições temáticas",

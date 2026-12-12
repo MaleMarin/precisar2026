@@ -9,7 +9,7 @@ const N = 6;
 const RADIUS = 10;
 
 const PANELS = [
-  { title: "Cultura digital\nque viaja", bg: "#FF4B0B", light: true },
+  { title: "Haz visible\nlo invisible", bg: "#FF4B0B", light: true },
   { title: "Lo que\nencontrarás", bg: "#023661", light: true },
   { title: "Modelos de\ninstalación", bg: "#F5F2EC", light: false },
   { title: "10 formas de\nimplementar", bg: "#FF4B0B", light: true },

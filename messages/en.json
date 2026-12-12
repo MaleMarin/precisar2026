@@ -1125,9 +1125,9 @@
   "programsHub": {
     "metaTitle": "Revela",
     "metaDescription": "Revela, by Precisar: interactive experiences to understand the digital world. Portable exhibits for squares, libraries, educational spaces, companies, and communities.",
-    "heroEyebrow": "■ REVELA · PROGRAM 02",
-    "heroTitle": "Make the invisible visible",
-    "heroSub": "Interactive experiences to understand the digital world.",
+    "heroEyebrow": "■ PROGRAM 02",
+    "heroTitle": "Revela",
+    "heroSub": "Make the invisible visible.",
     "statSub": "Designed for any space.",
     "body1": "Revela is a Precisar initiative that invites people to experience and discover how information, algorithms, and artificial intelligence shape everyday life. Through interactive, participatory, and travelling experiences, it makes visible what we usually don't see, strengthening our ability to understand, question, and decide for ourselves.",
     "body2": "We don't just display content; we create spaces for dialogue and action. We translate complex concepts — such as disinformation (information integrity), AI, and privacy — into accessible sensory experiences that promote responsible technology use among citizens.",
@@ -1157,7 +1157,7 @@
       "sections": [
         {
           "kicker": "01 · Introduction",
-          "title": "Digital culture\nthat travels",
+          "title": "Make the\ninvisible visible",
           "subItinerantes": true,
           "subSuffix": " For any space.",
           "body": "At Revela we immerse ourselves in digital culture through interactive, thematic exhibits. Each one is portable and designed to explore how media and technology influence our society, bringing knowledge directly to events, municipalities, public spaces, and more.",
@@ -1279,7 +1279,7 @@
           "kicker": "05 · Customisation",
           "title": "Thematic\neditions",
           "sub": "Disinformation (information integrity) · AI · Community",
-          "body": "Revela offers three modular packages, Pixel, Vector, and Holo, that adapt to the event's space, duration, and audience.",
+          "body": "Revela adapts to each community: thematic editions, a community edition, and à la carte components.",
           "groups": [
             {
               "label": "Thematic editions",
