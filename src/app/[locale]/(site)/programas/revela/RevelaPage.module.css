@@ -325,3 +325,78 @@
   text-transform: uppercase;
   color: var(--brand-flame);
 }
+
+
+/* Revela: a visual introduction and accessible, compact catalog. */
+.section { padding-block: clamp(2.75rem,5vw,4.75rem); }
+.revelaHero { min-height:min(66vh,42rem); align-items:center; background:radial-gradient(ellipse at 84% 32%,#32374a,transparent 56%),#1a1d26; }
+.heroLayout { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:center; gap:clamp(2rem,5vw,5rem); }
+.heroCopy { min-width:0; }
+.heroName { font-size:clamp(4rem,10vw,8rem); line-height:.95; }
+.heroSlogan { font-family:var(--font-display),system-ui,sans-serif; font-size:clamp(1.6rem,3.6vw,2.8rem); line-height:1.15; font-weight:700; margin:1.25rem 0 .6rem; text-wrap:balance; }
+.heroDescriptor { font-size:clamp(1.05rem,1.8vw,1.3rem); line-height:1.6; max-width:34rem; color:#f5f2ec; }
+.heroActions { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; margin-top:1.8rem; }
+.primaryAction,.secondaryAction { display:inline-flex; align-items:center; gap:.65rem; min-height:44px; padding:.8rem 1.1rem; border-radius:4px; font-weight:700; text-decoration:none; font-size:1rem; }
+.primaryAction { background:#f5f2ec; color:#1a1d26; }
+.secondaryAction { border:1px solid #a9a9b0; color:#fff; }
+.primaryAction:hover,.secondaryAction:hover { text-decoration:underline; text-underline-offset:.2em; }
+.heroArtwork { position:relative; aspect-ratio:1.12; max-width:34rem; width:100%; margin-inline:auto; isolation:isolate; }
+.artFrameA,.artFrameB,.artFrameC { position:absolute; border:2px solid; border-radius:2px; }
+.artFrameA { inset:12% 26% 14% 12%; transform:rotate(-13deg); border-color:#f5f2ec; }
+.artFrameB { inset:19% 12% 9% 26%; transform:rotate(15deg); border-color:#db5227; }
+.artFrameC { inset:4% 20% 22% 20%; transform:rotate(2deg); border-color:#899eb1; }
+.artCenter { position:absolute; display:grid; place-items:center; inset:26% 31% 22% 31%; background:#db5227; color:#151821; font-weight:800; font-size:clamp(3rem,8vw,6rem); line-height:1; }
+.artDot { position:absolute; top:10%; right:10%; width:13%; aspect-ratio:1; border-radius:50%; background:#f5f2ec; }
+.sectionNav { background:#f5f2ec; color:#1a1d26; border-bottom:1px solid #d9d3ca; padding:.5rem clamp(1.25rem,6vw,4rem); }
+.navInner { max-width:72rem; margin:0 auto; display:flex; flex-wrap:wrap; gap:.2rem 1.3rem; align-items:center; }
+.navInner a { color:inherit; text-decoration:none; padding:.65rem 0; min-height:44px; font-size:.95rem; font-weight:600; }
+.navInner a:hover { text-decoration:underline; text-underline-offset:.25em; }
+.title { scroll-margin-top:7rem; }
+.catalog { background:#1a1d26; color:#f5f2ec; padding:clamp(1.5rem,4vw,3.5rem) clamp(1.25rem,6vw,4rem); }
+.experienceGrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; align-items:start; }
+.experienceCard { border:1px solid #777a86; border-radius:5px; overflow:hidden; background:#222631; }
+.experienceSummary { display:flex; flex-direction:column; position:relative; list-style:none; cursor:pointer; padding:1.25rem; gap:.55rem; min-height:16rem; }
+.experienceSummary::-webkit-details-marker { display:none; }
+.experienceCard[data-theme="0"] .experienceSummary { background:#db5227; color:#151821; }
+.experienceCard[data-theme="1"] .experienceSummary { background:#023661; color:#f5f2ec; }
+.experienceCard[data-theme="2"] .experienceSummary { background:#f5f2ec; color:#151821; }
+.expNumber { font-size:.85rem; font-weight:700; letter-spacing:.13em; }
+.expTitle { font-family:var(--font-display),system-ui,sans-serif; font-size:clamp(1.55rem,2.4vw,2rem); font-weight:800; line-height:1.12; }
+.expQuestion { font-size:1rem; line-height:1.45; }
+.expLink { display:flex; justify-content:space-between; margin-top:auto; padding-top:.7rem; border-top:1px solid currentColor; font-size:.95rem; font-weight:700; }
+.experienceCard[open] .expLink > span { transform:rotate(45deg); }
+.expArt { position:relative; display:block; height:4.75rem; width:6rem; margin:.4rem 0; }
+.expArt i { position:absolute; display:block; border:2px solid currentColor; width:52%; height:66%; top:12%; left:12%; }
+.expArt i:nth-child(2) { transform:translate(35%,20%) rotate(15deg); }
+.expArt i:nth-child(3) { transform:translate(70%,35%) rotate(-8deg); }
+.expArt[data-art="1"] i { width:24%; height:24%; border-radius:50%; transform:none; }
+.expArt[data-art="1"] i:nth-child(2) { top:54%; left:45%; }
+.expArt[data-art="1"] i:nth-child(3) { top:12%; left:76%; }
+.expArt[data-art="2"] i { border-radius:50%; }
+.expArt[data-art="3"] i { width:65%; height:36%; transform:none; }
+.expArt[data-art="3"] i:nth-child(2) { top:34%; left:22%; }
+.expArt[data-art="3"] i:nth-child(3) { top:56%; left:32%; }
+.expArt[data-art="4"] i { border-radius:50%; width:65%; height:72%; }
+.expArt[data-art="5"] i { transform:rotate(45deg); }
+.expArt[data-art="5"] i:nth-child(2) { left:40%; transform:rotate(20deg); }
+.expArt[data-art="5"] i:nth-child(3) { left:65%; transform:rotate(-20deg); }
+.expDetails { padding:1.25rem; font-size:1rem; line-height:1.65; }
+.expDetails h3 { font-size:1.05rem; margin:1.25rem 0 .6rem; }
+.expDetails ul { list-style:none; padding:0; margin:0; }
+.expDetails li { border-top:1px solid #636773; padding:.8rem 0; }
+.expDetails li strong { display:block; color:#fff; }
+.catalogNote { color:#e2dfd9; font-size:.95rem; line-height:1.6; margin:1.4rem 0; }
+.optionalCarousel,.techDetails { border:1px solid currentColor; border-radius:4px; margin-top:1.5rem; }
+.optionalCarousel > summary,.techDetails > summary { cursor:pointer; font-weight:700; padding:1rem 1.25rem; min-height:44px; }
+.techDetails > p { padding:0 1.25rem; }
+.techGrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; padding:1.25rem; }
+.techCard { min-width:0; border-top:2px solid #db5227; padding-top:1rem; font-size:.95rem; line-height:1.5; }
+.techCard dl { margin:1rem 0; }
+.techCard dt { font-weight:700; }
+.techCard dd { margin:0 0 .6rem; }
+.techCard ul { padding-left:1.15rem; }
+.revelaHero a:focus-visible,.sectionNav a:focus-visible,.experienceSummary:focus-visible,.optionalCarousel > summary:focus-visible,.techDetails > summary:focus-visible { outline:3px solid #f2b64b; outline-offset:3px; }
+.cream .techDetails > summary:focus-visible,.sectionNav a:focus-visible { outline-color:#023661; }
+@media(max-width:900px){ .revelaHero{min-height:auto;padding-block:3rem;} .heroLayout{grid-template-columns:minmax(0,1fr);gap:1.5rem;} .heroArtwork{max-width:18rem;} .experienceGrid,.techGrid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:580px){ .experienceGrid,.techGrid{grid-template-columns:minmax(0,1fr);} .heroArtwork{max-width:13rem;} .experienceSummary{min-height:13rem;} .heroActions{align-items:stretch;flex-direction:column;} .navInner{gap:.1rem 1rem;} }
+@media(prefers-reduced-motion:reduce){ .primaryAction,.secondaryAction,.button,.linkCard{transition:none;} }
