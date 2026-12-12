@@ -17,7 +17,7 @@ const hubSectionsEs = withColors([
     title: "Cultura digital\nque viaja",
     subItinerantes: true,
     subSuffix: " Para cualquier espacio.",
-    body: "En el Hub Digital Consciente nos sumergimos en la cultura digital a través de muestras interactivas y temáticas. Cada una es portátil y está diseñada para explorar cómo los medios y la tecnología influyen en nuestra sociedad, llevando el conocimiento directamente a eventos, municipios, espacios públicos y más.",
+    body: "En Revela nos sumergimos en la cultura digital a través de muestras interactivas y temáticas. Cada una es portátil y está diseñada para explorar cómo los medios y la tecnología influyen en nuestra sociedad, llevando el conocimiento directamente a eventos, municipios, espacios públicos y más.",
     groups: [
       {
         label: "¿Adónde y para quién?",
@@ -128,7 +128,7 @@ const hubSectionsEs = withColors([
     kicker: "05 · Personalización",
     title: "Ediciones\ntemáticas",
     sub: "Desinformación (integridad informativa) · IA · Comunitaria",
-    body: "Hub Digital Consciente ofrece tres paquetes modulares, Pixel, Vector y Holo, que se ajustan al espacio, la duración y el público del evento.",
+    body: "Revela ofrece tres paquetes modulares, Pixel, Vector y Holo, que se ajustan al espacio, la duración y el público del evento.",
     groups: [
       {
         label: "Ediciones temáticas",
@@ -160,7 +160,7 @@ const hubSectionsEs = withColors([
   },
   {
     kicker: "06 · Proceso",
-    title: "Lleva el Hub\na tu espacio",
+    title: "Lleva Revela\na tu espacio",
     sub: "Diseñamos a medida.",
     body: "Definimos contigo espacio, público y duración, y armamos una propuesta alineada a tu evento o territorio.",
     groups: [
@@ -178,30 +178,30 @@ const hubSectionsEs = withColors([
 
 export const programsHub = {
   es: {
-    metaTitle: "Hub Digital Consciente",
+    metaTitle: "Revela",
     metaDescription:
       "Muestras portátiles e interactivas de cultura digital para plazas, bibliotecas, educación, corporativos y territorio.",
-    heroEyebrow: "■ HUB DIGITAL CONSCIENTE · PROGRAMA 02",
+    heroEyebrow: "■ REVELA · PROGRAMA 02",
     heroTitle: "Cultura digital que viaja a donde están las personas.",
     statSub: "Diseñada para cualquier espacio.",
     body1:
-      "En el Hub Digital Consciente transformamos la cultura digital en experiencias tangibles. A través de muestras interactivas y portátiles, exploramos el impacto de la tecnología en nuestra sociedad, llevando el conocimiento especializado directamente a eventos, municipios y espacios públicos.",
+      "En Revela transformamos la cultura digital en experiencias tangibles. A través de muestras interactivas y portátiles, exploramos el impacto de la tecnología en nuestra sociedad, llevando el conocimiento especializado directamente a eventos, municipios y espacios públicos.",
     body2:
       "No solo exponemos contenidos; creamos espacios de diálogo y acción. Traducimos conceptos complejos, como la desinformación (integridad informativa), la IA y la privacidad, en experiencias sensoriales accesibles que impulsan el uso responsable de la tecnología en la ciudadanía.",
-    interactiveAria: "Exploración interactiva del Hub Digital Consciente",
-    ctaTitle: "Lleva el Hub Digital Consciente a tu espacio.",
+    interactiveAria: "Exploración interactiva de Revela",
+    ctaTitle: "Lleva Revela a tu espacio.",
     cylinder: {
-      topTitle: "El Hub en 360°",
+      topTitle: "Revela",
       topHint: "arrastra para girar",
       clickHint: "click para leer →",
       prevSection: "Sección anterior",
       nextSection: "Sección siguiente",
       sectionsAria: "Secciones",
       sectionN: "Sección {n}",
-      backToHub: "← volver al Hub en 360°",
+      backToHub: "← volver a Revela",
       nextNav: "Siguiente → {kicker}",
       downloadButton: "Descargar información completa ↓",
-      printTitle: "Hub Digital Consciente",
+      printTitle: "Revela",
       printSubtitle: "Programa 02 · Precisar",
       printSocialTitle: "Redes y web",
       printWeb: "Web: precisar.net",
@@ -264,7 +264,7 @@ export const programsHub = {
       ],
     },
     posibilidades: {
-      aria: "Posibilidades del hub interactivo",
+      aria: "Posibilidades de Revela",
       label: "Posibilidades",
       slideAria: "Ir a diapositiva",
       slideN: "Diapositiva {n} de {total}",
@@ -314,7 +314,7 @@ export const programsHub = {
       ],
     },
     personalizacion: {
-      aria: "Personalización del hub",
+      aria: "Personalización de Revela",
       tabs: [
         {
           id: "tematicas",
@@ -338,30 +338,30 @@ export const programsHub = {
     },
   },
   en: {
-    metaTitle: "Conscious Digital Hub",
+    metaTitle: "Revela",
     metaDescription:
       "Portable, interactive digital culture exhibits for squares, libraries, education, corporate settings, and communities.",
-    heroEyebrow: "■ CONSCIOUS DIGITAL HUB · PROGRAM 02",
+    heroEyebrow: "■ REVELA · PROGRAM 02",
     heroTitle: "Digital culture that travels to where people are.",
     statSub: "Designed for any space.",
     body1:
-      "At the Conscious Digital Hub we turn digital culture into tangible experiences. Through interactive, portable exhibits, we explore technology's impact on society, bringing specialised knowledge directly to events, municipalities, and public spaces.",
+      "At Revela we turn digital culture into tangible experiences. Through interactive, portable exhibits, we explore technology's impact on society, bringing specialised knowledge directly to events, municipalities, and public spaces.",
     body2:
       "We don't just display content; we create spaces for dialogue and action. We translate complex concepts — such as disinformation (information integrity), AI, and privacy — into accessible sensory experiences that promote responsible technology use among citizens.",
-    interactiveAria: "Interactive exploration of the Conscious Digital Hub",
-    ctaTitle: "Bring the Conscious Digital Hub to your space.",
+    interactiveAria: "Interactive exploration of Revela",
+    ctaTitle: "Bring Revela to your space.",
     cylinder: {
-      topTitle: "The Hub in 360°",
+      topTitle: "Revela",
       topHint: "drag to rotate",
       clickHint: "click to read →",
       prevSection: "Previous section",
       nextSection: "Next section",
       sectionsAria: "Sections",
       sectionN: "Section {n}",
-      backToHub: "← back to the Hub in 360°",
+      backToHub: "← back to Revela",
       nextNav: "Next → {kicker}",
       downloadButton: "Download full information ↓",
-      printTitle: "Conscious Digital Hub",
+      printTitle: "Revela",
       printSubtitle: "Program 02 · Precisar",
       printSocialTitle: "Web and social",
       printWeb: "Web: precisar.net",
@@ -377,7 +377,7 @@ export const programsHub = {
           title: "Digital culture\nthat travels",
           subItinerantes: true,
           subSuffix: " For any space.",
-          body: "At the Conscious Digital Hub we immerse ourselves in digital culture through interactive, thematic exhibits. Each one is portable and designed to explore how media and technology influence our society, bringing knowledge directly to events, municipalities, public spaces, and more.",
+          body: "At Revela we immerse ourselves in digital culture through interactive, thematic exhibits. Each one is portable and designed to explore how media and technology influence our society, bringing knowledge directly to events, municipalities, public spaces, and more.",
           groups: [
             {
               label: "Where and for whom?",
@@ -488,7 +488,7 @@ export const programsHub = {
           kicker: "05 · Customisation",
           title: "Thematic\neditions",
           sub: "Disinformation (information integrity) · AI · Community",
-          body: "Conscious Digital Hub offers three modular packages — Pixel, Vector, Holo — that adapt to the event's space, duration, and audience.",
+          body: "Revela offers three modular packages — Pixel, Vector, Holo — that adapt to the event's space, duration, and audience.",
           groups: [
             {
               label: "Thematic editions",
@@ -520,7 +520,7 @@ export const programsHub = {
         },
         {
           kicker: "06 · Process",
-          title: "Bring the Hub\nto your space",
+          title: "Bring Revela\nto your space",
           sub: "We design to measure.",
           body: "We define space, audience, and duration with you, and build a proposal aligned with your event or community.",
           groups: [
@@ -582,7 +582,7 @@ export const programsHub = {
       ],
     },
     posibilidades: {
-      aria: "Interactive hub possibilities",
+      aria: "Revela possibilities",
       label: "Possibilities",
       slideAria: "Go to slide",
       slideN: "Slide {n} of {total}",
@@ -632,7 +632,7 @@ export const programsHub = {
       ],
     },
     personalizacion: {
-      aria: "Hub customisation",
+      aria: "Revela customisation",
       tabs: [
         {
           id: "tematicas",
@@ -656,30 +656,30 @@ export const programsHub = {
     },
   },
   pt: {
-    metaTitle: "Hub Digital Consciente",
+    metaTitle: "Revela",
     metaDescription:
       "Mostras portáteis e interativas de cultura digital para praças, bibliotecas, educação, empresas e território.",
-    heroEyebrow: "■ HUB DIGITAL CONSCIENTE · PROGRAMA 02",
+    heroEyebrow: "■ REVELA · PROGRAMA 02",
     heroTitle: "Cultura digital que viaja até onde estão as pessoas.",
     statSub: "Concebida para qualquer espaço.",
     body1:
-      "No Hub Digital Consciente transformamos a cultura digital em experiências tangíveis. Através de mostras interativas e portáteis, exploramos o impacto da tecnologia na nossa sociedade, levando o conhecimento especializado diretamente a eventos, municípios e espaços públicos.",
+      "Em Revela transformamos a cultura digital em experiências tangíveis. Através de mostras interativas e portáteis, exploramos o impacto da tecnologia na nossa sociedade, levando o conhecimento especializado diretamente a eventos, municípios e espaços públicos.",
     body2:
       "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação (integridade informativa), a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
-    interactiveAria: "Exploração interativa do Hub Digital Consciente",
-    ctaTitle: "Leve o Hub Digital Consciente ao seu espaço.",
+    interactiveAria: "Exploração interativa de Revela",
+    ctaTitle: "Leve Revela ao seu espaço.",
     cylinder: {
-      topTitle: "O Hub em 360°",
+      topTitle: "Revela",
       topHint: "arraste para girar",
       clickHint: "clique para ler →",
       prevSection: "Secção anterior",
       nextSection: "Secção seguinte",
       sectionsAria: "Secções",
       sectionN: "Secção {n}",
-      backToHub: "← voltar ao Hub em 360°",
+      backToHub: "← voltar a Revela",
       nextNav: "Seguinte → {kicker}",
       downloadButton: "Descarregar informação completa ↓",
-      printTitle: "Hub Digital Consciente",
+      printTitle: "Revela",
       printSubtitle: "Programa 02 · Precisar",
       printSocialTitle: "Redes e web",
       printWeb: "Web: precisar.net",
@@ -695,7 +695,7 @@ export const programsHub = {
           title: "Cultura digital\nque viaja",
           subItinerantes: true,
           subSuffix: " Para qualquer espaço.",
-          body: "No Hub Digital Consciente mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
+          body: "Em Revela mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
           groups: [
             {
               label: "Onde e para quem?",
@@ -806,7 +806,7 @@ export const programsHub = {
           kicker: "05 · Personalização",
           title: "Edições\ntemáticas",
           sub: "Desinformação (integridade informativa) · IA · Comunitária",
-          body: "Hub Digital Consciente oferece três pacotes modulares — Pixel, Vector, Holo — que se ajustam ao espaço, duração e público do evento.",
+          body: "Revela oferece três pacotes modulares — Pixel, Vector, Holo — que se ajustam ao espaço, duração e público do evento.",
           groups: [
             {
               label: "Edições temáticas",
@@ -838,7 +838,7 @@ export const programsHub = {
         },
         {
           kicker: "06 · Processo",
-          title: "Leve o Hub\nao seu espaço",
+          title: "Leve Revela\nao seu espaço",
           sub: "Desenhamos à medida.",
           body: "Definimos consigo espaço, público e duração, e montamos uma proposta alinhada ao seu evento ou território.",
           groups: [
@@ -900,7 +900,7 @@ export const programsHub = {
       ],
     },
     posibilidades: {
-      aria: "Possibilidades do hub interactivo",
+      aria: "Possibilidades de Revela",
       label: "Possibilidades",
       slideAria: "Ir para diapositiva",
       slideN: "Diapositiva {n} de {total}",
@@ -950,7 +950,7 @@ export const programsHub = {
       ],
     },
     personalizacion: {
-      aria: "Personalização do hub",
+      aria: "Personalização de Revela",
       tabs: [
         {
           id: "tematicas",

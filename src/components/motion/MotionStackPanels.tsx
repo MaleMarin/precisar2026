@@ -572,7 +572,7 @@ export function MotionStackPanels({
   const tMarquee = useTranslations("homeMarquee");
   const programLinks: MiniListItem[] = [
     { label: tPrograms("stackLinkCiudades"), href: "/programas/ciudades", multiline: true },
-    { label: tPrograms("stackLinkHub"), href: "/programas/hub-digital-consciente", multiline: true },
+    { label: tPrograms("stackLinkHub"), href: "/programas/revela", multiline: true },
     { label: tPrograms("stackLinkAprender"), href: "/programas/aprender-digital", multiline: true },
     {
       label: tPrograms("stackLinkPensamientoCritico"),

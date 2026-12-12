@@ -47,7 +47,7 @@ Funcionarios públicos
 
 Pensamiento crítico digital
 
-Hub Digital Consciente
+Revela
 
 Migas de pan
 
@@ -185,7 +185,7 @@ Conoce la propuesta
 
 Ciudades Conectadas con Sentido — Talleres y acompañamiento a municipios para fortalecer habilidades digitales en comunidad.
 
-Hub Digital Consciente — Experiencias inmersivas de cultura digital para todas las edades, adaptables a cualquier espacio.
+Revela — Experiencias inmersivas de cultura digital para todas las edades, adaptables a cualquier espacio.
 
 Aprender Digital: Nunca es Tarde — Un programa para personas mayores que quieren conectarse con más seguridad y autonomía.
 
@@ -215,7 +215,7 @@ Ciudades Conectadas con Sentido
 
 Realizamos talleres y acompañamos a instituciones y municipios en el diseño e implementación de estrategias de educación mediática y digital: mediante diagnósticos participativos, talleres comunitarios, sus vecinos ganan habilidades para acceder a información fiable, desarrollar pensamiento crítico y participar con confianza en el entorno digital.
 
-Hub Digital Consciente
+Revela
 
 Experiencias inmersivas de cultura digital para todas las edades, adaptables a eventos, municipios y entornos educativos. Mediante carteles, videos y aplicaciones interactivas centradas en el usuario, abordamos temas como IA, desinformación (integridad informativa) y privacidad, transformándolos en vivencias participativas que fomentan la reflexión sobre el impacto de la tecnología en la sociedad.
 
@@ -2345,30 +2345,30 @@ Solicita una propuesta detallada
 
 Toma de Decisiones Informada
 
-## Hub Digital Consciente
+## Revela
 
 Muestras portátiles e interactivas de cultura digital para plazas, bibliotecas, educación, corporativos y territorio.
 
-■ HUB DIGITAL CONSCIENTE · PROGRAMA 02
+■ REVELA · PROGRAMA 02
 
 Cultura digital que viaja a donde están las personas.
 
 Diseñada para cualquier espacio.
 
-En el Hub Digital Consciente nos sumergimos en la cultura digital a través de muestras
+En Revela nos sumergimos en la cultura digital a través de muestras
                 interactivas y temáticas. Cada una es portátil y está diseñada para explorar cómo los
                 medios y la tecnología influyen en nuestra sociedad, llevando el conocimiento
                 directamente a eventos, municipios, espacios públicos y más.
 
-Exploración interactiva del Hub Digital Consciente
+Exploración interactiva de Revela
 
-Hub Digital Consciente
+Revela
 
 hub-cta-title
 
 hub-hero-title
 
-Lleva el Hub Digital Consciente a tu espacio.
+Lleva Revela a tu espacio.
 
 Muestras portátiles e interactivas de cultura digital para plazas, bibliotecas, educación, corporativos y territorio.
 
@@ -2635,11 +2635,11 @@ Formación en educación mediática para la administración pública — Precisa
 
 Funcionarios públicos
 
-## Hub Digital Consciente
+## Revela
 
 La cultura digital entra por la puerta — instalación itinerante Precisar.
 
-Hub Digital Consciente
+Revela
 
 La cultura digital entra por la puerta — instalación itinerante Precisar.
 

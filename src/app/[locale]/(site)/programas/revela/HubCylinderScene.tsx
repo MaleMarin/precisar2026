@@ -14,7 +14,7 @@ const PANELS = [
   { title: "Modelos de\ninstalación", bg: "#F5F2EC", light: false },
   { title: "10 formas de\nimplementar", bg: "#FF4B0B", light: true },
   { title: "Ediciones\ntemáticas", bg: "#023661", light: true },
-  { title: "Lleva el Hub\na tu espacio", bg: "#F5F2EC", light: false },
+  { title: "Lleva Revela\na tu espacio", bg: "#F5F2EC", light: false },
 ] as const;
 
 type Panel = (typeof PANELS)[number];

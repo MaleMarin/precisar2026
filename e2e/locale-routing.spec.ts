@@ -57,8 +57,8 @@ test.describe("locale routing", () => {
       { from: "/es/quienes-somos", to: "/somos" },
       { from: "/blog", to: "/#precisando" },
       { from: "/es/blog", to: "/#precisando" },
-      { from: "/hubdigitaconsciente", to: "/programas/hub-digital-consciente" },
-      { from: "/es/hubdigitaconsciente", to: "/programas/hub-digital-consciente" },
+      { from: "/hubdigitaconsciente", to: "/programas/revela" },
+      { from: "/es/hubdigitaconsciente", to: "/programas/revela" },
     ] as const;
 
     for (const { from, to } of cases) {

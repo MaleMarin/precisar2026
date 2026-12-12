@@ -20,9 +20,9 @@ const WORK_ITEMS: CinematicWorkItem[] = [
   },
   {
     id: "hub",
-    title: "Hub digital consciente",
+    title: "Revela",
     tags: ["Experiencia", "Cultura digital"],
-    href: "/programas/hub-digital-consciente",
+    href: "/programas/revela",
   },
   {
     id: "aprender",
@@ -58,7 +58,7 @@ const FAQ_ITEMS: FAQItem[] = [
   {
     pregunta: "¿Cómo puedo traer un programa a mi municipio o escuela?",
     respuesta:
-      "Escríbenos indicando territorio, tipo de institución y necesidad (por ejemplo ciudades AMI, docentes o hub). Te respondemos con opciones de formato y tiempos.",
+      "Escríbenos indicando territorio, tipo de institución y necesidad (por ejemplo ciudades AMI, docentes o Revela). Te respondemos con opciones de formato y tiempos.",
   },
   {
     pregunta: "¿Precisar vende software o solo formación?",
@@ -75,7 +75,7 @@ const FAQ_ITEMS: FAQItem[] = [
 const FORM_CATEGORIES = [
   "Programas territoriales / ciudades",
   "Formación docente",
-  "Hub y cultura digital",
+  "Revela y cultura digital",
   "Cursos abiertos",
   "Consulta o alianza",
   "Prensa / medios",
@@ -146,7 +146,7 @@ export function PrecisarStudioHome({ children }: PrecisarStudioHomeProps) {
                   <p className={styles.stackLead}>Municipios, escuelas y organizaciones.</p>
                   <ul className={styles.stackList}>
                     <li>Ciudades conectadas con sentido (marco AMI)</li>
-                    <li>Hub digital consciente</li>
+                    <li>Revela</li>
                     <li>Cursos focalizados (noticias, sector público, mayores)</li>
                   </ul>
                 </div>

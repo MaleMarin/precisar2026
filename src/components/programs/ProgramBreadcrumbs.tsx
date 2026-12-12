@@ -13,7 +13,7 @@ const PROGRAMAS_SLUGS = [
   "educacion-mediatica-digital-para-docentes",
   "funcionarios-publicos",
   "pensamiento-critico",
-  "hub-digital-consciente",
+  "revela",
 ] as const;
 
 type ProgramasSlug = (typeof PROGRAMAS_SLUGS)[number];

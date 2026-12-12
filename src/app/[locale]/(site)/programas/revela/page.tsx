@@ -13,7 +13,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "programsHub" });
   return pageSeo({
     locale,
-    pathname: "/programas/hub-digital-consciente",
+    pathname: "/programas/revela",
     title: t("metaTitle"),
     description: t("metaDescription"),
   });
@@ -31,6 +31,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <h1 id="hub-hero-title" className={shell.heroTitle}>
             {t("heroTitle")}
           </h1>
+          <p className={shell.heroSub}>{t("heroSub")}</p>
         </div>
       </header>
 
@@ -39,7 +40,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <div className={shell.queEsGrid}>
             <div>
               <p className={shell.statWord} lang="es">
-                i<wbr />ti<wbr />ne<wbr />ran<wbr />tes.
+                i<wbr />ti<wbr />ne<wbr />ran<wbr />tes
               </p>
               <p className={shell.statSub}>{t("statSub")}</p>
             </div>

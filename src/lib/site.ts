@@ -233,7 +233,7 @@ export function primaryNavIndexFromPathname(pathname: string): number {
 
 /** Subprogramas y recursos (referencia; el mapa completo está en FOOTER_COLUMNS). */
 export const NAV_SECONDARY: NavItem[] = [
-  { label: "Hub Digital Consciente, muestras itinerantes", href: "/programas/hub-digital-consciente" },
+  { label: "Revela, experiencias interactivas", href: "/programas/revela" },
   { label: "Ciudades Conectadas con Sentido", href: "/programas/ciudades" },
   { label: "Aprender Digital: Nunca es Tarde", href: "/programas/aprender-digital" },
   { label: "Formación pensamiento crítico digital", href: "/programas/pensamiento-critico" },
@@ -304,7 +304,7 @@ export const FOOTER_COLUMNS: { title: string; links: NavItem[] }[] = [
     links: [
       { label: "Ver todos los programas", href: "/programas" },
       { label: "Ciudades Conectadas con Sentido", href: "/programas/ciudades" },
-      { label: "Hub Digital Consciente, muestras itinerantes", href: "/programas/hub-digital-consciente" },
+      { label: "Revela, experiencias interactivas", href: "/programas/revela" },
       { label: "Aprender Digital: Nunca es Tarde", href: "/programas/aprender-digital" },
       { label: "Formación en pensamiento crítico digital", href: "/programas/pensamiento-critico" },
       { label: "Curso para Servidores Públicos", href: "/programas/funcionarios-publicos" },
