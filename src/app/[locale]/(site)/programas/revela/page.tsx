@@ -5,367 +5,162 @@ import { Link } from "@/i18n/navigation";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import shell from "@/components/programs/ProgramShell.module.css";
 import styles from "./RevelaPage.module.css";
-import HubCylinder from "./HubCylinder";
 
 type Item = { name: string; text: string };
-type ExperienceGroup = { title: string; sub?: string; body: string; groups: { label: string; items: (string | Item)[] }[] };
-type TechnicalFormat = { id: string; nombre: string; items: string[]; espacio: string; instalacion: string; duracion: string; audiencia: string };
-type LinkItem = Item & { href: string };
+type Group = { title: string; sub?: string; body: string; groups: { label: string; items: (string | Item)[] }[] };
 type Format = { name: string; tagline: string; paras: string[]; status?: string };
-type Block = {
-  label: string;
-  title: string;
-  paras: string[];
-  list?: string[];
-  steps?: Item[];
-  formats?: Format[];
-  links?: LinkItem[];
-  closing?: string;
-  note?: string;
-  button?: string;
+type Technical = { id: string; nombre: string; items: string[]; espacio: string; instalacion: string; duracion: string; audiencia: string };
+type Block = { label: string; title: string; paras: string[]; list?: string[]; steps?: Item[]; formats?: Format[]; links?: (Item & { href: string })[]; closing?: string; note?: string; button?: string };
+type Story = Record<`s${string}`, Block> & { introTitle: string; intro: string[]; introStrong: string };
+
+const heading = (value: string) => value.trim().replace(/\.+$/, "");
+const copy = {
+  es: {
+    about:"Qué es Revela", experiences:"Qué puedes descubrir", method:"Cómo aprendemos", formats:"Lleva Revela a tu espacio", contact:"Colabora con Revela",
+    intro:"Lo que ocurre detrás de lo que vemos", topics:["Información y contexto","Algoritmos y recomendaciones","Inteligencia artificial","Datos y privacidad","Atención y emociones","Creatividad y participación"],
+    catalog:"Seis temas, 18 experiencias", catalogIntro:"Elige un tema y abre cada experiencia para conocer qué propone y qué podrás aprender.", project:"Experiencias en desarrollo", question:"Una pequeña revelación", example:"Ejemplo ficticio · Un mismo hecho, dos titulares", headlineA:"Más tiempo para leer", headlineB:"La biblioteca cambia su horario", reveal:"Descubre el contexto", explanation:"La biblioteca imaginaria amplía su horario de cierre en una hora. Los dos titulares se refieren al mismo hecho, pero destacan aspectos distintos. Antes de compartir, pregunta qué falta saber.",
+    steps:"Una forma de aprender que puedes llevar a tu vida", accessible:"Revela para todos", accessibleMore:"Cómo trabajamos la accesibilidad", formatsTitle:"Una experiencia, distintas formas de llegar", install:"Instalaciones itinerantes", beyond:"El aprendizaje continúa", specs:"Ver ficha técnica", estimated:"Estimaciones de diseño, sujetas a validación. No son cifras de participación efectiva.", space:"Espacio", setup:"Montaje", duration:"Duración", capacity:"Capacidad diaria estimada",
+    community:"Adaptamos las experiencias a cada comunidad", modalities:"Modalidades de participación", topicsMore:"Adaptación territorial", multiply:"Formación y recursos", learn:"Escuchar, evaluar y mejorar", learnMore:"Conoce nuestro enfoque de evaluación", resources:"Sigue descubriendo con Precisar", collaboration:"Construyamos juntos nuevas experiencias", partnerships:"Alianzas y colaboración", status:"Propuesta en desarrollo", close:"Conversemos"
+  },
+  en: {
+    about:"What is Revela?", experiences:"What you can discover", method:"How we learn", formats:"Bring Revela to your space", contact:"Collaborate with Revela",
+    intro:"What happens behind what we see", topics:["Information and context","Algorithms and recommendations","Artificial intelligence","Data and privacy","Attention and emotions","Creativity and participation"],
+    catalog:"Six topics, 18 experiences", catalogIntro:"Choose a topic and open each experience to see what it proposes and what you can learn.", project:"Experiences in development", question:"A small revelation", example:"Fictional example · One event, two headlines", headlineA:"More time to read", headlineB:"Library changes its opening hours", reveal:"Discover the context", explanation:"The fictional library extends its closing time by one hour. Both headlines refer to the same event but highlight different aspects. Before sharing, ask what else you need to know.",
+    steps:"A way of learning you can take into daily life", accessible:"Revela for everyone", accessibleMore:"How we approach accessibility", formatsTitle:"One experience, many ways to reach people", install:"Travelling installations", beyond:"Learning continues", specs:"View technical details", estimated:"Design estimates, subject to validation. These are not actual attendance figures.", space:"Space", setup:"Setup", duration:"Duration", capacity:"Estimated daily capacity",
+    community:"Experiences adapted to each community", modalities:"Ways to participate", topicsMore:"Local adaptation", multiply:"Training and resources", learn:"Listen, evaluate and improve", learnMore:"Explore our evaluation approach", resources:"Keep discovering with Precisar", collaboration:"Let's build new experiences together", partnerships:"Partnerships and collaboration", status:"Proposal in development", close:"Let's talk"
+  },
+  pt: {
+    about:"O que é Revela", experiences:"O que você pode descobrir", method:"Como aprendemos", formats:"Leve Revela ao seu espaço", contact:"Colabore com Revela",
+    intro:"O que acontece por trás do que vemos", topics:["Informação e contexto","Algoritmos e recomendações","Inteligência artificial","Dados e privacidade","Atenção e emoções","Criatividade e participação"],
+    catalog:"Seis temas, 18 experiências", catalogIntro:"Escolha um tema e abra cada experiência para conhecer sua proposta e o que você pode aprender.", project:"Experiências em desenvolvimento", question:"Uma pequena revelação", example:"Exemplo fictício · Um fato, dois títulos", headlineA:"Mais tempo para ler", headlineB:"Biblioteca muda seu horário", reveal:"Descubra o contexto", explanation:"A biblioteca fictícia estende seu horário de fechamento em uma hora. Os dois títulos se referem ao mesmo fato, mas destacam aspectos diferentes. Antes de compartilhar, pergunte o que falta saber.",
+    steps:"Uma forma de aprender que você pode levar para a vida", accessible:"Revela para todos", accessibleMore:"Como trabalhamos a acessibilidade", formatsTitle:"Uma experiência, diferentes formas de chegar", install:"Instalações itinerantes", beyond:"A aprendizagem continua", specs:"Ver ficha técnica", estimated:"Estimativas de projeto, sujeitas à validação. Não representam participação efetiva.", space:"Espaço", setup:"Montagem", duration:"Duração", capacity:"Capacidade diária estimada",
+    community:"Experiências adaptadas a cada comunidade", modalities:"Modalidades de participação", topicsMore:"Adaptação territorial", multiply:"Formação e recursos", learn:"Escutar, avaliar e melhorar", learnMore:"Conheça nossa abordagem de avaliação", resources:"Continue descobrindo com Precisar", collaboration:"Vamos construir novas experiências juntos", partnerships:"Parcerias e colaboração", status:"Proposta em desenvolvimento", close:"Vamos conversar"
+  }
 };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "programsHub" });
-  return pageSeo({
-    locale,
-    pathname: "/programas/revela",
-    title: t("metaTitle"),
-    description: t("metaDescription"),
-  });
-}
-
-function Heading({ id, block }: { id: string; block: Block }) {
-  return (
-    <>
-      <p className={styles.label}>{block.label}</p>
-      <h2 id={id} className={styles.title}>
-        {block.title}
-      </h2>
-    </>
-  );
+  return pageSeo({ locale, pathname: "/programas/revela", title: t("metaTitle"), description: t("metaDescription") });
 }
 
 function Paras({ items }: { items: string[] }) {
-  return (
-    <div className={styles.body}>
-      {items.map((p) => (
-        <p key={p}>{p}</p>
-      ))}
-    </div>
-  );
+  return <div className={styles.body}>{items.map((p, i) => <p key={i}>{p}</p>)}</div>;
 }
-
 function Bullets({ items }: { items: string[] }) {
-  return (
-    <ul className={styles.list}>
-      {items.map((i) => (
-        <li key={i}>{i}</li>
-      ))}
-    </ul>
-  );
+  return <ul className={styles.list}>{items.map((item, i) => <li key={i}>{item}</li>)}</ul>;
 }
-
-/** Sección de dos columnas: título a la izquierda, texto a la derecha. */
-function TwoCol({
-  id,
-  block,
-  tone,
-  children,
-}: {
-  id: string;
-  block: Block;
-  tone: "cream" | "dark" | "navy";
-  children?: React.ReactNode;
-}) {
-  return (
-    <section className={`${styles.section} ${styles[tone]}`} aria-labelledby={id}>
-      <div className={`${styles.inner} ${styles.grid}`}>
-        <div>
-          <Heading id={id} block={block} />
-        </div>
-        <div>
-          <Paras items={block.paras} />
-          {block.list ? <Bullets items={block.list} /> : null}
-          {block.closing ? <p className={styles.para}>{block.closing}</p> : null}
-          {children}
-        </div>
-      </div>
-    </section>
-  );
+function Chapter({ id, number, title, children, tone = "cream" }: { id: string; number: string; title: string; children: React.ReactNode; tone?: "cream" | "blue" }) {
+  return <section id={id} className={`${styles.chapter} ${styles[tone]}`} aria-labelledby={id + "-title"}>
+    <div className={styles.inner}>
+      <div className={styles.chapterHead}><span aria-hidden="true" className={styles.number}>{number}</span><h2 id={id + "-title"}>{heading(title)}</h2></div>
+      {children}
+    </div>
+  </section>;
+}
+function TopicIcon({ index }: { index: number }) {
+  return <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.topicIcon}>
+    {index === 0 ? <><rect x="5" y="8" width="38" height="31" rx="2"/><path d="M5 30l12-11 8 7 8-12 10 16"/><path d="M13 4v10M35 34v10"/></> :
+     index === 1 ? <><circle cx="8" cy="24" r="4"/><circle cx="39" cy="10" r="4"/><circle cx="39" cy="24" r="4"/><circle cx="39" cy="38" r="4"/><path d="M12 24h10m0 0V10h13M22 24h13m-13 0v14h13"/></> :
+     index === 2 ? <><rect x="6" y="6" width="36" height="36" rx="3"/><path d="M24 11v26M11 24h26M15 15l18 18m0-18L15 33"/><circle cx="24" cy="24" r="7" fill="currentColor"/></> :
+     index === 3 ? <><rect x="8" y="19" width="32" height="24" rx="3"/><path d="M16 19v-7a8 8 0 0 1 16 0v7M24 28v7"/><circle cx="24" cy="27" r="2"/></> :
+     index === 4 ? <><circle cx="24" cy="24" r="18"/><path d="M24 12v13l8 5M7 7l5 5M36 12l5-5"/></> :
+     <><path d="M24 5v38M5 24h38M10 10l28 28M38 10L10 38"/><circle cx="24" cy="24" r="9" fill="currentColor"/></>}
+  </svg>;
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("programsHub");
-  if (!t.has("page")) {
-    return (
-      <div className={shell.page} data-program="hub">
-        <header className={shell.hero} aria-labelledby="hub-hero-title">
-          <div className={shell.heroInner}>
-            <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
-            <h1 id="hub-hero-title" className={shell.heroTitle}>{t("heroTitle")}</h1>
-            <p className={shell.heroSub}>{t("heroSub")}</p>
-          </div>
-        </header>
-        <section className={`${shell.queEs} ${shell.padSection}`}>
-          <div className={shell.inner}>
-            <p className={shell.bodyText}>{t("body1")}</p>
-            <p className={shell.bodyText}>{t("body2")}</p>
-          </div>
-        </section>
-        <section aria-label={t("interactiveAria")}><HubCylinder /></section>
-        <section className={shell.cta}>
-          <div className={shell.ctaInner}>
-            <h2 className={shell.ctaTitle}>{t("ctaTitle")}</h2>
-            <FooterContactLink className={shell.ctaBtn}>{t("ctaTitle")}</FooterContactLink>
-          </div>
-        </section>
+  const ui = copy[locale as keyof typeof copy] ?? copy.es;
+  const page = t.raw("page") as Story;
+  const {s01,s02,s03,s04,s05,s06,s07,s08,s09,s10,s11,s12,s13} = page;
+  const groups = t.raw("cylinder.sections") as Group[];
+  const tech = t.raw("modelos.items") as Technical[];
+  const formats = s05.formats ?? [];
+  const installations = formats.slice(1,4);
+  const continuing = [formats[0],formats[4]].filter(Boolean);
+  return <div className={`${shell.page} ${styles.page}`} data-program="hub">
+    <header className={styles.hero} aria-labelledby="revela-title">
+      <div className={`${styles.inner} ${styles.heroGrid}`}>
+        <div>
+          <p className={styles.eyebrow}>{t("heroEyebrow")}</p>
+          <h1 id="revela-title" className={styles.wordmark}>{heading(t("heroTitle"))}</h1>
+          <p className={styles.slogan}>{heading(t("heroSub"))}</p>
+          <p className={styles.descriptor}>{heading(page.introTitle)}</p>
+          <div className={styles.actions}><a className={styles.primary} href="#experiencias">{ui.experiences} <span aria-hidden="true">↓</span></a><a className={styles.secondary} href="#formatos">{ui.formats}</a></div>
+        </div>
+        <div className={styles.example}>
+          <p className={styles.exampleKicker}>{ui.question}</p>
+          <p className={styles.exampleCaption}>{ui.example}</p>
+          <div className={styles.headlines}><p>{ui.headlineA}</p><p>{ui.headlineB}</p></div>
+          <details className={styles.reveal}><summary>{ui.reveal}</summary><p>{ui.explanation}</p></details>
+        </div>
       </div>
-    );
-  }
-  const page = t.raw("page") as Record<string, Block> & {
-    introTitle: string;
-    intro: string[];
-    introStrong: string;
-    closing: { title: string; desc: string; by: string; motto: string };
-  };
-  const { s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13 } = page;
-  const experiences = t.raw("cylinder.sections") as ExperienceGroup[];
-  const technical = t.raw("modelos.items") as TechnicalFormat[];
-  const ui = locale === "pt" ? {
-    explore:"Explorar as experiências", contact:"Leve Revela ao seu espaço", index:"Nesta página", method:"Como aprendemos", formats:"Formatos", inclusion:"Acessibilidade", catalog:"Ver experiências", carousel:"Explorar no carrossel", specs:"Especificações técnicas", estimated:"Estimativas de projeto, sujeitas à validação. Não representam participação efetiva.", space:"Espaço", setup:"Montagem", duration:"Duração", capacity:"Capacidade estimada por dia", panelNote:"Quantidade e disposição de painéis e cartazes a confirmar."
-  } : locale === "en" ? {
-    explore:"Explore the experiences", contact:"Bring Revela to your space", index:"On this page", method:"How we learn", formats:"Formats", inclusion:"Accessibility", catalog:"View experiences", carousel:"Explore in the carousel", specs:"Technical specifications", estimated:"Design estimates, subject to validation. These are not actual attendance figures.", space:"Space", setup:"Setup", duration:"Duration", capacity:"Estimated daily capacity", panelNote:"The number and arrangement of panels and posters are to be confirmed."
-  } : {
-    explore:"Explora las experiencias", contact:"Lleva Revela a tu espacio", index:"En esta página", method:"Cómo aprendemos", formats:"Formatos", inclusion:"Accesibilidad", catalog:"Ver experiencias", carousel:"Explorar en el carrusel", specs:"Especificaciones técnicas", estimated:"Estimaciones de diseño, sujetas a validación. No corresponden a cifras de participación efectiva.", space:"Espacio", setup:"Montaje", duration:"Duración", capacity:"Capacidad diaria estimada", panelNote:"Cantidad y disposición de paneles y carteles por confirmar."
-  };
+    </header>
+    <nav className={styles.nav} aria-label={ui.about}><div className={styles.navInner}>
+      <a href="#que-es">{ui.about}</a><a href="#experiencias">{ui.experiences}</a><a href="#aprendizaje">{ui.method}</a><a href="#formatos">{ui.formats}</a><a href="#colabora">{ui.contact}</a>
+    </div></nav>
 
-  return (
-    <div className={shell.page} data-program="hub">
-      <header className={`${shell.hero} ${styles.revelaHero}`} aria-labelledby="hub-hero-title">
-        <div className={`${shell.heroInner} ${styles.heroLayout}`}>
-          <div className={styles.heroCopy}>
-            <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
-            <h1 id="hub-hero-title" className={`${shell.heroTitle} ${styles.heroName}`}>{t("heroTitle")}</h1>
-            <p className={styles.heroSlogan}>{t("heroSub")}</p>
-            <p className={styles.heroDescriptor}>{page.introTitle}</p>
-            <div className={styles.heroActions}>
-              <a href="#revela-02" className={styles.primaryAction}>{ui.explore} <span aria-hidden="true">↓</span></a>
-              <a href="#hub-cta-title" className={styles.secondaryAction}>{ui.contact}</a>
-            </div>
+    <Chapter id="que-es" number="01" title={ui.about}>
+      <div className={styles.split}>
+        <h3 className={styles.statement}>{heading(s01.title)}</h3>
+        <div><Paras items={[page.intro[0],...s01.paras]}/><p className={styles.lead}>{heading(page.introStrong)}</p></div>
+      </div>
+    </Chapter>
+
+    <Chapter id="experiencias" number="02" title={ui.catalog} tone="blue">
+      <div className={styles.catalogIntro}><Paras items={[s02.paras[0],ui.catalogIntro]}/><p className={styles.projectStatus}>{ui.project}</p></div>
+      <div className={styles.topicGrid}>
+        {groups.map((group,i) => <article className={styles.topic} key={group.title}>
+          <div className={styles.topicHeader}>
+            <TopicIcon index={i}/><div><p className={styles.topicLabel}>{ui.topics[i]}</p><h3>{heading(group.title.replace(/\n/g," "))}</h3></div>
           </div>
-          <div className={styles.heroArtwork} aria-hidden="true">
-            <div className={styles.artFrameA} /><div className={styles.artFrameB} /><div className={styles.artFrameC} />
-            <div className={styles.artCenter}>?</div><div className={styles.artDot} />
+          {group.sub && <p className={styles.topicQuestion}>{group.sub}</p>}
+          <p className={styles.topicBody}>{group.body}</p>
+          <div className={styles.topicItems}>
+            {group.groups.flatMap(g=>g.items).map((item,j) => typeof item === "string" ? <p key={j}>{item}</p> :
+              <details className={styles.item} key={item.name}><summary>{heading(item.name)}<span aria-hidden="true">+</span></summary><p>{item.text}</p></details>)}
           </div>
-        </div>
-      </header>
-      <nav className={styles.sectionNav} aria-label={ui.index}>
-        <div className={styles.navInner}>
-          <a href="#revela-02">{ui.explore}</a><a href="#revela-03">{ui.method}</a>
-          <a href="#revela-04">{ui.inclusion}</a><a href="#revela-05">{ui.formats}</a>
-          <a href="#hub-cta-title">{ui.contact}</a>
-        </div>
-      </nav>
+        </article>)}
+      </div>
+      <p className={styles.note}>{s02.note}</p>
+    </Chapter>
 
-      <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-intro">
-        <div className={`${styles.inner} ${styles.grid}`}>
-          <p id="revela-intro" className={styles.introTitle}>
-            {page.introTitle}
-          </p>
-          <div>
-            <Paras items={page.intro} />
-            <p className={styles.lead}>{page.introStrong}</p>
-          </div>
-        </div>
-      </section>
+    <Chapter id="aprendizaje" number="03" title={ui.method}>
+      <div className={styles.split}><h3 className={styles.statement}>{heading(s03.title)}</h3><Paras items={s03.paras}/></div>
+      <ol className={styles.methodGrid}>{(s03.steps ?? []).map((step,i)=><li key={step.name}><span className={styles.stepNumber}>{String(i+1).padStart(2,"0")}</span><h3>{heading(step.name)}</h3><p>{step.text}</p></li>)}</ol>
+      <p className={styles.lead}>{s03.closing}</p>
+      <div className={styles.inclusion}><div><p className={styles.smallLabel}>{ui.accessible}</p><h3>{heading(s04.title)}</h3></div><div><Paras items={s04.paras.slice(0,2)}/><details className={styles.more}><summary>{ui.accessibleMore}</summary><Bullets items={s04.list ?? []}/><p>{s04.closing}</p></details></div></div>
+    </Chapter>
 
-      <TwoCol id="revela-01" block={s01} tone="dark" />
+    <Chapter id="formatos" number="04" title={ui.formatsTitle}>
+      <div className={styles.split}><h3 className={styles.statement}>{heading(s05.title)}</h3><Paras items={s05.paras}/></div>
+      <h3 className={styles.subhead}>{ui.install}</h3>
+      <div className={styles.installGrid}>
+        {installations.map((f,i)=>{const model=tech[i];return <article className={styles.formatCard} key={f.name}>
+          <div className={styles.formatDrawing} data-size={i} aria-hidden="true"><span/><span/><span/><span/></div>
+          <h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/>
+          {model && <details className={styles.more}><summary>{ui.specs}</summary><p className={styles.noteLight}>{ui.estimated}</p><dl className={styles.specs}><dt>{ui.space}</dt><dd>{model.espacio}</dd><dt>{ui.setup}</dt><dd>{model.instalacion}</dd><dt>{ui.duration}</dt><dd>{model.duracion}</dd><dt>{ui.capacity}</dt><dd>{model.audiencia}</dd></dl><Bullets items={model.items}/></details>}
+        </article>})}
+      </div>
+      <h3 className={styles.subhead}>{ui.beyond}</h3>
+      <div className={styles.continuing}>{continuing.map(f=><article className={styles.formatCard} key={f.name}><p className={styles.status}>{f.status ?? ui.status}</p><h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/></article>)}</div>
+      <div className={styles.community}><h3>{ui.community}</h3><Paras items={[s06.paras[0],s07.paras[1],s08.paras[0]]}/><details className={styles.more}><summary>{ui.modalities}</summary><Bullets items={s06.list ?? []}/></details><details className={styles.more}><summary>{ui.topicsMore}</summary><Bullets items={s07.list ?? []}/><p>{s07.closing}</p></details><details className={styles.more}><summary>{ui.multiply}</summary><Paras items={s08.paras.slice(1)}/></details></div>
+    </Chapter>
 
-      <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-02">
-        <div className={`${styles.inner} ${styles.grid}`}>
-          <div>
-            <Heading id="revela-02" block={s02} />
-          </div>
-          <Paras items={s02.paras} />
-        </div>
-      </section>
+    <Chapter id="colabora" number="05" title={ui.collaboration} tone="blue">
+      <div className={styles.split}><h3 className={styles.statement}>{heading(s12.title)}</h3><Paras items={s12.paras}/></div>
+      <ol className={styles.contactGrid}>{(s12.steps ?? []).map((step,i)=><li key={step.name}><span className={styles.stepNumber}>{String(i+1).padStart(2,"0")}</span><h3>{heading(step.name)}</h3><p>{step.text}</p></li>)}</ol>
+      <p>{s12.closing}</p><FooterContactLink className={styles.primary}>{heading(s12.button ?? ui.formats)}</FooterContactLink>
+      <details className={styles.more}><summary>{ui.partnerships}</summary><Paras items={s13.paras}/><FooterContactLink className={styles.secondary}>{heading(s13.button ?? ui.contact)}</FooterContactLink></details>
+      <details className={styles.more}><summary>{ui.learn}</summary><h3>{heading(s10.title)}</h3><Paras items={s10.paras}/><h3>{heading(s11.title)}</h3><Paras items={s11.paras}/></details>
+    </Chapter>
 
-      <section className={styles.catalog} aria-label={t("interactiveAria")}>
-        <div className={styles.inner}>
-          <div className={styles.experienceGrid}>
-            {experiences.map((group, i) => (
-              <details key={group.title} className={styles.experienceCard} data-theme={i % 3}>
-                <summary className={styles.experienceSummary}>
-                  <span className={styles.expNumber}>{String(i + 1).padStart(2, "0")}</span>
-                  <span className={styles.expArt} data-art={i} aria-hidden="true"><i /><i /><i /></span>
-                  <span className={styles.expTitle}>{group.title.replace(/\n/g, " ")}</span>
-                  {group.sub ? <span className={styles.expQuestion}>{group.sub}</span> : null}
-                  <span className={styles.expLink}>{ui.catalog} <span aria-hidden="true">+</span></span>
-                </summary>
-                <div className={styles.expDetails}>
-                  <p>{group.body}</p>
-                  {group.groups.map((g) => (
-                    <div key={g.label}>
-                      <h3>{g.label}</h3>
-                      <ul>{g.items.map((item, index) => (
-                        <li key={index}>{typeof item === "string" ? item : <><strong>{item.name}</strong> {item.text}</>}</li>
-                      ))}</ul>
-                    </div>
-                  ))}
-                </div>
-              </details>
-            ))}
-          </div>
-          <p className={styles.catalogNote}>{s02.note}</p>
-          <details className={styles.optionalCarousel}>
-            <summary>{ui.carousel}</summary><HubCylinder />
-          </details>
-        </div>
-      </section>
-
-      <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-03">
-        <div className={styles.inner}>
-          <div className={styles.grid}>
-            <div>
-              <Heading id="revela-03" block={s03} />
-            </div>
-            <Paras items={s03.paras} />
-          </div>
-          <div className={`${styles.cards} ${styles.cards3}`}>
-            {s03.steps!.map((step, i) => (
-              <div key={step.name} className={styles.card}>
-                <span className={styles.cardNum}>{String(i + 1).padStart(2, "0")}</span>
-                <h3 className={styles.cardTitle}>{step.name}</h3>
-                <p className={styles.cardText}>{step.text}</p>
-              </div>
-            ))}
-          </div>
-          <p className={styles.lead}>{s03.closing}</p>
-        </div>
-      </section>
-
-      <TwoCol id="revela-04" block={s04} tone="navy" />
-
-      <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-05">
-        <div className={styles.inner}>
-          <div className={styles.grid}>
-            <div>
-              <Heading id="revela-05" block={s05} />
-            </div>
-            <Paras items={s05.paras} />
-          </div>
-          <div className={`${styles.cards} ${styles.cards3}`}>
-            {s05.formats!.map((f) => (
-              <div key={f.name} className={styles.card}>
-                <h3 className={styles.cardTitle}>{f.name}</h3>
-                <p className={styles.cardTagline}>{f.tagline}</p>
-                {f.paras.map((p) => (
-                  <p key={p} className={styles.cardText}>
-                    {p}
-                  </p>
-                ))}
-                {f.status ? <span className={styles.status}>{f.status}</span> : null}
-              </div>
-            ))}
-          </div>
-          <details className={styles.techDetails}>
-            <summary>{ui.specs}</summary>
-            <p className={styles.para}>{ui.estimated}</p>
-            <div className={styles.techGrid}>
-              {technical.map((f) => (
-                <article key={f.id} className={styles.techCard}>
-                  <h3 className={styles.cardTitle}>{f.nombre}</h3>
-                  <dl>
-                    <dt>{ui.space}</dt><dd>{f.espacio}</dd>
-                    <dt>{ui.setup}</dt><dd>{f.instalacion}</dd>
-                    <dt>{ui.duration}</dt><dd>{f.duracion}</dd>
-                    <dt>{ui.capacity}</dt><dd>{f.audiencia}</dd>
-                  </dl>
-                  <ul>{f.items.map((item) => <li key={item}>{item}</li>)}</ul>
-                  {f.id === "holo" ? <p className={styles.cardText}>{ui.panelNote}</p> : null}
-                </article>
-              ))}
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <TwoCol id="revela-06" block={s06} tone="dark" />
-      <TwoCol id="revela-07" block={s07} tone="cream" />
-      <TwoCol id="revela-08" block={s08} tone="navy" />
-
-      <section className={`${styles.section} ${styles.cream}`} aria-labelledby="revela-09">
-        <div className={styles.inner}>
-          <div className={styles.grid}>
-            <div>
-              <Heading id="revela-09" block={s09} />
-            </div>
-            <Paras items={s09.paras} />
-          </div>
-          <div className={`${styles.cards} ${styles.cards3}`}>
-            {s09.links!.map((l) => {
-              const inner = (
-                <>
-                  <h3 className={styles.cardTitle}>{l.name}</h3>
-                  <p className={styles.cardText}>{l.text}</p>
-                </>
-              );
-              return l.href.startsWith("http") ? (
-                <a key={l.name} href={l.href} className={`${styles.card} ${styles.linkCard}`}>
-                  {inner}
-                </a>
-              ) : (
-                <Link key={l.name} href={l.href} className={`${styles.card} ${styles.linkCard}`}>
-                  {inner}
-                </Link>
-              );
-            })}
-          </div>
-          <p className={styles.lead}>{s09.closing}</p>
-        </div>
-      </section>
-
-      <TwoCol id="revela-10" block={s10} tone="dark" />
-      <TwoCol id="revela-11" block={s11} tone="cream" />
-
-      <section className={`${styles.section} ${styles.flame}`} aria-labelledby="hub-cta-title">
-        <div className={`${styles.inner} ${styles.grid}`}>
-          <div>
-            <Heading id="hub-cta-title" block={s12} />
-          </div>
-          <div>
-            <Paras items={s12.paras} />
-            <ul className={styles.steps}>
-              {s12.steps!.map((step) => (
-                <li key={step.name}>
-                  <strong>{step.name}</strong> {step.text}
-                </li>
-              ))}
-            </ul>
-            <p className={styles.para}>{s12.closing}</p>
-            <FooterContactLink className={styles.button}>{s12.button}</FooterContactLink>
-          </div>
-        </div>
-      </section>
-
-      <TwoCol id="revela-13" block={s13} tone="navy">
-        <FooterContactLink className={styles.button}>{s13.button}</FooterContactLink>
-      </TwoCol>
-
-      <section className={`${styles.section} ${styles.dark} ${styles.closing}`} aria-label={page.closing.title}>
-        <h2 className={styles.closingTitle}>{page.closing.title}</h2>
-        <p>{page.closing.desc}</p>
-        <p>{page.closing.by}</p>
-        <p className={styles.motto}>{page.closing.motto}</p>
-      </section>
-    </div>
-  );
+    <section className={`${styles.resources} ${styles.cream}`} aria-labelledby="recursos-title"><div className={styles.inner}>
+      <h2 id="recursos-title">{ui.resources}</h2><p>{s09.paras[0]}</p>
+      <div className={styles.resourceGrid}>{(s09.links ?? []).map(l=>{const body=<><h3>{heading(l.name)} <span aria-hidden="true">↗</span></h3><p>{l.text}</p></>;return l.href.startsWith("http")?<a className={styles.resourceCard} href={l.href} key={l.name}>{body}</a>:<Link className={styles.resourceCard} href={l.href} key={l.name}>{body}</Link>})}</div>
+    </div></section>
+  </div>;
 }
