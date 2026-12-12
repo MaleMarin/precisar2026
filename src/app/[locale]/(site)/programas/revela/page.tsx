@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { FooterContactLink } from "@/components/FooterContactLink";
 import shell from "@/components/programs/ProgramShell.module.css";
 import styles from "./RevelaPage.module.css";
+import RevelaConfigurator from "./RevelaConfigurator";
 
 type Item = { name: string; text: string };
 type Group = { title: string; sub?: string; body: string; groups: { label: string; items: (string | Item)[] }[] };
@@ -58,6 +59,18 @@ function Chapter({ id, number, title, children, tone = "cream" }: { id: string; 
     </div>
   </section>;
 }
+function FormatPlan({index}:{index:number}) {
+  return <svg className={styles.formatPlan} viewBox="0 0 320 205" aria-hidden="true">
+    <rect width="320" height="205" rx="3" fill="#e4ebed"/>
+    {index<3?<><path d="M30 185V20H290V185H200M120 185H30" fill="#f5f2ec" stroke="#8da9ba" strokeWidth="2" strokeDasharray="5 4"/>
+      {Array.from({length:index===0?2:index===1?3:6},(_,i)=>{const x=index===2&&i>2?(i===3?30:i===4?278:130):48+i*78;const y=index===2&&i>2?(i===5?163:95):30;return <rect key={i} x={x} y={y} width={index===2&&(i===3||i===4)?12:65} height={index===2&&(i===3||i===4)?48:10} rx="1" fill="#023661"/>})}
+      {Array.from({length:index===0?1:3},(_,i)=><rect key={i} x={index===0?130:55+i*83} y="48" width="46" height="23" rx="2" fill="#db5227"/>)}
+      {Array.from({length:index===0?2:index===1?3:4},(_,i)=>{const x=index===0?65+i*145:index===1?48+i*83:i%2===0?55:220;const y=index===2&&i>=2?130:88;return <g key={i}><rect x={x} y={y} width="45" height="40" rx="3" fill="#023661"/><rect x={x+7} y={y+7} width="31" height="19" rx="2" fill="#c2dce8"/></g>})}
+      {index===2?<><circle cx="160" cy="120" r="47" fill="#cbdce6" stroke="#023661"/>{[0,60,120,180,240,300].map(a=><rect key={a} x="153" y="77" width="14" height="10" rx="2" fill="#db5227" transform={"rotate("+a+" 160 120)"}/>)}</>:index===1?<rect x="105" y="145" width="110" height="26" rx="4" fill="#cbdce6" stroke="#023661"/>:null}
+      <path d="M160 195v-34m-6 8 6-8 6 8" stroke="#db5227" strokeWidth="2" fill="none"/>
+    </>:index===3?<><rect x="36" y="20" width="248" height="165" rx="8" fill="#023661"/><rect x="44" y="28" width="232" height="149" rx="4" fill="#f5f2ec"/><rect x="52" y="36" width="105" height="62" fill="#cbdce6"/><rect x="164" y="36" width="104" height="62" fill="#d8e3e9"/><rect x="52" y="105" width="105" height="64" fill="#db5227"/><rect x="164" y="105" width="104" height="64" fill="#023661"/>{[0,1,2].map(i=><rect key={i} x={70+i*8} y={48+i*4} width="55" height="33" rx="2" fill={["#023661","#db5227","#f5f2ec"][i]} stroke="#023661"/>)}<circle cx="230" cy="66" r="17" fill="#db5227"/><rect x="174" y="45" width="31" height="36" fill="none" stroke="#023661" strokeWidth="3"/><rect x="83" y="114" width="43" height="46" fill="#f5f2ec"/><path d="M90 125h29m-29 8h29m-29 8h22" stroke="#023661" strokeWidth="2"/><rect x="190" y="117" width="52" height="38" rx="3" fill="#cbdce6"/><path d="M210 124l15 12-15 12z" fill="#023661"/></>:<><rect x="35" y="25" width="203" height="130" rx="5" fill="#023661"/><rect x="44" y="34" width="185" height="111" fill="#f5f2ec"/><rect x="65" y="49" width="142" height="16" fill="#db5227"/>{[0,1,2].map(i=><rect key={i} x={60+i*51} y="80" width="45" height="45" rx="3" fill="#cbdce6"/>)}<path d="M120 155v18h-30m30 0h30" stroke="#023661" strokeWidth="5"/><rect x="220" y="75" width="61" height="110" rx="8" fill="#023661"/><rect x="226" y="83" width="49" height="90" rx="3" fill="#f5f2ec"/><rect x="232" y="94" width="37" height="15" fill="#db5227"/><rect x="232" y="118" width="37" height="20" fill="#cbdce6"/><rect x="232" y="143" width="37" height="20" fill="#cbdce6"/></>}
+  </svg>;
+}
 function TopicIcon({ index }: { index: number }) {
   return <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.topicIcon}>
     {index === 0 ? <><rect x="5" y="8" width="38" height="31" rx="2"/><path d="M5 30l12-11 8 7 8-12 10 16"/><path d="M13 4v10M35 34v10"/></> :
@@ -77,6 +90,8 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const page = t.raw("page") as Story;
   const {s01,s02,s03,s04,s05,s06,s07,s08,s09,s10,s11,s12,s13} = page;
   const groups = t.raw("cylinder.sections") as Group[];
+  const designTitle = locale === "en" ? "Design your Revela" : locale === "pt" ? "Desenhe sua Revela" : "Diseña tu Revela";
+  const diagramLabel = locale === "en" ? "Conceptual layout · not to scale" : locale === "pt" ? "Distribuição conceitual · sem escala" : "Distribución conceptual · no está a escala";
   const tech = t.raw("modelos.items") as Technical[];
   const formats = s05.formats ?? [];
   const installations = formats.slice(1,4);
@@ -100,7 +115,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       </div>
     </header>
     <nav className={styles.nav} aria-label={ui.about}><div className={styles.navInner}>
-      <a href="#que-es">{ui.about}</a><a href="#experiencias">{ui.experiences}</a><a href="#aprendizaje">{ui.method}</a><a href="#formatos">{ui.formats}</a><a href="#colabora">{ui.contact}</a>
+      <a href="#que-es">{ui.about}</a><a href="#experiencias">{ui.experiences}</a><a href="#aprendizaje">{ui.method}</a><a href="#formatos">{ui.formats}</a><a href="#colabora">{designTitle}</a>
     </div></nav>
 
     <Chapter id="que-es" number="01" title={ui.about}>
@@ -115,7 +130,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <div className={styles.topicGrid}>
         {groups.map((group,i) => <article className={styles.topic} key={group.title}>
           <div className={styles.topicHeader}>
-            <TopicIcon index={i}/><div><p className={styles.topicLabel}>{ui.topics[i]}</p><h3>{heading(group.title.replace(/\n/g," "))}</h3></div>
+            <TopicIcon index={i}/><div><h3>{heading(group.title.replace(/\n/g," "))}</h3></div>
           </div>
           {group.sub && <p className={styles.topicQuestion}>{group.sub}</p>}
           <p className={styles.topicBody}>{group.body}</p>
@@ -140,17 +155,19 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <h3 className={styles.subhead}>{ui.install}</h3>
       <div className={styles.installGrid}>
         {installations.map((f,i)=>{const model=tech[i];return <article className={styles.formatCard} key={f.name}>
-          <div className={styles.formatDrawing} data-size={i} aria-hidden="true"><span/><span/><span/><span/></div>
-          <h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/>
+          <FormatPlan index={i}/><p className={styles.diagramCaption}>{diagramLabel}</p>
+          <h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p>{model && <p className={styles.formatMetric}>{model.espacio} · {model.instalacion}</p>}<Paras items={f.paras}/>
           {model && <details className={styles.more}><summary>{ui.specs}</summary><p className={styles.noteLight}>{ui.estimated}</p><dl className={styles.specs}><dt>{ui.space}</dt><dd>{model.espacio}</dd><dt>{ui.setup}</dt><dd>{model.instalacion}</dd><dt>{ui.duration}</dt><dd>{model.duracion}</dd><dt>{ui.capacity}</dt><dd>{model.audiencia}</dd></dl><Bullets items={model.items}/></details>}
         </article>})}
       </div>
       <h3 className={styles.subhead}>{ui.beyond}</h3>
-      <div className={styles.continuing}>{continuing.map(f=><article className={styles.formatCard} key={f.name}><p className={styles.status}>{f.status ?? ui.status}</p><h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/></article>)}</div>
+      <div className={styles.continuing}>{continuing.map(f=><article className={styles.formatCard} key={f.name}><FormatPlan index={f===formats[0]?3:4}/><p className={styles.diagramCaption}>{diagramLabel}</p><p className={styles.status}>{f.status ?? ui.status}</p><h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/></article>)}</div>
       <div className={styles.community}><h3>{ui.community}</h3><Paras items={[s06.paras[0],s07.paras[1],s08.paras[0]]}/><details className={styles.more}><summary>{ui.modalities}</summary><Bullets items={s06.list ?? []}/></details><details className={styles.more}><summary>{ui.topicsMore}</summary><Bullets items={s07.list ?? []}/><p>{s07.closing}</p></details><details className={styles.more}><summary>{ui.multiply}</summary><Paras items={s08.paras.slice(1)}/></details></div>
     </Chapter>
 
-    <Chapter id="colabora" number="05" title={ui.collaboration} tone="blue">
+    <Chapter id="colabora" number="05" title={designTitle} tone="blue">
+      <RevelaConfigurator locale={locale} topics={groups.map(g=>({title:g.title,names:g.groups.flatMap(x=>x.items).map(x=>typeof x==="string"?x:heading(x.name))}))} formats={formats.map(f=>f.name)}/>
+      <h3 className={styles.subhead}>{ui.collaboration}</h3>
       <div className={styles.split}><h3 className={styles.statement}>{heading(s12.title)}</h3><Paras items={s12.paras}/></div>
       <ol className={styles.contactGrid}>{(s12.steps ?? []).map((step,i)=><li key={step.name}><span className={styles.stepNumber}>{String(i+1).padStart(2,"0")}</span><h3>{heading(step.name)}</h3><p>{step.text}</p></li>)}</ol>
       <p>{s12.closing}</p><FooterContactLink className={styles.primary}>{heading(s12.button ?? ui.formats)}</FooterContactLink>
