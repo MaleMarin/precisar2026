@@ -261,10 +261,10 @@ export const ARTICLES: ArticleMeta[] = [
     slug: "precisar-desarrolla-muestras-itinerantes-de-cultura-digital-y-busca-aliados-para-su-implementación-e",
     title:
       "Precisar desarrolla muestras itinerantes de cultura digital y busca aliados para su implementación en espacios públicos y privados",
-    category: "Hub Digital Consciente",
+    category: "Revela",
     pubDate: "2025-07-14",
     excerpt:
-      "Como parte de su programa HUB Digital Consciente, Precisar está trabajando en el diseño de muestras itinerantes que abordan temas urgentes de la cultura digital contemporánea.",
+      "Como parte de su programa Revela, Precisar está trabajando en el diseño de muestras itinerantes que abordan temas urgentes de la cultura digital contemporánea.",
   },
   {
     catalogOrder: 22,

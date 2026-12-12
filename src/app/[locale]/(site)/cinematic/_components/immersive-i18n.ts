@@ -103,7 +103,7 @@ export const immersiveCopy: Record<ImmersiveLocale, ImmersiveCopy> = {
         title: "Programas como una escena viva, enorme y mutable",
         text: "Cada capítulo ocupa la pantalla, responde al mouse y se instala como una experiencia. No baja información: te obliga a entrar, mirar y quedarte un poco más.",
         cta: "Entrar a programas",
-        whisper: ["HUB", "CIUDADES", "APRENDER", "DOCENTES", "RUTA", "ACTIVACIÓN"],
+        whisper: ["REVELA", "CIUDADES", "APRENDER", "DOCENTES", "RUTA", "ACTIVACIÓN"],
       },
       saberes: {
         label: "Saberes",
@@ -163,7 +163,7 @@ export const immersiveCopy: Record<ImmersiveLocale, ImmersiveCopy> = {
         title: "Programs as a vast, living, mutable scene",
         text: "Each chapter fills the screen, responds to the mouse, and lands as an experience. It does not dump information: it pulls you in to look and stay a little longer.",
         cta: "Go to programs",
-        whisper: ["HUB", "CITIES", "LEARN", "EDUCATORS", "ROUTE", "ACTIVATION"],
+        whisper: ["REVELA", "CITIES", "LEARN", "EDUCATORS", "ROUTE", "ACTIVATION"],
       },
       saberes: {
         label: "Knowledge",
@@ -223,7 +223,7 @@ export const immersiveCopy: Record<ImmersiveLocale, ImmersiveCopy> = {
         title: "Programas como cena viva, enorme e mutável",
         text: "Cada capítulo ocupa a tela, responde ao mouse e se instala como experiência. Não joga informação: obriga a entrar, olhar e ficar um pouco mais.",
         cta: "Ir aos programas",
-        whisper: ["HUB", "CIDADES", "APRENDER", "DOCENTES", "ROTA", "ATIVAÇÃO"],
+        whisper: ["REVELA", "CIDADES", "APRENDER", "DOCENTES", "ROTA", "ATIVAÇÃO"],
       },
       saberes: {
         label: "Saberes",

@@ -3,7 +3,7 @@ import { Kicker } from "@/components/ui/Kicker";
 export function HubHero() {
   return (
     <header className="mx-auto w-full max-w-5xl px-4 pt-16 sm:px-6 sm:pt-24">
-      <Kicker>■ HUB DIGITAL CONSCIENTE · PRECISAR</Kicker>
+      <Kicker>■ REVELA · PRECISAR</Kicker>
       <h1
         className="mt-4 max-w-4xl"
         style={{

@@ -65,7 +65,11 @@ export function legacyRedirects() {
     // /que-hacemos/* → /programas/*
     { source: "/que-hacemos", destination: "/#programas", permanent: true },
     { source: "/que-hacemos/ciudades", destination: "/programas/ciudades", permanent: true },
-    { source: "/que-hacemos/hub-digital-consciente", destination: "/programas/hub-digital-consciente", permanent: true },
+    { source: "/que-hacemos/hub-digital-consciente", destination: "/programas/revela", permanent: true },
+
+    // Hub Digital Consciente → Revela (renombre del programa 02)
+    { source: "/programas/hub-digital-consciente", destination: "/programas/revela", permanent: true },
+    { source: "/precisando/categoria/hub-digital-consciente", destination: "/precisando/categoria/revela", permanent: true },
     { source: "/que-hacemos/aprender-digital", destination: "/programas/aprender-digital", permanent: true },
     { source: "/que-hacemos/funcionarios-publicos", destination: "/programas/funcionarios-publicos", permanent: true },
     { source: "/que-hacemos/formacion-pensamiento-critico", destination: "/programas/pensamiento-critico", permanent: true },
@@ -113,8 +117,8 @@ export function legacyRedirects() {
       destination: "/precisando/pisa-2025-chile-comprension-democracia",
       permanent: true,
     },
-    { source: "/hubdigitaconsciente", destination: "/programas/hub-digital-consciente", permanent: true },
-    { source: "/services-3", destination: "/programas/hub-digital-consciente", permanent: true },
+    { source: "/hubdigitaconsciente", destination: "/programas/revela", permanent: true },
+    { source: "/services-3", destination: "/programas/revela", permanent: true },
     { source: "/ciudades", destination: "/programas/ciudades", permanent: true },
     { source: "/aprenderdigital", destination: "/programas/aprender-digital", permanent: true },
     {

@@ -4,4 +4,4 @@ Pautas accesibles para sospechar y verificar contenidos audiovisuales manipulado
 
 Precisar publica esta guía como parte de su compromiso con la ciudadanía lectora. Los detalles paso a paso, capturas de herramientas abiertas y mini casos chilenos se sumarán en una revisión de contenido programada tras el lanzamiento. Hasta entonces, este bloque resume la intención pedagógica y los criterios generales de verificación.
 
-Recomendamos complementar la lectura con el material de **Ciudades AMI** y los talleres del **Hub Digital Consciente**, donde la verificación audiovisual se practica en grupo.
+Recomendamos complementar la lectura con el material de **Ciudades AMI** y las experiencias de **Revela**, donde la verificación audiovisual se practica en grupo.

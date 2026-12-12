@@ -30,7 +30,8 @@
       "educacion-mediatica-digital-para-docentes": "Ler notícias na era digital",
       "funcionarios-publicos": "Funcionários públicos",
       "pensamiento-critico": "Pensamento crítico digital",
-      "hub-digital-consciente": "Hub Digital Consciente"
+      "revela": "Revela",
+      "hub-digital-consciente": "Revela"
     }
   },
   "saberesBreadcrumbs": {
@@ -136,7 +137,7 @@
     "cta": "Conheça os nossos programas:",
     "tileCta": "Conheça a proposta",
     "stackLinkCiudades": "Cidades Conectadas com Sentido — Oficinas e acompanhamento a municípios para fortalecer competências digitais na comunidade",
-    "stackLinkHub": "Hub Digital Consciente — Experiências imersivas de cultura digital para todas as idades, adaptáveis a qualquer espaço",
+    "stackLinkHub": "Revela: experiências interativas para compreender o mundo digital, para todas as idades e adaptáveis a qualquer espaço",
     "stackLinkAprender": "Aprender Digital: Nunca é Tarde — Um programa para pessoas idosas que querem se conectar com mais segurança e autonomia",
     "stackLinkPensamientoCritico": "Educação midiática para docentes — Ferramentas e recursos para que os docentes levem o pensamento crítico à sala de aula",
     "stackLinkFuncionarios": "Curso para Servidores Públicos — Formação prática em competências digitais para quem trabalha no Estado",
@@ -154,8 +155,8 @@
         "body": "Realizamos oficinas e acompanhamos instituições e municípios no desenho e implementação de estratégias de educação midiática e digital: por meio de diagnósticos participativos e oficinas comunitárias, os seus vizinhos ganham habilidades para aceder a informação fiável, desenvolver pensamento crítico e participar com confiança no ambiente digital."
       },
       "hub": {
-        "title": "Hub Digital Consciente",
-        "body": "Experiências imersivas de cultura digital para todas as idades, adaptáveis a eventos, municípios e ambientes educativos. Por meio de cartazes, vídeos e aplicações interativas centradas no usuário, abordamos temas como IA, desinformação (integridade informativa) e privacidade, transformando-os em vivências participativas que fomentam a reflexão sobre o impacto da tecnologia na sociedade."
+        "title": "Revela",
+        "body": "Experiências interativas para compreender o mundo digital, para todas as idades e adaptáveis a eventos, municípios e ambientes educativos. Com cartazes, vídeos e aplicações interativas, abordamos temas como IA, desinformação (integridade informativa) e privacidade, transformando-os em vivências participativas que convidam a descobrir como a tecnologia influencia a nossa vida."
       },
       "aprender": {
         "title": "Aprender Digital: Nunca é Tarde",
@@ -1122,28 +1123,29 @@
     }
   },
   "programsHub": {
-    "metaTitle": "Hub Digital Consciente",
-    "metaDescription": "Mostras portáteis e interativas de cultura digital para praças, bibliotecas, educação, empresas e território.",
-    "heroEyebrow": "■ HUB DIGITAL CONSCIENTE · PROGRAMA 02",
-    "heroTitle": "Cultura digital que viaja até onde estão as pessoas",
+    "metaTitle": "Revela",
+    "metaDescription": "Revela, da Precisar: experiências interativas para compreender o mundo digital. Mostras portáteis para praças, bibliotecas, espaços educativos, empresas e territórios.",
+    "heroEyebrow": "■ REVELA · PROGRAMA 02",
+    "heroTitle": "Torne visível o invisível",
+    "heroSub": "Experiências interativas para compreender o mundo digital.",
     "statSub": "Concebida para qualquer espaço.",
-    "body1": "No Hub Digital Consciente transformamos a cultura digital em experiências tangíveis. Através de mostras interativas e portáteis, exploramos o impacto da tecnologia na nossa sociedade, levando o conhecimento especializado diretamente a eventos, municípios e espaços públicos.",
+    "body1": "Revela é uma iniciativa da Precisar que convida a experimentar e descobrir como a informação, os algoritmos e a inteligência artificial intervêm no nosso dia a dia. Por meio de experiências interativas, participativas e itinerantes, torna visível aquilo que normalmente não vemos, fortalecendo a nossa capacidade de compreender, questionar e decidir com autonomia.",
     "body2": "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação (integridade informativa), a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
-    "interactiveAria": "Exploração interativa do Hub Digital Consciente",
-    "ctaTitle": "Leve o Hub Digital Consciente ao seu espaço",
+    "interactiveAria": "Exploração interativa de Revela",
+    "ctaTitle": "Leve Revela ao seu espaço",
     "cylinder": {
-      "topTitle": "O Hub em 360°",
+      "topTitle": "Revela em 360°",
       "topHint": "arraste para girar",
       "clickHint": "clique para ler →",
       "prevSection": "Secção anterior",
       "nextSection": "Secção seguinte",
       "sectionsAria": "Secções",
       "sectionN": "Secção {n}",
-      "backToHub": "← voltar ao Hub em 360°",
+      "backToHub": "← voltar a Revela em 360°",
       "nextNav": "Seguinte → {kicker}",
       "downloadButton": "Descarregar informação completa ↓",
-      "printTitle": "Hub Digital Consciente",
-      "printSubtitle": "Programa 02 · Precisar",
+      "printTitle": "Revela",
+      "printSubtitle": "Torne visível o invisível · Programa 02 · Precisar",
       "printSocialTitle": "Redes e web",
       "printWeb": "Web: precisar.net",
       "printX": "X / Twitter: x.com/precisar_",
@@ -1158,7 +1160,7 @@
           "title": "Cultura digital\nque viaja",
           "subItinerantes": true,
           "subSuffix": " Para qualquer espaço.",
-          "body": "No Hub Digital Consciente mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
+          "body": "Em Revela mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
           "groups": [
             {
               "label": "Onde e para quem?",
@@ -1277,7 +1279,7 @@
           "kicker": "05 · Personalização",
           "title": "Edições\ntemáticas",
           "sub": "Desinformação (integridade informativa) · IA · Comunitária",
-          "body": "Hub Digital Consciente oferece três pacotes modulares — Pixel, Vector, Holo — que se ajustam ao espaço, duração e público do evento.",
+          "body": "Revela oferece três pacotes modulares, Pixel, Vector e Holo, que se ajustam ao espaço, duração e público do evento.",
           "groups": [
             {
               "label": "Edições temáticas",
@@ -1317,7 +1319,7 @@
         },
         {
           "kicker": "06 · Processo",
-          "title": "Leve o Hub\nao seu espaço",
+          "title": "Leve Revela\nao seu espaço",
           "sub": "Desenhamos à medida.",
           "body": "Definimos consigo espaço, público e duração, e montamos uma proposta alinhada ao seu evento ou território.",
           "groups": [
@@ -1394,7 +1396,7 @@
       ]
     },
     "posibilidades": {
-      "aria": "Possibilidades do hub interactivo",
+      "aria": "Possibilidades de Revela",
       "label": "Possibilidades",
       "slideAria": "Ir para diapositiva",
       "slideN": "Diapositiva {n} de {total}",
@@ -1444,7 +1446,7 @@
       ]
     },
     "personalizacion": {
-      "aria": "Personalização do hub",
+      "aria": "Personalização de Revela",
       "tabs": [
         {
           "id": "tematicas",

@@ -19,7 +19,7 @@ const STATIC_PATHS = [
   "/somos",
   "/contacto",
   "/programas/ciudades",
-  "/programas/hub-digital-consciente",
+  "/programas/revela",
   "/programas/aprender-digital",
   "/programas/pensamiento-critico",
   "/programas/funcionarios-publicos",

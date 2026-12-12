@@ -5,7 +5,7 @@ const PATHS = [
   "/somos",
   "/precisando",
   "/programas",
-  "/programas/hub-digital-consciente",
+  "/programas/revela",
   "/programas/ciudades",
   "/culturadigital",
   "/consulta",
