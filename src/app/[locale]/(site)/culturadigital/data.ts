@@ -18,7 +18,7 @@ const PALETTE_CYCLE = [
   "var(--brand-flame)",
   "#c94a28",
   "#e87352",
-  "#3f3a42",
+  "#0d3f6b",
   "#355c6b",
   "#4d6878",
 ] as const;

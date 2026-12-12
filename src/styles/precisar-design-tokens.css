@@ -19,7 +19,7 @@
   --pds-color-border-strong: rgba(12, 12, 12, 0.16);
 
   /* Menú fullscreen: capa oscura independiente del sitio claro */
-  --pds-overlay-scrim: rgba(6, 6, 6, 0.82);
+  --pds-overlay-scrim: rgba(1, 43, 77, 0.82);
   --pds-overlay-fg: #f2f1ed;
   --pds-overlay-fg-muted: rgba(242, 241, 237, 0.55);
   --pds-overlay-border: rgba(255, 255, 255, 0.14);

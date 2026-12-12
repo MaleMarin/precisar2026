@@ -5,9 +5,20 @@
    void #0A0C12 · navy #023661 · charcoal #3F3A42 · slate #76828E · flame #FF4B0B
    Los semánticos siguientes derivan de estos cinco para UI clara sobre fondo claro. */
 :root {
+  /* Escala oscura institucional: lo oscuro nunca es negro ni gris negro, siempre azul.
+     900 = fondo profundo (secciones, footer, héroes) · 800 = azul base · 700 = tarjetas y capas elevadas. */
+  --navy-900: #012b4d;
+  --navy-800: #023661;
+  --navy-700: #0d3f6b;
+  --surface-dark-raised: var(--navy-700);
+  --on-dark: #f5f2ec;
+  /* Acento institucional. Sobre azul solo en textos grandes (≥ 24 px o 19 px negrita): 3,1:1. */
+  --accent-institutional: #db5227;
+  /* Acento para textos pequeños sobre azul (AA): 6,2:1 sobre #012b4d, 5,3:1 sobre #023661 y 4,7:1 sobre #0d3f6b. */
+  --accent-on-dark: #ff8a57;
   --brand-void: #0a0c12;
-  /* Fondos oscuros de página: el mismo tono que el footer. El void sigue siendo el color del texto. */
-  --surface-dark: #1a1d26;
+  /* Fondos oscuros de página y footer: azul profundo. El void sigue siendo el color del texto sobre claro. */
+  --surface-dark: var(--navy-900);
   --brand-navy: #023661;
   --brand-charcoal: #3f3a42;
   --brand-slate: #76828e;
@@ -319,7 +330,7 @@ body {
   .prec-program-mod__split-side--ink {
     border-left: none;
     padding: clamp(1.75rem, 3vw, 2.5rem);
-    background: linear-gradient(180deg, var(--band-ink) 0%, #1c1c1a 100%);
+    background: linear-gradient(180deg, var(--band-ink) 0%, var(--navy-900) 100%);
     color: var(--band-ink-fg);
   }
 }
@@ -368,7 +379,7 @@ body {
 }
 
 .prec-program-mod--band-fg {
-  background: var(--fg);
+  background: var(--navy-800);
   color: var(--bg);
 }
 
@@ -402,8 +413,14 @@ body {
   color: var(--fg);
 }
 
-.prec-program-mod--band-fg .prec-program-mod__band-inner {
+.prec-program-mod--band-fg .prec-program-mod__band-inner,
+.prec-program-mod--band-fg .prec-program-mod__band-inner p {
   color: var(--bg);
+}
+
+.prec-program-mod--band-ink .prec-program-mod__band-inner,
+.prec-program-mod--band-ink .prec-program-mod__band-inner p {
+  color: var(--band-ink-fg);
 }
 
 .prec-program-mod--checklist .prec-program-mod__checklist {
@@ -683,7 +700,7 @@ body {
   top: 0;
   width: 0.625rem;
   height: 0.625rem;
-  background: var(--fg);
+  background: var(--navy-800);
 }
 
 .prec-page-head__text {
@@ -786,7 +803,7 @@ body {
 }
 
 .prec-card--invert {
-  background: var(--fg);
+  background: var(--navy-800);
   color: var(--bg);
   border-color: var(--fg);
 }
@@ -816,7 +833,7 @@ body {
 
 .prec-chip--active {
   border-color: var(--fg);
-  background: var(--fg);
+  background: var(--navy-800);
   color: var(--bg);
 }
 

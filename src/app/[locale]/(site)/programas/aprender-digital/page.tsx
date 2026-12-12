@@ -47,7 +47,7 @@ const gridFineLines: CSSProperties = {
   display: "grid",
   gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
   gap: "1px",
-  background: "rgba(10,12,18,0.08)",
+  background: "rgba(1, 43, 77, 0.08)",
   minInlineSize: 0,
   maxInlineSize: "100%",
 };
@@ -145,7 +145,7 @@ export default async function AprenderDigitalPage({ params }: { params: Promise<
         </div>
       </section>
 
-      <section className={page.band} style={{ background: "#1a1d26", ...sectionPad }}>
+      <section className={page.band} style={{ background: "var(--navy-900)", ...sectionPad }}>
         <div style={{ maxWidth: 720 }}>
           {contextParas.map((text, i) => (
             <p

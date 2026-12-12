@@ -72,7 +72,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "repeat(2,1fr)",
             gap: "1px",
-            background: "rgba(10,12,18,0.08)",
+            background: "rgba(1, 43, 77, 0.08)",
           }}
         >
           {objetivos.map((obj) => (
@@ -115,7 +115,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             fontSize: "11px",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "var(--brand-flame)",
+            color: "var(--accent-on-dark)",
             margin: "0 0 1.5rem",
           }}
         >
@@ -232,7 +232,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
 
       <section
         style={{
-          background: "#1a1d26",
+          background: "var(--navy-900)",
           padding: "clamp(3rem,6vw,5rem) clamp(2rem,6vw,4rem)",
         }}
       >
@@ -242,7 +242,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             fontSize: "11px",
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "var(--brand-flame)",
+            color: "var(--accent-on-dark)",
             margin: "0 0 1.5rem",
           }}
         >
@@ -277,7 +277,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             <div
               key={mod.id}
               style={{
-                background: "#1a1d26",
+                background: "var(--navy-900)",
                 padding: "2rem",
                 display: "grid",
                 gridTemplateColumns: "280px 1fr",
@@ -292,7 +292,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
                     fontSize: "11px",
                     letterSpacing: "0.22em",
                     textTransform: "uppercase",
-                    color: "var(--brand-flame)",
+                    color: "var(--accent-on-dark)",
                     margin: "0 0 6px",
                   }}
                 >

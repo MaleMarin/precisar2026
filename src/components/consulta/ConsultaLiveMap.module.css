@@ -34,7 +34,7 @@
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(165deg, rgba(15, 20, 23, 0.65) 0%, rgba(255, 75, 11, 0.22) 42%, rgba(83, 230, 212, 0.12) 100%),
+    linear-gradient(165deg, rgba(1, 43, 77, 0.65) 0%, rgba(255, 75, 11, 0.22) 42%, rgba(83, 230, 212, 0.12) 100%),
     radial-gradient(ellipse 90% 70% at 20% 20%, rgba(255, 75, 11, 0.16), transparent 55%),
     radial-gradient(ellipse 70% 60% at 85% 75%, rgba(83, 230, 212, 0.12), transparent 50%);
   mix-blend-mode: screen;
@@ -44,7 +44,7 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 85% 75% at 50% 45%, transparent 30%, rgba(0, 0, 0, 0.55) 100%);
+  background: radial-gradient(ellipse 85% 75% at 50% 45%, transparent 30%, rgba(1, 43, 77, 0.55) 100%);
 }
 
 .badge {
@@ -64,7 +64,7 @@
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.94);
-  background: rgba(15, 20, 23, 0.82);
+  background: rgba(1, 43, 77, 0.82);
   border: 1px solid rgba(83, 230, 212, 0.28);
   box-shadow:
     0 0 24px rgba(255, 75, 11, 0.18),

@@ -148,7 +148,7 @@ export function PrecisandoPagination({
           href={p === 1 ? "/precisando/explora" : `/precisando/pagina/${p}`}
           className={`min-w-[2.5rem] px-3 py-2 text-center font-mono text-[10px] font-medium uppercase tracking-widest transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--fg)] ${
             p === currentPage
-              ? "bg-[var(--fg)] text-[var(--bg)]"
+              ? "bg-[var(--navy-800)] text-[var(--bg)]"
               : "border border-[var(--border)] text-[var(--muted)] hover:border-[var(--fg)] hover:text-[var(--fg)]"
           }`}
         >

@@ -103,7 +103,7 @@
 }
 
 .back .imageFill {
-  background: color-mix(in oklab, var(--fg) 22%, #0a0c12);
+  background: color-mix(in oklab, var(--fg) 22%, var(--navy-900));
 }
 
 .front {
@@ -116,7 +116,7 @@
 }
 
 .back {
-  background: var(--fg);
+  background: var(--navy-800);
   color: var(--bg);
   transform: rotateY(180deg);
 }

@@ -10,7 +10,7 @@
 }
 
 .dark {
-  background: #1a1d26;
+  background: var(--navy-900);
   color: #f5f2ec;
 }
 
@@ -52,7 +52,7 @@
 
 .dark .label,
 .navy .label {
-  color: var(--brand-flame);
+  color: var(--accent-on-dark);
 }
 
 .flame .label {
@@ -151,7 +151,7 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 1px;
   margin-top: clamp(2rem, 4vw, 3rem);
-  background: rgba(10, 12, 18, 0.1);
+  background: rgba(1, 43, 77, 0.1);
 }
 
 @media (min-width: 640px) {
@@ -187,7 +187,7 @@
 }
 
 .dark .card {
-  background: #1a1d26;
+  background: var(--navy-900);
 }
 
 .navy .card {
@@ -323,5 +323,5 @@
   font-size: 12px !important;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brand-flame);
+  color: var(--accent-on-dark);
 }

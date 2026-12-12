@@ -58,7 +58,7 @@
   background: linear-gradient(
     165deg,
     color-mix(in oklab, var(--poster-mid) 55%, transparent) 0%,
-    color-mix(in oklab, var(--poster-deep) 92%, #000 8%) 100%
+    color-mix(in oklab, var(--poster-deep) 92%, var(--navy-900) 8%) 100%
   );
   z-index: 0;
 }
@@ -132,7 +132,7 @@
   background: linear-gradient(
     180deg,
     transparent 20%,
-    color-mix(in oklab, #000 78%, transparent) 100%
+    color-mix(in oklab, var(--navy-900) 78%, transparent) 100%
   );
 }
 
@@ -194,7 +194,7 @@
   letter-spacing: 0.18em;
   text-transform: uppercase;
   border: 1px solid var(--fg);
-  background: var(--fg);
+  background: var(--navy-800);
   color: var(--bg);
   text-decoration: none;
   transition: opacity 0.2s ease;

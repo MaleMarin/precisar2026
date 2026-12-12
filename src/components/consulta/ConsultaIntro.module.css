@@ -12,8 +12,8 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(0, 0, 0, 0.06) 20%,
-    rgba(0, 0, 0, 0.06) 80%,
+    rgba(1, 43, 77, 0.06) 20%,
+    rgba(1, 43, 77, 0.06) 80%,
     transparent 100%
   );
   pointer-events: none;
@@ -142,7 +142,7 @@
 
 :global([data-consulta-page][data-live-map="true"]) .sheetCard,
 :global([data-consulta-page][data-live-map="true"]) .sheetCardCompact {
-  background: rgba(15, 20, 23, 0.78);
+  background: rgba(1, 43, 77, 0.78);
   border: 1px solid rgba(83, 230, 212, 0.2);
   box-shadow:
     0 20px 48px rgba(0, 0, 0, 0.45),

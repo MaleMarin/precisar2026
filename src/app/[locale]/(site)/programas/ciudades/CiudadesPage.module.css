@@ -57,7 +57,7 @@
 
 /* ─── Propuesta formativa (oscuro) ─── */
 .propuesta {
-  background: var(--surface-dark, #1a1d26);
+  background: var(--surface-dark, var(--navy-900));
   padding: 80px 48px;
   color: #fff;
 }

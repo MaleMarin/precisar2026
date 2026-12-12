@@ -90,7 +90,7 @@
   font-weight: 400;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--brand-flame);
+  color: var(--accent-on-dark);
 }
 
 .pasoTitle {
