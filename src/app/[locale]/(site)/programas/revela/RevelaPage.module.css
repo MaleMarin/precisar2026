@@ -104,3 +104,26 @@
 @media(max-width:800px){.heroGrid,.split,.inclusion{grid-template-columns:1fr}.methodGrid,.installGrid,.contactGrid,.resourceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-block:2.5rem}.navInner{gap:0 1rem}.topicHeader{align-items:flex-start}}
 @media(max-width:540px){.topicGrid,.installGrid,.continuing,.resourceGrid{grid-template-columns:1fr}.headlines{grid-template-columns:1fr}.actions{align-items:stretch;flex-direction:column}.wordmark{font-size:clamp(3rem,16vw,4.8rem)}.methodGrid,.contactGrid{gap:.75rem}.topicIcon{width:38px;height:38px}.nav a{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){.page *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Expanded formats and community needs configurator */
+.formatPlan{display:block;width:100%;height:auto;max-height:240px}
+.diagramCaption{font-size:.76rem;margin:.45rem 0 1rem;color:var(--revela-blue)}
+.formatMetric{font-weight:700;font-size:.95rem;border-top:1px solid #b8c8d0;border-bottom:1px solid #b8c8d0;padding:.6rem 0;margin:.7rem 0}
+.configurator{background:var(--revela-cream);color:var(--revela-blue);padding:clamp(1.25rem,3vw,2.5rem);border-top:5px solid var(--revela-flame);border-radius:3px;margin-bottom:2.5rem}
+.configurator>p{font-size:1.15rem;font-weight:650;margin:0 0 1.4rem}
+.configGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.configLabel{display:flex;flex-direction:column;gap:.5rem;font-weight:700;font-size:.95rem;min-width:0}
+.configLabel select,.configResult textarea{width:100%;min-width:0;color:var(--revela-blue);background:#fff;border:1px solid #839eaf;border-radius:3px;padding:.8rem;font:inherit;line-height:1.4}
+.configLabel select{min-height:48px}
+.checkLabel{display:flex;align-items:center;gap:.7rem;margin:1.4rem 0;font-size:1rem;line-height:1.5}
+.checkLabel input{width:20px;height:20px;flex-shrink:0;accent-color:var(--revela-blue)}
+.configButton,.configContact{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.8rem 1.2rem;border:1px solid var(--revela-blue);border-radius:3px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.configButton{background:var(--revela-blue);color:var(--revela-cream)}
+.configContact{background:transparent;color:var(--revela-blue)}
+.configResult{border-top:1px solid #839eaf;margin-top:1.5rem;padding-top:1.5rem}
+.configResult h3,.configResult h4{margin:.5rem 0;font-weight:800}
+.configResult .recommendation{font-size:clamp(1.35rem,3vw,2.1rem);font-weight:800;line-height:1.25;color:var(--revela-link);margin:.7rem 0 1rem}
+.configResult ul{padding-left:1.3rem;line-height:1.7}
+.configActions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.2rem 0}
+.configurator :is(button,a,select,input,summary,textarea):focus-visible{outline:3px solid var(--revela-link);outline-offset:3px}
+@media(max-width:620px){.configGrid{grid-template-columns:1fr}.configActions{flex-direction:column}.configButton,.configContact{width:100%}}
