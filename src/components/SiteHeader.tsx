@@ -164,8 +164,8 @@ export function SiteHeader() {
     !isHome && "bg-[var(--bg)]/92 backdrop-blur-xl backdrop-saturate-150",
     /* No transparente puro: si no, se ve el --bg del body (#f0f2f6) y parece “franja blanca” sobre el hero. */
     navOnHero &&
-      "bg-[linear-gradient(165deg,rgba(2,54,97,0.92)_0%,rgba(1,43,77,0.9)_52%,rgba(1,43,77,0.86)_100%)] backdrop-blur-[10px]",
-    navHomeGlass && "border-white/10 bg-[rgba(1,43,77,0.92)] backdrop-blur-[12px]",
+      "bg-[linear-gradient(165deg,rgba(2,54,97,0.92)_0%,rgba(1, 27, 48,0.9)_52%,rgba(1, 27, 48,0.86)_100%)] backdrop-blur-[10px]",
+    navHomeGlass && "border-white/10 bg-[rgba(1, 27, 48,0.92)] backdrop-blur-[12px]",
   ]
     .filter(Boolean)
     .join(" ");

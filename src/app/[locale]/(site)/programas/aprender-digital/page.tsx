@@ -47,7 +47,7 @@ const gridFineLines: CSSProperties = {
   display: "grid",
   gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
   gap: "1px",
-  background: "rgba(1, 43, 77, 0.08)",
+  background: "rgba(1, 27, 48, 0.08)",
   minInlineSize: 0,
   maxInlineSize: "100%",
 };

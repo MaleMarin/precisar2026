@@ -72,7 +72,7 @@ export default async function DocentesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "repeat(2,1fr)",
             gap: "1px",
-            background: "rgba(1, 43, 77, 0.08)",
+            background: "rgba(1, 27, 48, 0.08)",
           }}
         >
           {objetivos.map((obj) => (

@@ -14,7 +14,7 @@ import type { LiveResponse, SourceType } from "@/lib/consulta-viva/types";
 
 const SOURCE_ORDER: SourceType[] = ["social", "whatsapp", "tv_radio", "news", "ai"];
 const SOURCE_COLORS: Record<SourceType, string> = {
-  /* Legibles sobre azul institucional (AA, ≥ 6:1 sobre #012b4d). */
+  /* Legibles sobre azul institucional (AA, ≥ 6:1 sobre #011b30). */
   social:   "#FF8A57",
   whatsapp: "#FFC29E",
   tv_radio: "#9CC3E6",

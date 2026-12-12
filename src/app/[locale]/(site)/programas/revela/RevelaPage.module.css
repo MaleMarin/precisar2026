@@ -151,7 +151,7 @@
   grid-template-columns: minmax(0, 1fr);
   gap: 1px;
   margin-top: clamp(2rem, 4vw, 3rem);
-  background: rgba(1, 43, 77, 0.1);
+  background: rgba(1, 27, 48, 0.1);
 }
 
 @media (min-width: 640px) {

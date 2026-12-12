@@ -82,7 +82,7 @@
 .panel {
   border-radius: 10px;
   border: 1px solid rgba(83, 230, 212, 0.18);
-  background: rgba(1, 43, 77, 0.88);
+  background: rgba(1, 27, 48, 0.88);
   padding: 1rem 1.1rem;
 }
 
@@ -103,7 +103,7 @@
   margin-top: 1.25rem;
   border-radius: 10px;
   border: 1px solid rgba(255, 75, 11, 0.35);
-  background: linear-gradient(165deg, rgba(255, 75, 11, 0.12), rgba(1, 43, 77, 0.95));
+  background: linear-gradient(165deg, rgba(255, 75, 11, 0.12), rgba(1, 27, 48, 0.95));
   padding: clamp(1.1rem, 2.5vw, 1.5rem);
 }
 

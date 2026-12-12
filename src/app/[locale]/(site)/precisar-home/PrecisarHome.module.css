@@ -13,7 +13,7 @@
 
 /* Paleta fija Precisar 2026 (imagen de marca) */
 .root {
-  --void: var(--surface-dark, #012b4d);
+  --void: var(--surface-dark, #011b30);
   --navy: #023661;
   --charcoal: #3f3a42;
   --slate: #76828e;

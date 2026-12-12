@@ -3,7 +3,7 @@
   --cq-royal: var(--brand-flame, #ff4b0b);
   --cq-mint: #53e6d4;
   --cq-soft: #ebebed;
-  --cq-carbon: var(--surface-dark, #012b4d);
+  --cq-carbon: var(--surface-dark, #011b30);
 
   --cq-wine: var(--brand-flame, #ff4b0b);
   --cq-indigo: var(--brand-flame, #ff4b0b);
@@ -228,7 +228,7 @@
   opacity: 0.45;
   background:
     radial-gradient(ellipse 100% 80% at 50% -20%, rgba(255, 75, 11, 0.18), transparent 55%),
-    radial-gradient(ellipse 80% 60% at 100% 60%, rgba(1, 43, 77, 0.35), transparent 45%),
+    radial-gradient(ellipse 80% 60% at 100% 60%, rgba(1, 27, 48, 0.35), transparent 45%),
     radial-gradient(ellipse 70% 50% at 50% 0%, rgba(83, 230, 212, 0.08), transparent 65%);
 }
 
@@ -238,7 +238,7 @@
 }
 
 .consultaRoot[data-live-map="true"] .contentSheet {
-  background: rgba(1, 43, 77, 0.55);
+  background: rgba(1, 27, 48, 0.55);
   border: 1px solid rgba(83, 230, 212, 0.22);
   box-shadow:
     0 24px 48px rgba(0, 0, 0, 0.5),

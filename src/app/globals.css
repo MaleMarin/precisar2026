@@ -6,15 +6,16 @@
    Los semánticos siguientes derivan de estos cinco para UI clara sobre fondo claro. */
 :root {
   /* Escala oscura institucional: lo oscuro nunca es negro ni gris negro, siempre azul.
-     900 = fondo profundo (secciones, footer, héroes) · 800 = azul base · 700 = tarjetas y capas elevadas. */
-  --navy-900: #012b4d;
+     900 = fondo profundo, entre negro y azul (secciones, footer, héroes) · 850 = capa sobre el fondo profundo · 800 = azul base · 700 = tarjetas y capas elevadas. */
+  --navy-900: #011b30;
+  --navy-850: #022944;
   --navy-800: #023661;
   --navy-700: #0d3f6b;
   --surface-dark-raised: var(--navy-700);
   --on-dark: #f5f2ec;
   /* Acento institucional. Sobre azul solo en textos grandes (≥ 24 px o 19 px negrita): 3,1:1. */
   --accent-institutional: #db5227;
-  /* Acento para textos pequeños sobre azul (AA): 6,2:1 sobre #012b4d, 5,3:1 sobre #023661 y 4,7:1 sobre #0d3f6b. */
+  /* Acento para textos pequeños sobre azul (AA): 7,4:1 sobre #011b30, 5,3:1 sobre #023661 y 4,7:1 sobre #0d3f6b. */
   --accent-on-dark: #ff8a57;
   --brand-void: #0a0c12;
   /* Fondos oscuros de página y footer: azul profundo. El void sigue siendo el color del texto sobre claro. */

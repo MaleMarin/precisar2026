@@ -235,7 +235,7 @@ function ProgressHUD({ active }: { active: string }) {
                 {chapter.label}
               </motion.div>
               <motion.div
-                animate={{ scale: isActive ? 2.2 : 1, backgroundColor: isActive ? "#012b4d" : "#fff" }}
+                animate={{ scale: isActive ? 2.2 : 1, backgroundColor: isActive ? "#011b30" : "#fff" }}
                 transition={{ duration: 0.35, ease: EASE }}
                 className="h-2.5 w-2.5 rounded-full border border-black"
               />

@@ -8,7 +8,7 @@ const BLOCKS = [
   { n: "01", title: "Cómo te informas",          bg: "#ffffff", fg: "#0A0C12" },
   { n: "02", title: "Confianza e información",    bg: "#ff4b0b", fg: "#ffffff" },
   { n: "03", title: "Cómo procesas lo que llega", bg: "#DD0200", fg: "#ffffff" },
-  { n: "04", title: "Tu contexto",                bg: "#012B4D", fg: "#ffffff" },
+  { n: "04", title: "Tu contexto",                bg: "#011b30", fg: "#ffffff" },
 ] as const;
 
 export function ConsultaStackedLayout() {
@@ -29,7 +29,7 @@ export function ConsultaStackedLayout() {
         [data-consulta-stacked] #consulta-flujo [class*="eyebrow"] { color: rgba(10,12,18,0.5) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="helper"] { color: rgba(10,12,18,0.72) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="navPrimarySolidInner"] { background: #ff4b0b !important; color: #ffffff !important; }
-        [data-consulta-stacked] #consulta-flujo [class*="fill"] { background: linear-gradient(90deg,#012B4D,#DD0200) !important; }
+        [data-consulta-stacked] #consulta-flujo [class*="fill"] { background: linear-gradient(90deg,#011b30,#DD0200) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="segmentDone"],[data-consulta-stacked] #consulta-flujo [class*="segmentCurrent"] { background: #0a0c12 !important; }
         [data-consulta-stacked] #consulta-flujo [class*="navLightDock"] { background: rgba(255,255,255,0.96) !important; border: 1px solid rgba(0,0,0,0.06) !important; }
         [data-consulta-stacked] #consulta-flujo [class*="navGhost"] { color: rgba(10,12,18,0.5) !important; }
@@ -62,7 +62,7 @@ export function ConsultaStackedLayout() {
 
       {/* Archivo principal */}
       <div style={{
-        background: isIntro ? "#012B4D" : isComplete ? "#012B4D" : (currentBlock?.bg ?? "#012B4D"),
+        background: isIntro ? "#011b30" : isComplete ? "#011b30" : (currentBlock?.bg ?? "#011b30"),
         borderRadius: futureBlocks.length > 0 ? "0 0 24px 24px" : "24px",
         minHeight: "clamp(520px,74vh,740px)",
         padding: "2.5rem",

@@ -84,7 +84,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "1fr 1fr",
             gap: "1px",
-            background: "rgba(1, 43, 77, 0.1)",
+            background: "rgba(1, 27, 48, 0.1)",
             marginTop: "3rem",
             maxWidth: 720,
           }}
@@ -110,7 +110,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "repeat(2,1fr)",
             gap: "1px",
-            background: "rgba(1, 43, 77, 0.1)",
+            background: "rgba(1, 27, 48, 0.1)",
             marginTop: "1px",
             maxWidth: 720,
           }}
