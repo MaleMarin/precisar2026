@@ -9,7 +9,7 @@ import HubCylinder from "./HubCylinder";
 
 type Item = { name: string; text: string };
 type ExperienceGroup = { title: string; sub?: string; body: string; groups: { label: string; items: (string | Item)[] }[] };
-type TechnicalFormat = { id: string; items: string[]; espacio: string; instalacion: string; duracion: string; audiencia: string };
+type TechnicalFormat = { id: string; nombre: string; items: string[]; espacio: string; instalacion: string; duracion: string; audiencia: string };
 type LinkItem = Item & { href: string };
 type Format = { name: string; tagline: string; paras: string[]; status?: string };
 type Block = {
@@ -146,7 +146,6 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   } : {
     explore:"Explora las experiencias", contact:"Lleva Revela a tu espacio", index:"En esta página", method:"Cómo aprendemos", formats:"Formatos", inclusion:"Accesibilidad", catalog:"Ver experiencias", carousel:"Explorar en el carrusel", specs:"Especificaciones técnicas", estimated:"Estimaciones de diseño, sujetas a validación. No corresponden a cifras de participación efectiva.", space:"Espacio", setup:"Montaje", duration:"Duración", capacity:"Capacidad diaria estimada", panelNote:"Cantidad y disposición de paneles y carteles por confirmar."
   };
-  const formatNames: Record<string, string> = { pixel:s05.formats?.[1]?.name ?? "Pixel", vector:s05.formats?.[2]?.name ?? "Vector", holo:s05.formats?.[3]?.name ?? "Holo" };
 
   return (
     <div className={shell.page} data-program="hub">
@@ -283,7 +282,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             <div className={styles.techGrid}>
               {technical.map((f) => (
                 <article key={f.id} className={styles.techCard}>
-                  <h3 className={styles.cardTitle}>{formatNames[f.id]}</h3>
+                  <h3 className={styles.cardTitle}>{f.nombre}</h3>
                   <dl>
                     <dt>{ui.space}</dt><dd>{f.espacio}</dd>
                     <dt>{ui.setup}</dt><dd>{f.instalacion}</dd>
