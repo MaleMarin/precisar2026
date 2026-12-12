@@ -137,7 +137,7 @@
     "cta": "Discover our programs:",
     "tileCta": "Discover the programme",
     "stackLinkCiudades": "Cities Connected with Purpose — Workshops and support for municipalities to strengthen digital skills across the community",
-    "stackLinkHub": "Revela: interactive experiences to understand the digital world, for all ages and adaptable to any space",
+    "stackLinkHub": "Revela: Interactive experiences to understand our digital lives.",
     "stackLinkAprender": "Learn Digital: It's Never Too Late — A programme for older adults who want to connect with more safety and autonomy",
     "stackLinkPensamientoCritico": "Media education for teachers — Tools and resources to help teachers bring critical thinking into the classroom",
     "stackLinkFuncionarios": "Course for public servants — Practical digital skills training for people who work in government",
@@ -156,7 +156,7 @@
       },
       "hub": {
         "title": "Revela",
-        "body": "Interactive experiences to understand the digital world, for all ages and adaptable to events, municipalities, and educational settings. Through posters, videos, and interactive applications, we explore topics such as AI, disinformation, and privacy, turning them into participatory experiences that invite people to discover how technology shapes our lives."
+        "body": "Interactive experiences to understand our digital lives. Explore how information, algorithms and artificial intelligence shape our decisions through games, installations and participatory activities."
       },
       "aprender": {
         "title": "Learn Digital: It’s Never Too Late",
@@ -1139,14 +1139,14 @@
     }
   },
   "programsHub": {
-    "metaTitle": "Revela",
+    "metaTitle": "Revela — Make the invisible visible",
     "metaDescription": "Revela, by Precisar: interactive experiences to understand our digital lives. For libraries, squares, schools, cultural centres and workplaces.",
     "heroEyebrow": "■ PROGRAM 02",
     "heroTitle": "Revela",
     "heroSub": "Make the invisible visible.",
-    "statSub": "Designed for any space.",
+    "statSub": "Formats adaptable to different spaces.",
     "body1": "Revela is a Precisar initiative that invites people to experience and discover how information, algorithms, and artificial intelligence shape everyday life. Through interactive, participatory, and travelling experiences, it makes visible what we usually don't see, strengthening our ability to understand, question, and decide for ourselves.",
-    "body2": "We don't just display content; we create spaces for dialogue and action. We translate complex concepts — such as disinformation (information integrity), AI, and privacy — into accessible sensory experiences that promote responsible technology use among citizens.",
+    "body2": "We don't just display content; we create spaces for dialogue and action. We translate complex concepts — such as disinformation and information integrity, AI, and privacy — into accessible sensory experiences that promote responsible technology use among citizens.",
     "interactiveAria": "Interactive exploration of Revela",
     "ctaTitle": "Bring Revela to your space",
     "cylinder": {
@@ -1342,13 +1342,13 @@
         "espacio": "Space",
         "instalacion": "Installation",
         "duracion": "Duration",
-        "audiencia": "Audience"
+        "audiencia": "Estimated daily capacity"
       },
       "items": [
         {
           "id": "pixel",
           "nivel": "Basic",
-          "nombre": "PIXEL",
+          "nombre": "Revela Essential",
           "subtitulo": "Small spaces",
           "items": [
             "2 Thematic posters",
@@ -1363,7 +1363,7 @@
         {
           "id": "vector",
           "nivel": "Standard",
-          "nombre": "VECTOR",
+          "nombre": "Revela Experience",
           "subtitulo": "Medium events",
           "items": [
             "3 Thematic posters",
@@ -1378,17 +1378,17 @@
         {
           "id": "holo",
           "nivel": "Full",
-          "nombre": "HOLO",
+          "nombre": "Revela Immersive",
           "subtitulo": "Lasting installations",
           "items": [
-            "6 Visual posters",
+            "6 planned visual posters; panel arrangement to be confirmed",
             "3 Video animations",
             "4 Interactive applications",
             "Central reflection zone"
           ],
           "espacio": "30–50 m²",
           "instalacion": "4–6 hours",
-          "duracion": "2 weeks – permanent",
+          "duracion": "From 2 weeks; permanent installation subject to assessment",
           "audiencia": "200–500/day"
         }
       ]
@@ -1407,7 +1407,7 @@
         },
         {
           "title": "Thematic meeting points",
-          "desc": "Create stations dedicated to privacy, AI, disinformation (information integrity), or digital ethics, allowing visitors to move freely between them."
+          "desc": "Create stations dedicated to privacy, AI, disinformation and information integrity, or digital ethics, allowing visitors to move freely between them."
         },
         {
           "title": "Self-guided routes",
@@ -1449,7 +1449,7 @@
         {
           "id": "tematicas",
           "label": "Thematic editions",
-          "content": "Deepen specific areas: AI, disinformation (information integrity), digital privacy, incorporating specialised content and technologies such as virtual reality stations or advanced simulations."
+          "content": "Deepen specific areas: AI, disinformation and information integrity, digital privacy, incorporating specialised content and technologies such as virtual reality stations or advanced simulations."
         },
         {
           "id": "comunitaria",
