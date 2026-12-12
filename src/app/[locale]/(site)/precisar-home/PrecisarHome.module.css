@@ -418,9 +418,9 @@
   min-width: 0;
   max-width: 100%;
   font-family: var(--font-display), system-ui, sans-serif;
-  /* Syne 800: /14.5 cabe LA DEMOCRACIA / UNDERSTANDING en una sola línea. */
-  font-size: clamp(2.05rem, 7.4vw, 5.85rem);
-  font-size: clamp(2.05rem, calc(100cqi / 14.5), 5.85rem);
+  /* Urbanist 800 es más angosta que Syne: /10.5 mantiene el ancho visual del titular y cabe UNDERSTANDING en una línea. */
+  font-size: clamp(2.4rem, 10vw, 8rem);
+  font-size: clamp(2.4rem, calc(100cqi / 10.5), 8rem);
   font-weight: 800;
   line-height: 0.96;
   letter-spacing: -0.04em;

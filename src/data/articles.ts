@@ -80,7 +80,7 @@ export const ARTICLES: ArticleMeta[] = [
   {
     catalogOrder: 3,
     slug: "informarse-en-chile-hoy-menos-ruido-mas-criterio",
-    title: "Informarse en Chile hoy: menos ruido, más criterio.",
+    title: "Informarse en Chile hoy: menos ruido, más criterio",
     category: "Informes",
     pubDate: "2026-01-31",
     excerpt:

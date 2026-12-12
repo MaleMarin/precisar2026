@@ -122,7 +122,7 @@
   text-wrap: balance;
 }
 
-/* El sitio fuerza DM Sans en todo span; las líneas del título van en span y deben heredar Syne. */
+/* El sitio fuerza DM Sans en todo span; las líneas del título van en span y deben heredar Urbanist. */
 .heroTitle span {
   font-family: inherit;
   font-size: inherit;
@@ -508,7 +508,7 @@
   min-width: 0;
 }
 
-/* Titulares de sección/tarjeta: Syne como titulares de sesión en home. */
+/* Titulares de sección/tarjeta: Urbanist como titulares de sesión en home. */
 .programSectionTitle {
   margin: 0 0 1rem;
   max-inline-size: min(var(--program-title-maxw), 100%);

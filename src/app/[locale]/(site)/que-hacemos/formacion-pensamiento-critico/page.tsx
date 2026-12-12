@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const taller01 = {
   label: "■ TALLER 01",
-  title: "Que no te engañen.\nAprende a verificar.",
+  title: "Que no te engañen.\nAprende a verificar",
   hook: "Para quien recibe cadenas en WhatsApp y ya no sabe qué creer.",
   description:
     "No necesitas saber de tecnología. Este taller te da un método de 3 pasos y herramientas gratuitas para distinguir información real de falsa en minutos, y saber qué decirle a quien la comparte.",
@@ -31,7 +31,7 @@ const taller01 = {
     },
     {
       n: "02",
-      title: "Pausa. Pregunta. Compara.",
+      title: "Pausa. Pregunta. Compara",
       body: "¿Quién dice esto? ¿Por qué? ¿Algún otro medio serio lo confirma?",
     },
     {
