@@ -154,12 +154,33 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <div className={styles.split}><h3 className={styles.statement}>{heading(s05.title)}</h3><Paras items={s05.paras}/></div>
       <h3 className={styles.subhead}>{ui.install}</h3>
       <div className={styles.installGrid}>
-        {installations.map((f,i)=>{const model=tech[i];return <article className={styles.formatCard} key={f.name}>
-          <FormatPlan index={i}/><p className={styles.diagramCaption}>{diagramLabel}</p>
-          <h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p>{model && <p className={styles.formatMetric}>{model.espacio} · {model.instalacion}</p>}<Paras items={f.paras}/>
-          {model && <details className={styles.more}><summary>{ui.specs}</summary><p className={styles.noteLight}>{ui.estimated}</p><dl className={styles.specs}><dt>{ui.space}</dt><dd>{model.espacio}</dd><dt>{ui.setup}</dt><dd>{model.instalacion}</dd><dt>{ui.duration}</dt><dd>{model.duracion}</dd><dt>{ui.capacity}</dt><dd>{model.audiencia}</dd></dl><Bullets items={model.items}/></details>}
+        {installations.map((f,i)=>{const model=tech[i];return <article className={styles.installCard} key={f.name}>
+          <figure className={styles.installFigure}>
+            <FormatPlan index={i}/>
+            <div className={styles.planLegend}>
+              <span><i data-kind="panel"/>{locale==="en"?"Panels":locale==="pt"?"Painéis":"Paneles"}</span>
+              <span><i data-kind="video"/>{locale==="en"?"Audiovisual":locale==="pt"?"Audiovisual":"Audiovisual"}</span>
+              <span><i data-kind="station"/>{locale==="en"?"Interactive stations":locale==="pt"?"Estações interativas":"Estaciones interactivas"}</span>
+            </div>
+            <figcaption className={styles.diagramCaption}>{diagramLabel}</figcaption>
+          </figure>
+          <div className={styles.installContent}>
+            <h4>{heading(f.name)}</h4>
+            <p className={styles.tagline}>{heading(f.tagline)}</p>
+            <Paras items={f.paras}/>
+            {model && <>
+              <dl className={styles.formatFacts}>
+                <div><dt>{ui.space}</dt><dd>{model.espacio}</dd></div>
+                <div><dt>{ui.setup}</dt><dd>{model.instalacion}</dd></div>
+                <div><dt>{ui.duration}</dt><dd>{model.duracion}</dd></div>
+                <div><dt>{ui.capacity}</dt><dd>{model.audiencia}</dd></div>
+              </dl>
+              <details className={styles.more}><summary>{locale==="en"?"Equipment and components":locale==="pt"?"Equipamentos e componentes":"Equipamiento y componentes"}</summary><Bullets items={model.items}/></details>
+            </>}
+          </div>
         </article>})}
       </div>
+      <p className={styles.formatDisclaimer}>{ui.estimated}</p>
       <h3 className={styles.subhead}>{ui.beyond}</h3>
       <div className={styles.continuing}>{continuing.map(f=><article className={styles.formatCard} key={f.name}><FormatPlan index={f===formats[0]?3:4}/><p className={styles.diagramCaption}>{diagramLabel}</p><p className={styles.status}>{f.status ?? ui.status}</p><h4>{heading(f.name)}</h4><p className={styles.tagline}>{heading(f.tagline)}</p><Paras items={f.paras}/></article>)}</div>
       <div className={styles.community}><h3>{ui.community}</h3><Paras items={[s06.paras[0],s07.paras[1],s08.paras[0]]}/><details className={styles.more}><summary>{ui.modalities}</summary><Bullets items={s06.list ?? []}/></details><details className={styles.more}><summary>{ui.topicsMore}</summary><Bullets items={s07.list ?? []}/><p>{s07.closing}</p></details><details className={styles.more}><summary>{ui.multiply}</summary><Paras items={s08.paras.slice(1)}/></details></div>
