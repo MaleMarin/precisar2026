@@ -1294,7 +1294,7 @@
                 },
                 {
                   "name": "The emotion button",
-                  "text": "Compare messages that evoke fear, anger, curiosity or enthusiasm. Recognise their influence on decisions."
+                  "text": "Compare messages that evoke fear, anger, surprise or enthusiasm. Recognise their influence on decisions."
                 },
                 {
                   "name": "Would you share it?",
@@ -1472,12 +1472,12 @@
       "introStrong": "Experiment. Discover. Understand.",
       "s01": {
         "label": "01. What is Revela?",
-        "title": "Curiosity is for everyone.",
+        "title": "Understanding information is a right",
         "paras": [
-          "Revela is a Precisar programme that turns the questions and challenges of our digital lives into experiences of discovery and learning.",
-          "Through interactive installations, games, objects, stories and participatory activities, we make visible how information is constructed, how algorithms work, what artificial intelligence can do and how technology shapes everyday life.",
+          "Revela is a Precisar programme that turns the challenges of our digital lives into learning experiences to understand how information is constructed, how algorithms work and how artificial intelligence shapes our decisions.",
+          "Through games, installations, simulations and participatory activities, we develop skills to interpret information, question, create and make decisions with greater autonomy.",
           "We do not seek to tell you what to think. We want to offer tools to understand, question, create and decide with greater autonomy.",
-          "You do not need to be a specialist. Just be curious."
+          "You do not need specialist knowledge to participate."
         ]
       },
       "s02": {
@@ -1499,7 +1499,7 @@
         "steps": [
           {
             "name": "Surprise.",
-            "text": "Something sparks your curiosity."
+            "text": "An everyday situation invites us to question what we know."
           },
           {
             "name": "Experiment.",
@@ -1586,7 +1586,7 @@
           },
           {
             "name": "Revela at home",
-            "tagline": "Curiosity does not end when you leave",
+            "tagline": "Learning continues",
             "paras": [
               "The future platform at precisar.net/revela will offer games, simulations, printable materials and guides for learning anywhere.",
               "It may also provide shared software for digital installation stations. No previous exhibition visit required."
