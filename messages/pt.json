@@ -1293,7 +1293,7 @@
                 },
                 {
                   "name": "O botão das emoções",
-                  "text": "Compare mensagens que provocam medo, indignação, curiosidade ou entusiasmo. Reconheça sua influência nas decisões."
+                  "text": "Compare mensagens que provocam medo, indignação, surpresa ou entusiasmo. Reconheça sua influência nas decisões."
                 },
                 {
                   "name": "Você compartilharia?",
@@ -1471,12 +1471,12 @@
       "introStrong": "Experimente. Descubra. Compreenda.",
       "s01": {
         "label": "01. O que é Revela",
-        "title": "A curiosidade é para todos.",
+        "title": "Compreender a informação é um direito",
         "paras": [
-          "Revela é um programa da Precisar que transforma as perguntas e os desafios da nossa vida digital em experiências de descoberta e aprendizagem.",
-          "Por meio de instalações interativas, jogos, objetos, histórias e atividades participativas, tornamos visível como a informação é construída, como funcionam os algoritmos, o que a inteligência artificial pode fazer e como a tecnologia intervém no nosso cotidiano.",
+          "Revela é um programa da Precisar que transforma os desafios da nossa vida digital em experiências de aprendizagem para compreender como a informação é construída, como funcionam os algoritmos e como a inteligência artificial influencia nossas decisões.",
+          "Por meio de jogos, instalações, simulações e atividades participativas, desenvolvemos capacidades para interpretar informações, questionar, criar e decidir com mais autonomia.",
           "Não queremos dizer o que você deve pensar. Queremos oferecer ferramentas para compreender, questionar, criar e decidir com mais autonomia.",
-          "Você não precisa ser especialista. Basta ter curiosidade."
+          "Você não precisa de conhecimentos especializados para participar."
         ]
       },
       "s02": {
@@ -1498,7 +1498,7 @@
         "steps": [
           {
             "name": "Surpreender.",
-            "text": "Algo desperta sua curiosidade."
+            "text": "Uma situação cotidiana nos convida a questionar o que sabemos."
           },
           {
             "name": "Experimentar.",
@@ -1585,7 +1585,7 @@
           },
           {
             "name": "Revela em casa",
-            "tagline": "A curiosidade não termina quando você sai",
+            "tagline": "A aprendizagem continua",
             "paras": [
               "A futura plataforma em precisar.net/revela oferecerá jogos, simulações, materiais imprimíveis e guias para aprender de qualquer lugar.",
               "Também poderá servir de suporte comum às estações digitais das instalações. Não exige visita prévia a uma exposição."
