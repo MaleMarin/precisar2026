@@ -59,7 +59,70 @@ function Chapter({ id, number, title, children, tone = "cream" }: { id: string; 
     </div>
   </section>;
 }
+// Original, illustrative axonometric views of the modular exhibition furniture.
+function InstallationView({index}:{index:number}) {
+  type P = [number,number,number];
+  const point=(x:number,y:number,z=0)=>[260+(x-y)*0.91,216+(x+y)*0.39-z];
+  const pts=(v:P[])=>v.map(p=>point(...p).join(",")).join(" ");
+  const poly=(v:P[],fill:string,stroke="none")=><polygon points={pts(v)} fill={fill} stroke={stroke} strokeWidth=".8"/>;
+  const box=(x:number,y:number,w:number,d:number,h:number,c:string,side="#123f60",top="#c2d8e2")=><g>
+    {poly([[x,y,h],[x+w,y,h],[x+w,y+d,h],[x,y+d,h]],top)}
+    {poly([[x,y+d,0],[x+w,y+d,0],[x+w,y+d,h],[x,y+d,h]],c)}
+    {poly([[x+w,y,0],[x+w,y+d,0],[x+w,y+d,h],[x+w,y,h]],side)}
+  </g>;
+  const panel=(x:number,y:number,w:number,kind:number)=><g>
+    {box(x-4,y-2,w+8,16,5,"#8da7b5","#698b9f","#d6e0e3")}
+    {box(x,y,w,6,105,"#023661","#315d78","#7497aa")}
+    {poly([[x+3,y+6,5],[x+w-3,y+6,5],[x+w-3,y+6,100],[x+3,y+6,100]],"#f6f2e9")}
+    {poly([[x+3,y+6,76],[x+w-3,y+6,76],[x+w-3,y+6,100],[x+3,y+6,100]],kind===1?"#023661":"#db5227")}
+    {kind===1?<>{poly([[x+7,y+6,29],[x+w-7,y+6,29],[x+w-7,y+6,70],[x+7,y+6,70]],"#023661")}{poly([[x+10,y+6,32],[x+w-10,y+6,32],[x+w-10,y+6,67],[x+10,y+6,67]],"#b8d5e0")}{poly([[x+12,y+6,35],[x+w-12,y+6,35],[x+w-12,y+6,45],[x+12,y+6,45]],"#db5227")}</>:<>
+      {poly([[x+7,y+6,44],[x+w-7,y+6,44],[x+w-7,y+6,70],[x+7,y+6,70]],kind===2?"#c1d7df":"#e5a98f")}
+      {[18,25,32,38].map((z,i)=><g key={i}>{poly([[x+7,y+6,z],[x+w-7-i*2,y+6,z],[x+w-7-i*2,y+6,z+2],[x+7,y+6,z+2]],"#6d8a9c")}</g>)}
+    </>}
+  </g>;
+  const station=(x:number,y:number)=><g>
+    {box(x-3,y-3,34,27,4,"#8da7b5","#6b8a9e","#d1e0e6")}
+    {box(x+7,y+4,14,14,48,"#023661","#315d78","#9dbbca")}
+    {box(x,y,28,21,63,"#023661","#315d78","#e5edf0")}
+    {poly([[x+3,y+21,43],[x+25,y+21,43],[x+25,y+21,60],[x+3,y+21,60]],"#b5d8e5")}
+    {poly([[x+6,y+21,45],[x+22,y+21,45],[x+22,y+21,50],[x+6,y+21,50]],"#db5227")}
+  </g>;
+  const person=(x:number,y:number,coat:string,scale=1)=>{
+    const [px,py]=point(x,y);
+    return <g transform={"translate("+px+" "+py+") scale("+scale+")"}>
+      <ellipse cx="0" cy="0" rx="11" ry="4" fill="#54768a" opacity=".2"/>
+      <path d="M-4 -26L-6 0M5 -26L7 0" fill="none" stroke="#244b64" strokeWidth="5" strokeLinecap="round"/>
+      <path d="M-8 -52Q0 -57 8 -52L10 -25Q0 -21 -10 -25Z" fill={coat}/>
+      <path d="M-8 -48L-14 -31M8 -48L13 -34" fill="none" stroke={coat} strokeWidth="5" strokeLinecap="round"/>
+      <circle cx="0" cy="-63" r="8" fill="#c79475"/><path d="M-8 -64a8 8 0 0 1 16 0v-3a8 8 0 0 0 -16 0Z" fill="#34536b"/>
+    </g>;
+  };
+  const configs=[
+    {w:122,d:106,panels:[[9,7,31,0],[45,7,31,1],[81,7,31,2]],stations:[[18,43],[77,45]],people:[[61,82]]},
+    {w:186,d:137,panels:[[7,7,25,0],[35,7,25,1],[63,7,25,2],[91,7,25,1],[119,7,25,0],[147,7,25,1]],stations:[[15,48],[79,45],[145,48]],people:[[54,81],[125,98]]},
+    {w:218,d:195,panels:[[8,7,20,0],[30,7,20,2],[52,7,20,1],[74,7,20,0],[96,7,20,1],[118,7,20,2],[140,7,20,0],[162,7,20,1],[184,7,20,2]],stations:[[12,50],[173,50],[12,115],[173,115]],people:[[52,76],[145,88],[94,157]]}
+  ];
+  const cfg=configs[index]??configs[0];
+  // Each view is fitted to the same artboard; illustrative, not a measured floor plan.
+  const centerX=260+(cfg.w-cfg.d)*.91/2;
+  const centerY=216+(cfg.w+cfg.d)*.39/2-50;
+  const fit=index===0?1.22:index===1?.96:.82;
+  return <svg className={styles.formatPlan} viewBox="0 0 520 350" aria-hidden="true">
+    <rect width="520" height="350" rx="5" fill="#e8eef0"/>
+    <g transform={"translate(260 169) scale("+fit+") translate("+(-centerX)+" "+(-centerY)+")"}>
+      <g opacity=".15" transform="translate(0 12)">{poly([[-7,-7,0],[cfg.w+7,-7,0],[cfg.w+7,cfg.d+7,0],[-7,cfg.d+7,0]],"#023661")}</g>
+      {poly([[0,0,0],[cfg.w,0,0],[cfg.w,cfg.d,0],[0,cfg.d,0]],"#f6f2e9","#9bb1be")}
+      {poly([[0,cfg.d,0],[cfg.w,cfg.d,0],[cfg.w,cfg.d,-7],[0,cfg.d,-7]],"#b3c6cf")}
+      {poly([[cfg.w,0,0],[cfg.w,cfg.d,0],[cfg.w,cfg.d,-7],[cfg.w,0,-7]],"#829eae")}
+      {cfg.panels.map(([x,y,w,k],i)=><g key={i}>{panel(x,y,w,k)}</g>)}
+      {cfg.stations.map(([x,y],i)=><g key={i}>{station(x,y)}</g>)}
+      {index===2&&<g>{box(82,83,53,39,27,"#023661","#315d78","#d9e4e8")}{box(78,130,60,12,19,"#db5227","#a33616","#efb49d")}{box(66,85,12,40,19,"#db5227","#a33616","#efb49d")}{box(139,85,12,40,19,"#db5227","#a33616","#efb49d")}</g>}
+      {cfg.people.map(([x,y],i)=><g key={i}>{person(x,y,["#db5227","#527c91","#d1a58c"][i],.91)}</g>)}
+    </g>
+  </svg>;
+}
 function FormatPlan({index}:{index:number}) {
+  if(index<3)return <InstallationView index={index}/>;
   return <svg className={styles.formatPlan} viewBox="0 0 320 205" aria-hidden="true">
     <rect width="320" height="205" rx="3" fill="#e4ebed"/>
     {index<3?<><path d="M30 185V20H290V185H200M120 185H30" fill="#f5f2ec" stroke="#8da9ba" strokeWidth="2" strokeDasharray="5 4"/>
@@ -91,7 +154,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const {s01,s02,s03,s04,s05,s06,s07,s08,s09,s10,s11,s12,s13} = page;
   const groups = t.raw("cylinder.sections") as Group[];
   const designTitle = locale === "en" ? "Design your Revela" : locale === "pt" ? "Desenhe sua Revela" : "Diseña tu Revela";
-  const diagramLabel = locale === "en" ? "Conceptual layout · not to scale" : locale === "pt" ? "Distribuição conceitual · sem escala" : "Distribución conceptual · no está a escala";
+  const diagramLabel = locale === "en" ? "Conceptual illustration · configuration to be confirmed" : locale === "pt" ? "Ilustração conceitual · configuração a confirmar" : "Ilustración conceptual · configuración por confirmar";
   const tech = t.raw("modelos.items") as Technical[];
   const formats = s05.formats ?? [];
   const installations = formats.slice(1,4);
@@ -157,11 +220,6 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         {installations.map((f,i)=>{const model=tech[i];return <article className={styles.installCard} key={f.name}>
           <figure className={styles.installFigure}>
             <FormatPlan index={i}/>
-            <div className={styles.planLegend}>
-              <span><i data-kind="panel"/>{locale==="en"?"Panels":locale==="pt"?"Painéis":"Paneles"}</span>
-              <span><i data-kind="video"/>{locale==="en"?"Audiovisual":locale==="pt"?"Audiovisual":"Audiovisual"}</span>
-              <span><i data-kind="station"/>{locale==="en"?"Interactive stations":locale==="pt"?"Estações interativas":"Estaciones interactivas"}</span>
-            </div>
             <figcaption className={styles.diagramCaption}>{diagramLabel}</figcaption>
           </figure>
           <div className={styles.installContent}>
