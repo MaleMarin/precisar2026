@@ -1552,44 +1552,44 @@
         "formats": [
           {
             "name": "Revela in a box",
-            "tagline": "Small outside. Big on discoveries",
+            "tagline": "Learning materials for any setting",
             "paras": [
-              "A reusable educational box with interchangeable modules: activity cards, objects, games, foldable posters, everyday cases and missions.",
-              "Includes a facilitation manual, accessible alternatives, printable and downloadable resources and evaluation tools. Designed primarily for offline use without Precisar equipment.",
-              "Thematic, customised or comprehensive boxes, update modules and possible loans. Physical adaptations require validation."
+              "A reusable box that lets an institution run its own educational activities without a Precisar installation.",
+              "Each module includes games, hands-on objects, cards, foldable posters and everyday cases, plus facilitation guides, accessible alternatives, reproducible resources and evaluation tools.",
+              "Thematic modules can be combined, updated and potentially lent. Designed primarily for offline use."
             ],
             "status": "Format in development."
           },
           {
             "name": "Revela Essential",
-            "tagline": "Big questions in small spaces",
+            "tagline": "A compact installation that brings learning closer",
             "paras": [
-              "A compact, quick-to-assemble installation with posters, one audiovisual screen and two interactive experiences.",
-              "For libraries, fairs, community rooms and educational spaces. Can include hands-on objects, guides, facilitated activities and short evaluations."
+              "Ideal for introducing a topic through a short journey and activities that can be completed independently or with support.",
+              "Designed for libraries, fairs, schools and community spaces. Can include hands-on materials and resources for continued learning."
             ]
           },
           {
             "name": "Revela Experience",
-            "tagline": "A journey to discover and share",
+            "tagline": "A participatory journey through different experiences",
             "paras": [
-              "A modular journey with three posters, three audiovisual screens and three interactive stations that can host different activities.",
-              "For municipalities, universities, cultural centres and companies. Supports missions, workshops, conversations and evaluation depending on space and audience."
+              "Connect several educational questions in one space. Participants explore stations, compare results and share what they learn.",
+              "Designed for municipalities, universities, cultural centres and companies. Supports guided visits, workshops and group activities."
             ]
           },
           {
             "name": "Revela Immersive",
-            "tagline": "Enter, experiment and see differently",
+            "tagline": "A space for learning and conversation",
             "paras": [
-              "An extended journey with visual posters, three audiovisual screens, four interactive stations and a central conversation area.",
-              "For longer exhibitions and local programmes. Can include objects, collaborative missions, listening, projections and sensory experiences subject to feasibility and budget."
+              "An extended journey combining individual experimentation and collaborative work. Participants connect topics, solve missions and share conclusions.",
+              "Designed for longer exhibitions and local programmes. Additional sensory and audiovisual resources may be included when educationally useful."
             ]
           },
           {
             "name": "Revela at home",
             "tagline": "Learning continues",
             "paras": [
-              "The future platform at precisar.net/revela will offer games, simulations, printable materials and guides for learning anywhere.",
-              "It may also provide shared software for digital installation stations. No previous exhibition visit required."
+              "The future platform precisar.net/revela will offer games, simulations and downloadable materials for continued learning anywhere.",
+              "It will also support digital installation stations, making content easier to reuse and update."
             ],
             "status": "In development."
           }
