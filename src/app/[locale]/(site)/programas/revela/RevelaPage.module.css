@@ -127,3 +127,30 @@
 .configActions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.2rem 0}
 .configurator :is(button,a,select,input,summary,textarea):focus-visible{outline:3px solid var(--revela-link);outline-offset:3px}
 @media(max-width:620px){.configGrid{grid-template-columns:1fr}.configActions{flex-direction:column}.configButton,.configContact{width:100%}}
+
+/* Consistent format cards: roomy horizontal editorial layout, one set of facts. */
+.installGrid{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.installCard{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.25rem,3vw,2.5rem);border:1px solid #b8c8d0;border-top:4px solid var(--revela-blue);padding:clamp(1.25rem,3vw,2rem);border-radius:3px;align-items:start}
+.installFigure{margin:0;min-width:0}
+.installFigure .formatPlan{max-height:none;width:100%;height:auto}
+.planLegend{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.7rem 0}
+.planLegend span{display:inline-flex;align-items:center;gap:.35rem}
+.planLegend i{display:inline-block;width:14px;height:10px;background:var(--revela-blue);border:1px solid var(--revela-blue)}
+.planLegend i[data-kind="video"]{background:var(--revela-flame);border-color:var(--revela-flame)}
+.planLegend i[data-kind="station"]{background:#c2dce8;border:2px solid var(--revela-blue)}
+.installContent{min-width:0}
+.installContent h4,.formatCard h4{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.25;font-weight:800;margin:0 0 .65rem}
+.installContent .tagline,.formatCard .tagline{font-size:1rem;line-height:1.5;margin:0 0 .75rem}
+.installContent .body p,.formatCard .body p,.formatFacts,.installContent .list,.formatCard .list,.community .list,.community .body p,.community .more p,.more summary,.more .list,.planLegend,.diagramCaption,.formatDisclaimer,.more p{font-size:1rem;line-height:1.6}
+.more summary,.reveal summary{font-size:1rem;font-weight:700;letter-spacing:0}
+.formatFacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:1.25rem 0 .5rem;background:#e4ebed;border:1px solid #b8c8d0}
+.formatFacts>div{padding:.8rem;min-width:0}
+.formatFacts>div:nth-child(odd){border-right:1px solid #b8c8d0}
+.formatFacts>div:nth-child(-n+2){border-bottom:1px solid #b8c8d0}
+.formatFacts dt{font-weight:700;margin:0 0 .2rem}
+.formatFacts dd{margin:0;overflow-wrap:anywhere}
+.formatDisclaimer{margin:1rem 0 0}
+.continuing .formatCard{display:flex;flex-direction:column;gap:.35rem}
+.continuing .formatPlan{max-height:240px}
+@media(max-width:800px){.installCard{grid-template-columns:minmax(0,1fr)}.installFigure .formatPlan{max-height:300px}}
+@media(max-width:420px){.formatFacts{grid-template-columns:1fr}.formatFacts>div:nth-child(odd){border-right:0}.formatFacts>div:not(:last-child){border-bottom:1px solid #b8c8d0}}
