@@ -1474,44 +1474,44 @@
         "formats": [
           {
             "name": "Revela en una caja",
-            "tagline": "Pequeña por fuera. Grande en descubrimientos",
+            "tagline": "Materiales para aprender en cualquier lugar",
             "paras": [
-              "Una caja educativa reutilizable con módulos intercambiables. Reúne cartas, objetos, juegos, carteles plegables, casos cotidianos y misiones.",
-              "Incluye manual de facilitación, alternativas accesibles, recursos imprimibles y descargables e instrumentos de evaluación. Está pensada para funcionar principalmente sin conexión ni equipamiento propio de Precisar.",
-              "Puede organizarse como caja temática, personalizada o integral, con módulos de actualización y posibles préstamos. Las versiones físicas requieren validación."
+              "Una caja reutilizable que permite a una institución organizar sus propias actividades educativas sin depender de una instalación de Precisar.",
+              "Cada módulo reúne juegos, objetos manipulables, tarjetas, carteles plegables y situaciones cotidianas. Incluye una guía de facilitación, alternativas accesibles, recursos reproducibles y herramientas de evaluación.",
+              "Se podrán combinar módulos temáticos, ampliar la caja con nuevas actividades y explorar modalidades de préstamo. Su diseño prioriza el uso sin conexión."
             ],
             "status": "Formato en desarrollo."
           },
           {
             "name": "Revela Esencial",
-            "tagline": "Grandes preguntas en pequeños espacios",
+            "tagline": "Una instalación compacta para acercar el aprendizaje",
             "paras": [
-              "Instalación compacta de montaje rápido que combina carteles, una pantalla audiovisual y dos experiencias interactivas.",
-              "Para bibliotecas, ferias, salas comunitarias y espacios educativos. Puede complementarse con objetos manipulables, guías, actividades facilitadas y evaluación breve."
+              "Ideal para introducir un tema mediante un recorrido breve y actividades que pueden realizarse individualmente o con acompañamiento.",
+              "Pensado para bibliotecas, ferias, escuelas y espacios comunitarios. Puede complementarse con materiales manipulables y recursos para seguir aprendiendo."
             ]
           },
           {
             "name": "Revela Experiencia",
-            "tagline": "Un recorrido para descubrir y compartir",
+            "tagline": "Un recorrido participativo por distintas experiencias",
             "paras": [
-              "Recorrido modular con tres carteles, tres pantallas audiovisuales y tres estaciones interactivas que pueden alojar distintas actividades.",
-              "Para municipios, universidades, centros culturales y empresas. Admite misiones, talleres, conversaciones y evaluación según el espacio y el público."
+              "Permite conectar varias preguntas educativas en un mismo espacio. Los participantes pueden explorar estaciones, comparar resultados y compartir lo aprendido.",
+              "Pensado para municipios, universidades, centros culturales y empresas. Admite recorridos guiados, talleres y actividades colectivas."
             ]
           },
           {
             "name": "Revela Inmersivo",
-            "tagline": "Entra, experimenta y mira de otra manera",
+            "tagline": "Un espacio de aprendizaje y conversación",
             "paras": [
-              "Recorrido amplio con carteles visuales, tres pantallas audiovisuales, cuatro estaciones interactivas y una zona central de conversación.",
-              "Para exposiciones de larga duración y programas territoriales. Puede incorporar objetos, misiones colaborativas, escucha, proyecciones y experiencias sensoriales según viabilidad y presupuesto."
+              "Un recorrido más amplio que combina experimentación individual y trabajo colectivo. Los participantes pueden conectar distintos temas, resolver misiones y compartir conclusiones.",
+              "Pensado para exposiciones de mayor duración y programas territoriales. Puede incorporar recursos sensoriales y audiovisuales adicionales cuando aporten valor educativo."
             ]
           },
           {
             "name": "Revela en casa",
             "tagline": "El aprendizaje continúa",
             "paras": [
-              "La futura plataforma en precisar.net/revela ofrecerá juegos, simulaciones, materiales imprimibles y guías para continuar aprendiendo desde cualquier lugar.",
-              "También podrá servir de soporte común para las estaciones digitales de las instalaciones. No requiere haber visitado una exposición."
+              "La futura plataforma precisar.net/revela permitirá explorar juegos y simulaciones, descargar materiales y continuar aprendiendo desde cualquier lugar.",
+              "Servirá también como soporte de las estaciones digitales de las instalaciones, facilitando la reutilización y actualización de contenidos."
             ],
             "status": "En desarrollo."
           }
