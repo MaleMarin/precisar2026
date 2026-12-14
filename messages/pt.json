@@ -137,7 +137,7 @@
     "cta": "Conheça os nossos programas:",
     "tileCta": "Conheça a proposta",
     "stackLinkCiudades": "Cidades Conectadas com Sentido — Oficinas e acompanhamento a municípios para fortalecer competências digitais na comunidade",
-    "stackLinkHub": "Revela: experiências interativas para compreender o mundo digital, para todas as idades e adaptáveis a qualquer espaço",
+    "stackLinkHub": "Revela: Experiências interativas para compreender nossa vida digital.",
     "stackLinkAprender": "Aprender Digital: Nunca é Tarde — Um programa para pessoas idosas que querem se conectar com mais segurança e autonomia",
     "stackLinkPensamientoCritico": "Educação midiática para docentes — Ferramentas e recursos para que os docentes levem o pensamento crítico à sala de aula",
     "stackLinkFuncionarios": "Curso para Servidores Públicos — Formação prática em competências digitais para quem trabalha no Estado",
@@ -156,7 +156,7 @@
       },
       "hub": {
         "title": "Revela",
-        "body": "Experiências interativas para compreender o mundo digital, para todas as idades e adaptáveis a eventos, municípios e ambientes educativos. Com cartazes, vídeos e aplicações interativas, abordamos temas como IA, desinformação (integridade informativa) e privacidade, transformando-os em vivências participativas que convidam a descobrir como a tecnologia influencia a nossa vida."
+        "body": "Experiências interativas para compreender nossa vida digital. Explore como a informação, os algoritmos e a inteligência artificial influenciam nossas decisões por meio de jogos, instalações e atividades participativas."
       },
       "aprender": {
         "title": "Aprender Digital: Nunca é Tarde",
@@ -217,16 +217,31 @@
   },
   "homeMarquee": {
     "headline": "A informação não chega sozinha",
-    "headlineLines": ["A", "informação", "não", "chega", "sozinha"],
+    "headlineLines": [
+      "A",
+      "informação",
+      "não",
+      "chega",
+      "sozinha"
+    ],
     "bridgeBefore": "Para ",
     "bridgeName": "Precisar",
     "bridgeAfter": ", usar tecnologia com critério começa por compreender a informação e como ela chega até você.",
     "body": "A informação é muito mais do que notícias. Também inclui os conteúdos e serviços que usamos para estudar, realizar trâmites, exercer nossos direitos e participar. Escutamos as pessoas para identificar as barreiras e os desafios informacionais que enfrentam e desenhar respostas úteis.",
     "lead": "Antes de chegar até você, pode ter sido:",
     "groups": [
-      { "action": "Selecionada e comunicada", "by": "por meios e instituições" },
-      { "action": "Ordenada e recomendada", "by": "por plataformas e algoritmos" },
-      { "action": "Resumida ou gerada", "by": "por sistemas de inteligência artificial" }
+      {
+        "action": "Selecionada e comunicada",
+        "by": "por meios e instituições"
+      },
+      {
+        "action": "Ordenada e recomendada",
+        "by": "por plataformas e algoritmos"
+      },
+      {
+        "action": "Resumida ou gerada",
+        "by": "por sistemas de inteligência artificial"
+      }
     ],
     "closeBefore": "Na Precisar trabalhamos pelo ",
     "closeCause": "direito de compreender a informação",
@@ -1123,14 +1138,14 @@
     }
   },
   "programsHub": {
-    "metaTitle": "Revela",
-    "metaDescription": "Revela, da Precisar: experiências interativas para compreender o mundo digital. Mostras portáteis para praças, bibliotecas, espaços educativos, empresas e territórios.",
+    "metaTitle": "Revela — Torne visível o invisível",
+    "metaDescription": "Revela, da Precisar: experiências interativas para compreender nossa vida digital. Para bibliotecas, praças, escolas, centros culturais e espaços de trabalho.",
     "heroEyebrow": "■ PROGRAMA 02",
     "heroTitle": "Revela",
     "heroSub": "Torne visível o invisível.",
-    "statSub": "Concebida para qualquer espaço.",
+    "statSub": "Formatos adaptáveis a diferentes espaços.",
     "body1": "Revela é uma iniciativa da Precisar que convida a experimentar e descobrir como a informação, os algoritmos e a inteligência artificial intervêm no nosso dia a dia. Por meio de experiências interativas, participativas e itinerantes, torna visível aquilo que normalmente não vemos, fortalecendo a nossa capacidade de compreender, questionar e decidir com autonomia.",
-    "body2": "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação (integridade informativa), a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
+    "body2": "Não apenas expomos conteúdos; criamos espaços de diálogo e ação. Traduzimos conceitos complexos, como a desinformação e integridade informativa, a IA e a privacidade, em experiências sensoriais acessíveis que impulsionam o uso responsável da tecnologia na cidadania.",
     "interactiveAria": "Exploração interativa de Revela",
     "ctaTitle": "Leve Revela ao seu espaço",
     "cylinder": {
@@ -1156,160 +1171,52 @@
       "printLicense": "Conteúdos sob licença Creative Commons CC BY 4.0",
       "sections": [
         {
-          "kicker": "01 · Introdução",
-          "title": "Torne visível\no invisível",
-          "subItinerantes": true,
-          "subSuffix": " Para qualquer espaço.",
-          "body": "Em Revela mergulhamos na cultura digital através de mostras interativas e temáticas. Cada uma é portátil e está concebida para explorar como os meios e a tecnologia influenciam a nossa sociedade, levando o conhecimento diretamente a eventos, municípios, espaços públicos e mais.",
+          "kicker": "O que você vê",
+          "title": "Como a informação é construída?",
+          "sub": "",
+          "body": "Compreenda como imagens, palavras e dados influenciam nossa interpretação.",
           "groups": [
             {
-              "label": "Onde e para quem?",
-              "items": [
-                "Praças, bibliotecas, salas culturais, estabelecimentos de ensino, auditórios e eventos corporativos.",
-                "Pensada para um público amplo de qualquer idade e nível educacional.",
-                "Cada visitante obtém perspetivas críticas sobre a cultura digital e ferramentas práticas."
-              ]
-            },
-            {
-              "label": "A nossa abordagem",
-              "items": [
-                "Não apenas apresentamos temas: também abrimos um espaço para o diálogo e a ação.",
-                "Traduzimos conceitos complexos — desinformação (integridade informativa), IA, privacidade — em experiências sensoriais acessíveis.",
-                "Impulsionamos conversas significativas sobre o uso responsável da tecnologia."
-              ]
-            }
-          ],
-          "bg": "#FF4B0B",
-          "tc": "#F5F2EC"
-        },
-        {
-          "kicker": "02 · Conteúdo",
-          "title": "O que\nencontrará",
-          "sub": "4 elementos que cativarão.",
-          "body": "Oferecemos uma combinação de elementos visuais e práticos que cativarão os seus participantes desde o primeiro momento.",
-          "groups": [
-            {
-              "label": "Elementos de cada mostra",
-              "items": [
-                "Cartazes visualmente impactantes — Concebidos para provocar conversa e reflexão imediata sobre temas cruciais da tecnologia contemporânea. Cada póster actua como um 'abre-olhos' que apresenta informação de forma clara e estética.",
-                "Aplicações interativas — Convida a experimentar em primeira mão tecnologias de ponta como realidade aumentada e IA para criar experiências memoráveis que conectam com o público de forma lúdica.",
-                "Animações de vídeo — Dão lugar a discussões profundas sobre privacidade e deteção de notícias falsas. Exploram dilemas éticos do mundo digital mediante histórias visuais.",
-                "Experiências práticas — Estimulam debates significativos entre participantes. Complemento perfeito antes de oficinas, palestras ou seminários sobre cultura digital."
-              ]
-            }
-          ],
-          "bg": "#023661",
-          "tc": "#F5F2EC"
-        },
-        {
-          "kicker": "03 · Formatos",
-          "title": "Modelos de\ninstalação",
-          "sub": "PIXEL · VECTOR · HOLO",
-          "body": "Três pacotes modulares que se ajustam ao espaço, duração e público do seu evento.",
-          "groups": [
-            {
-              "label": "PIXEL — Formato básico para espaços reduzidos",
-              "items": [
-                "2 Cartazes Temáticos — Conceitos essenciais da edição escolhida. Design compacto que introduz os temas principais de forma visual e impactante.",
-                "1 Ecrã de Animação — Monitor que reproduz conteúdo audiovisual básico com narrativas introdutórias e dados-chave.",
-                "2 Experiências Interativas — Aplicações simples em tablets que permitem exploração básica de conceitos através de simulações simples.",
-                "Espaço requerido: 8–12 m²",
-                "Tempo de instalação: 45–60 minutos",
-                "Duração recomendada: 1–3 dias",
-                "Audiência: 50–100 pessoas por dia"
-              ]
-            },
-            {
-              "label": "VECTOR — Formato padrão para eventos médios",
-              "items": [
-                "3 Cartazes Temáticos — Representam blocos-chave como algoritmos, desinformação (integridade informativa), bots e manipulação informativa.",
-                "3 Ecrãs de Animação — Monitores horizontais que projetam visualizações dinâmicas, simulações ou conteúdos de contexto.",
-                "3 Estações Interativas — Painéis digitais verticais com ecrãs tácteis para aplicações, jogos e módulos de verificação.",
-                "Experiências Práticas para Debate (opcional consoante o objetivo do evento).",
-                "Espaço requerido: 15–25 m²",
-                "Tempo de instalação: 2–3 horas",
-                "Duração recomendada: 3 dias – 2 semanas",
-                "Audiência: 100–300 pessoas por dia"
-              ]
-            },
-            {
-              "label": "HOLO — Formato completo para instalações duradouras",
-              "items": [
-                "6 Cartazes Visuais — Três painéis frontais e quatro laterais que estruturam o espaço e captam a atenção.",
-                "3 Animações de Vídeo — Ecrãs com dados, narrativas, visualizações e simulações interativas.",
-                "4 Aplicações Interativas — Estações digitais concebidas em coordenação com o cliente consoante os objetivos do evento.",
-                "Consultas ou inquéritos adaptados ao interesse do público ou do cliente.",
-                "Zona Central — Área com mobiliário confortável para a reflexão, o debate, o descanso ou actividades guiadas.",
-                "Espaço requerido: 30–50 m²",
-                "Tempo de instalação: 4–6 horas",
-                "Duração recomendada: 2 semanas – permanente",
-                "Audiência: 200–500 pessoas por dia"
-              ]
-            }
-          ],
-          "bg": "#F5F2EC",
-          "tc": "#0A0C12"
-        },
-        {
-          "kicker": "04 · Implementação",
-          "title": "10 formas de\nimplementar",
-          "sub": "De activações a experiências imersivas.",
-          "body": "Podem integrar-se de múltiplas formas no espaço e tempo do seu evento, sem se limitar a um tipo de público específico.",
-          "groups": [
-            {
-              "label": "Possibilidades de implementação",
-              "items": [
-                "01 · Activação prévia ao evento — Desdobre módulos interactivos em corredores ou vestíbulos para que a audiência descubra conceitos-chave antes de qualquer actividade programada.",
-                "02 · Pontos de encontro temáticos — Crie estações dedicadas à privacidade, à IA, à desinformação (integridade informativa) ou à ética digital, permitindo que os visitantes transitem livremente entre elas.",
-                "03 · Rotas autoguiadas — Desenhe um percurso cronológico ou lógico que guie as pessoas por distintos desafios e experiências, cada um acompanhado de suportes visuais e multimédia.",
-                "04 · Elementos móveis — Utilize tablets, quiosques portáteis ou óculos de realidade aumentada para levar a instalação a espaços reduzidos ou itinerantes dentro do mesmo recinto.",
-                "05 · Material descarregável — Ofereça aos visitantes códigos QR que liguem a guias, infografias e recursos digitais para aprofundar depois do evento.",
-                "06 · Salas de reflexão — Habilite áreas com mobiliário confortável onde se projectem curtos vídeos de discussão ou painéis de especialistas, convidando ao diálogo espontâneo.",
-                "07 · Interacção IA ao vivo — Inclua chatbots ou assistentes virtuais que respondam a perguntas, gerem análises de perfis de privacidade e ofereçam recomendações personalizadas.",
-                "08 · Experiências imersivas — Incorpore videoprojeções 360°, realidade virtual e ambientes sonoros para mergulhar o visitante em cenários que ilustram riscos e oportunidades tecnológicas.",
-                "09 · Gamificação — Implemente desafios e jogos baseados em perguntas sobre os temas decididos, recompensando a participação com insígnias digitais ou reconhecimentos físicos.",
-                "10 · Integração com palestras — Combine as estações interactivas com conferências, de modo que cada orador possa referir-se aos módulos específicos para exemplificar os seus argumentos."
-              ]
-            }
-          ],
-          "bg": "#FF4B0B",
-          "tc": "#F5F2EC"
-        },
-        {
-          "kicker": "05 · Personalização",
-          "title": "Edições\ntemáticas",
-          "sub": "Desinformação (integridade informativa) · IA · Comunitária",
-          "body": "Revela adapta-se a cada comunidade: edições temáticas, uma edição comunitária e componentes à la carte.",
-          "groups": [
-            {
-              "label": "Edições temáticas",
-              "items": [
-                "Aprofunde áreas específicas (IA, desinformação (integridade informativa), privacidade digital, etc.) incorporando conteúdos e tecnologias especializadas, como estações de realidade virtual ou simulações avançadas."
-              ]
-            },
-            {
-              "label": "Edição comunitária",
-              "items": [
-                "Adapte a realidade da sua comuna ou grupo-alvo, integrando dinâmicas de participação local e fóruns de debate que empoderam vizinhos de todas as idades."
-              ]
-            },
-            {
-              "label": "Componentes à carta",
-              "items": [
-                "Escolha peças soltas, pósteres, mini-experimentos interactivos, kits de cultura digital, para complementar a exposição consoante as necessidades."
-              ]
-            },
-            {
-              "id": "ediciones-disponibles",
-              "label": "Edições disponíveis",
+              "label": "Experiências",
               "items": [
                 {
-                  "text": "01 · Edição Desinformação (integridade informativa) — Ver especificações completas →",
-                  "pdf": "desinformacion"
+                  "name": "Fora do quadro",
+                  "text": "Observe uma fotografia recortada e descubra a imagem completa. Aprenda por que o contexto importa."
                 },
                 {
-                  "text": "02 · Edição IA e Algoritmos — Ver especificações completas →",
-                  "pdf": "ia-algoritmos"
+                  "name": "A fábrica de notícias",
+                  "text": "Receba os mesmos fatos que outros participantes, escolha títulos, fotos e fontes e compare os resultados. Descubra decisões editoriais."
+                },
+                {
+                  "name": "Os mesmos dados, histórias diferentes",
+                  "text": "Mude a escala, as cores ou o período de um gráfico sem alterar os dados originais. Aprenda a interpretar sua apresentação."
+                }
+              ]
+            }
+          ],
+          "bg": "#FF4B0B",
+          "tc": "#F5F2EC"
+        },
+        {
+          "kicker": "O que escolhe você",
+          "title": "Quem decide o que você vê?",
+          "sub": "",
+          "body": "Descubra as regras, a personalização e a ordem dos conteúdos nas telas.",
+          "groups": [
+            {
+              "label": "Experiências",
+              "items": [
+                {
+                  "name": "A máquina que escolhe",
+                  "text": "Mude as regras de uma máquina de classificação de fichas. Compreenda como funciona um algoritmo."
+                },
+                {
+                  "name": "Sua tela não é a minha",
+                  "text": "Compare duas redes sociais simuladas com interesses diferentes. Descubra a personalização da informação."
+                },
+                {
+                  "name": "Quem aparece primeiro?",
+                  "text": "Ordene resultados de busca por popularidade, relevância, publicidade ou atualidade. Avalie fontes além de sua posição."
                 }
               ]
             }
@@ -1318,17 +1225,107 @@
           "tc": "#F5F2EC"
         },
         {
-          "kicker": "06 · Processo",
-          "title": "Leve Revela\nao seu espaço",
-          "sub": "Desenhamos à medida.",
-          "body": "Definimos consigo espaço, público e duração, e montamos uma proposta alinhada ao seu evento ou território.",
+          "kicker": "O que parece real",
+          "title": "O que a inteligência artificial pode fazer?",
+          "sub": "",
+          "body": "Explore possibilidades, limites e usos com autonomia.",
           "groups": [
             {
-              "label": "O processo",
+              "label": "Experiências",
               "items": [
-                "01 · Definimos espaço, público e duração imaginados para a mostra.",
-                "02 · Desenhamos a proposta à medida da sua comunidade e objectivos.",
-                "03 · Co-criamos juntos a montagem, conteúdos e cronograma."
+                {
+                  "name": "O museu do que nunca aconteceu",
+                  "text": "Investigue imagens, documentos e áudios de acontecimentos fictícios. Aprenda a verificar a origem de conteúdos sintéticos."
+                },
+                {
+                  "name": "A IA tem razão?",
+                  "text": "Compare respostas de IA com fontes. Pratique a verificação de afirmações e o reconhecimento de erros."
+                },
+                {
+                  "name": "A IA que ajuda",
+                  "text": "Pratique o uso da IA para compreender uma carta, organizar informações ou aprender algo novo."
+                }
+              ]
+            }
+          ],
+          "bg": "#F5F2EC",
+          "tc": "#0A0C12"
+        },
+        {
+          "kicker": "O que você deixa",
+          "title": "O que sabem sobre você?",
+          "sub": "",
+          "body": "Compreenda o valor dos dados pessoais e como proteger sua privacidade.",
+          "groups": [
+            {
+              "label": "Experiências",
+              "items": [
+                {
+                  "name": "A conta invisível",
+                  "text": "Use um serviço fictício e receba uma conta com os dados que poderia entregar em vez de dinheiro."
+                },
+                {
+                  "name": "Aceitar tudo?",
+                  "text": "Decida quais permissões conceder a aplicativos simulados. Aprenda a revisar acessos à localização, microfone e contatos."
+                },
+                {
+                  "name": "As peças da sua identidade",
+                  "text": "Reúna fragmentos de informação de uma pessoa fictícia e descubra como se constrói um perfil digital."
+                }
+              ]
+            }
+          ],
+          "bg": "#FF4B0B",
+          "tc": "#F5F2EC"
+        },
+        {
+          "kicker": "O que prende sua atenção",
+          "title": "Quem controla sua atenção?",
+          "sub": "",
+          "body": "Reconheça como o design e as emoções influenciam hábitos e decisões.",
+          "groups": [
+            {
+              "label": "Experiências",
+              "items": [
+                {
+                  "name": "Mais cinco minutos?",
+                  "text": "Compare dois aplicativos simulados: um ajuda a concluir uma tarefa e o outro busca prolongar a interação."
+                },
+                {
+                  "name": "O botão das emoções",
+                  "text": "Compare mensagens que provocam medo, indignação, surpresa ou entusiasmo. Reconheça sua influência nas decisões."
+                },
+                {
+                  "name": "Você compartilharia?",
+                  "text": "Decida se vai compartilhar, verificar ou ignorar mensagens simuladas de familiares, instituições e comércios. Pratique a verificação."
+                }
+              ]
+            }
+          ],
+          "bg": "#023661",
+          "tc": "#F5F2EC"
+        },
+        {
+          "kicker": "O que você pode mudar",
+          "title": "O que podemos mudar?",
+          "sub": "",
+          "body": "Participe, crie e colabore para melhorar nossa relação com a tecnologia.",
+          "groups": [
+            {
+              "label": "Experiências",
+              "items": [
+                {
+                  "name": "Se a rede social fosse sua",
+                  "text": "Desenhe regras de uma plataforma imaginária: publicidade, privacidade, recomendações e conteúdos enganosos."
+                },
+                {
+                  "name": "Gerações conectadas",
+                  "text": "Resolva um desafio com pessoas de diferentes idades, trocando informações e habilidades."
+                },
+                {
+                  "name": "Sua voz conta",
+                  "text": "Identifique um problema da comunidade, investigue informações, construa uma proposta e decida como comunicá-la de forma responsável."
+                }
               ]
             }
           ],
@@ -1344,13 +1341,13 @@
         "espacio": "Espaço",
         "instalacion": "Instalação",
         "duracion": "Duração",
-        "audiencia": "Audiência"
+        "audiencia": "Capacidade diária estimada"
       },
       "items": [
         {
           "id": "pixel",
           "nivel": "Básico",
-          "nombre": "PIXEL",
+          "nombre": "Revela Essencial",
           "subtitulo": "Espaços reduzidos",
           "items": [
             "2 Cartazes temáticos",
@@ -1365,7 +1362,7 @@
         {
           "id": "vector",
           "nivel": "Padrão",
-          "nombre": "VECTOR",
+          "nombre": "Revela Experiência",
           "subtitulo": "Eventos médios",
           "items": [
             "3 Cartazes temáticos",
@@ -1380,17 +1377,17 @@
         {
           "id": "holo",
           "nivel": "Completo",
-          "nombre": "HOLO",
+          "nombre": "Revela Imersivo",
           "subtitulo": "Instalações duradouras",
           "items": [
-            "6 Cartazes visuais",
+            "6 cartazes visuais previstos; disposição dos painéis a confirmar",
             "3 Animações de vídeo",
             "4 Aplicações interactivas",
             "Zona central de reflexão"
           ],
           "espacio": "30–50 m²",
           "instalacion": "4–6 horas",
-          "duracion": "2 semanas – permanente",
+          "duracion": "A partir de 2 semanas; instalação permanente sujeita a avaliação",
           "audiencia": "200–500/dia"
         }
       ]
@@ -1409,7 +1406,7 @@
         },
         {
           "title": "Pontos de encontro temáticos",
-          "desc": "Crie estações dedicadas à privacidade, à IA, à desinformação (integridade informativa) ou à ética digital, permitindo que os visitantes transitem livremente entre elas."
+          "desc": "Crie estações dedicadas à privacidade, à IA, à desinformação e integridade informativa ou à ética digital, permitindo que os visitantes transitem livremente entre elas."
         },
         {
           "title": "Rotas autoguiadas",
@@ -1451,7 +1448,7 @@
         {
           "id": "tematicas",
           "label": "Edições temáticas",
-          "content": "Aprofunde áreas específicas: IA, desinformação (integridade informativa), privacidade digital, incorporando conteúdos e tecnologias especializadas como estações de realidade virtual ou simulações avançadas."
+          "content": "Aprofunde áreas específicas: IA, desinformação e integridade informativa, privacidade digital, incorporando conteúdos e tecnologias especializadas como estações de realidade virtual ou simulações avançadas."
         },
         {
           "id": "comunitaria",
@@ -1464,6 +1461,275 @@
           "content": "Escolha peças soltas: pósteres, mini-experimentos interactivos, kits de cultura digital, para complementar a exposição consoante as suas necessidades."
         }
       ]
+    },
+    "page": {
+      "introTitle": "Experiências interativas para compreender nossa vida digital.",
+      "intro": [
+        "Todos os dias recebemos informações, buscamos respostas, compartilhamos conteúdos e usamos tecnologias que influenciam nossas decisões. Mas quanto sabemos sobre o que acontece por trás?",
+        "Revela convida você a descobrir."
+      ],
+      "introStrong": "Experimente. Descubra. Compreenda.",
+      "s01": {
+        "label": "01. O que é Revela",
+        "title": "Compreender a informação é um direito",
+        "paras": [
+          "Revela é um programa da Precisar que transforma os desafios da nossa vida digital em experiências de aprendizagem para compreender como a informação é construída, como funcionam os algoritmos e como a inteligência artificial influencia nossas decisões.",
+          "Por meio de jogos, instalações, simulações e atividades participativas, desenvolvemos capacidades para interpretar informações, questionar, criar e decidir com mais autonomia.",
+          "Não queremos dizer o que você deve pensar. Queremos oferecer ferramentas para compreender, questionar, criar e decidir com mais autonomia.",
+          "Você não precisa de conhecimentos especializados para participar."
+        ]
+      },
+      "s02": {
+        "label": "02. Explore. Experimente. Descubra.",
+        "title": "Seis formas de olhar para o que normalmente não vemos.",
+        "paras": [
+          "Revela está desenvolvendo um catálogo de experiências que podem ser combinadas, adaptadas e renovadas de acordo com as necessidades de cada comunidade.",
+          "De uma fotografia a uma conversa com inteligência artificial, cada experiência começa com uma pergunta e termina com algo que você pode aplicar na sua vida."
+        ],
+        "note": "Catálogo em desenvolvimento. As experiências serão incorporadas progressivamente conforme sua disponibilidade e validação."
+      },
+      "s03": {
+        "label": "03. Aprender fazendo",
+        "title": "Descobrir algo por conta própria muda a forma de compreendê-lo.",
+        "paras": [
+          "Em Revela, aprender não é apenas receber informações. É observar, experimentar, fazer perguntas, conversar e encontrar respostas.",
+          "Nossa proposta educativa se organiza em seis momentos:"
+        ],
+        "steps": [
+          {
+            "name": "Surpreender.",
+            "text": "Uma situação cotidiana nos convida a questionar o que sabemos."
+          },
+          {
+            "name": "Experimentar.",
+            "text": "Você interage, joga e toma decisões."
+          },
+          {
+            "name": "Descobrir.",
+            "text": "Você compreende algo que antes não era evidente."
+          },
+          {
+            "name": "Compreender.",
+            "text": "Você explora por que acontece e quais são as consequências."
+          },
+          {
+            "name": "Aplicar.",
+            "text": "Você incorpora ferramentas úteis para o cotidiano."
+          },
+          {
+            "name": "Continuar.",
+            "text": "Você encontra novas oportunidades de seguir aprendendo."
+          }
+        ],
+        "closing": "Cada experiência busca conectar a descoberta a uma habilidade prática."
+      },
+      "s04": {
+        "label": "04. Revela para todos",
+        "title": "Compreender não deveria ser um privilégio.",
+        "paras": [
+          "Revela foi pensado para pessoas de diferentes gerações, capacidades, níveis de escolaridade e experiências com a tecnologia.",
+          "Desenhamos as atividades considerando diferentes formas de aprender, com atenção especial a quem enfrenta maiores barreiras para acessar, usar e compreender informações e ferramentas digitais.",
+          "Nossa proposta inclui:"
+        ],
+        "list": [
+          "Linguagem clara e situações cotidianas.",
+          "Experiências físicas que não exigem conhecimentos técnicos.",
+          "Materiais visuais, sonoros e manipuláveis.",
+          "Atividades individuais, coletivas e intergeracionais.",
+          "Alternativas que não dependem de conexão permanente à internet.",
+          "Recursos acessíveis e apoio conforme as necessidades de cada comunidade."
+        ],
+        "closing": "Trabalhamos para que participar de Revela não dependa de ter um celular inteligente, uma conta pessoal ou experiência prévia com tecnologia."
+      },
+      "s05": {
+        "label": "05. Uma experiência, muitas formas de chegar",
+        "title": "Revela se adapta ao seu espaço.",
+        "paras": [
+          "Os seis temas definem o que aprender. As 18 experiências são as atividades. Os formatos são maneiras de reuni-las e levá-las às pessoas.",
+          "Uma estação pode receber várias experiências. Selecionamos e adaptamos conteúdos ao público, espaço, tempo e recursos disponíveis."
+        ],
+        "formats": [
+          {
+            "name": "Revela em uma caixa",
+            "tagline": "Materiais para aprender em qualquer lugar",
+            "paras": [
+              "Uma caixa reutilizável que permite à instituição organizar atividades educativas sem depender de uma instalação da Precisar.",
+              "Cada módulo inclui jogos, objetos manipuláveis, cartões, cartazes dobráveis e situações cotidianas, além de guias, alternativas acessíveis, materiais reproduzíveis e instrumentos de avaliação.",
+              "Os módulos poderão ser combinados, atualizados e eventualmente emprestados. O uso sem conexão é prioritário."
+            ],
+            "status": "Formato em desenvolvimento."
+          },
+          {
+            "name": "Revela Essencial",
+            "tagline": "Uma instalação compacta para aproximar a aprendizagem",
+            "paras": [
+              "Ideal para apresentar um tema com um percurso breve e atividades individuais ou acompanhadas.",
+              "Pensada para bibliotecas, feiras, escolas e espaços comunitários. Pode incluir materiais manipuláveis e recursos para continuar aprendendo."
+            ]
+          },
+          {
+            "name": "Revela Experiência",
+            "tagline": "Um percurso participativo por diferentes experiências",
+            "paras": [
+              "Conecta várias perguntas educativas em um espaço. Os participantes exploram estações, comparam resultados e compartilham aprendizagens.",
+              "Pensado para municípios, universidades, centros culturais e empresas. Permite visitas guiadas, oficinas e atividades coletivas."
+            ]
+          },
+          {
+            "name": "Revela Imersivo",
+            "tagline": "Um espaço de aprendizagem e conversa",
+            "paras": [
+              "Percurso amplo que combina experimentação individual e trabalho coletivo. Os participantes conectam temas, resolvem missões e compartilham conclusões.",
+              "Pensado para exposições de maior duração e programas territoriais. Pode incluir recursos sensoriais e audiovisuais adicionais quando úteis à aprendizagem."
+            ]
+          },
+          {
+            "name": "Revela al toque",
+            "tagline": "A aprendizagem continua",
+            "paras": [
+              "A futura plataforma precisar.net/revela oferecerá jogos, simulações e materiais baixáveis para continuar aprendendo de qualquer lugar.",
+              "Também servirá de suporte às estações digitais, facilitando a reutilização e atualização dos conteúdos."
+            ],
+            "status": "Em desenvolvimento."
+          }
+        ]
+      },
+      "s06": {
+        "label": "06. Mais que uma instalação",
+        "title": "Uma experiência pode ser o começo de muitas outras.",
+        "paras": [
+          "Revela busca gerar aprendizagens que permaneçam depois de cada visita.",
+          "Por isso, nossas propostas podem incluir atividades preparatórias, oficinas, conversas, formação de facilitadores e recursos para continuar aprendendo.",
+          "As instituições interessadas podem combinar diferentes experiências e modalidades:"
+        ],
+        "list": [
+          "Percursos livres ou acompanhados.",
+          "Atividades educativas e oficinas.",
+          "Jogos e missões colaborativas.",
+          "Encontros intergeracionais.",
+          "Conversas e espaços de reflexão.",
+          "Formação de docentes e facilitadores comunitários.",
+          "Materiais e atividades para continuar em casa.",
+          "Instalações vinculadas a programas educativos e culturais.",
+          "Edições adaptadas às necessidades de cada comunidade."
+        ]
+      },
+      "s07": {
+        "label": "07. Revela na sua comunidade",
+        "title": "Cada território tem suas próprias perguntas.",
+        "paras": [
+          "As pessoas não usam a tecnologia da mesma forma nem enfrentam os mesmos desafios.",
+          "Por isso, Revela propõe trabalhar com comunidades e instituições anfitriãs para identificar necessidades e selecionar as experiências mais pertinentes.",
+          "Podemos abordar diferentes áreas:"
+        ],
+        "list": [
+          "Informação, mídia e confiança.",
+          "Inteligência artificial e algoritmos.",
+          "Privacidade e segurança digital.",
+          "Atenção e bem-estar digital.",
+          "Criatividade e participação.",
+          "Autonomia e cidadania digital."
+        ],
+        "closing": "As experiências podem ser combinadas em percursos temáticos, atividades educativas e propostas adaptadas a diferentes gerações."
+      },
+      "s08": {
+        "label": "08. Multiplicar a aprendizagem",
+        "title": "O conhecimento cresce quando é compartilhado.",
+        "paras": [
+          "Revela propõe desenvolver recursos e formação para docentes, bibliotecários, educadores, organizações sociais e facilitadores comunitários.",
+          "O objetivo é que as comunidades possam incorporar as experiências às próprias atividades, adaptá-las aos seus contextos e continuar aprendendo com autonomia.",
+          "Trabalhamos rumo a um modelo de materiais reutilizáveis, recursos educativos abertos e acompanhamento metodológico."
+        ]
+      },
+      "s09": {
+        "label": "09. Continue descobrindo",
+        "title": "Uma pergunta pode levar a outra.",
+        "paras": [
+          "Revela faz parte do ecossistema educativo da Precisar."
+        ],
+        "links": [
+          {
+            "name": "Onda.",
+            "text": "Um assistente educativo em desenvolvimento para explorar perguntas e situações relacionadas à informação e à tecnologia.",
+            "href": "https://onda.precisar.net"
+          },
+          {
+            "name": "Saberes.",
+            "text": "Recursos educativos para aprender, refletir e desenvolver novas capacidades.",
+            "href": "/saberes"
+          },
+          {
+            "name": "Precisando.",
+            "text": "Artigos, pesquisas e conversas para compreender as mudanças que transformam nossa sociedade.",
+            "href": "/precisando"
+          }
+        ],
+        "closing": "Descubra novas formas de aprender no seu ritmo."
+      },
+      "s10": {
+        "label": "10. Escutar para compreender",
+        "title": "O que você gostaria de compreender melhor?",
+        "paras": [
+          "Nem toda pergunta sobre tecnologia tem uma resposta simples. E nem todas as pessoas enfrentam os mesmos desafios.",
+          "Na Precisar, acreditamos que escutar é fundamental para desenhar melhores experiências educativas.",
+          "Revela contempla espaços de participação voluntária para conhecer perguntas, inquietações e necessidades relacionadas à nossa vida digital.",
+          "Essas contribuições orientarão novos conteúdos, melhorarão as atividades e gerarão conhecimento sobre as necessidades das comunidades, respeitando a privacidade das pessoas."
+        ]
+      },
+      "s11": {
+        "label": "11. Aprender, avaliar e melhorar",
+        "title": "Não queremos apenas chegar a mais pessoas. Queremos que mais pessoas compreendam.",
+        "paras": [
+          "Revela incorpora uma proposta de avaliação para conhecer as aprendizagens geradas pelas experiências, as dificuldades dos participantes e as ferramentas que podem aplicar depois.",
+          "Queremos conhecer a capacidade das pessoas de interpretar informações, compreender processos tecnológicos, avaliar fontes, usar inteligência artificial com senso crítico e tomar decisões com autonomia.",
+          "A avaliação permitirá melhorar progressivamente as experiências e compartilhar aprendizados com outras instituições."
+        ]
+      },
+      "s12": {
+        "label": "12. Leve Revela ao seu espaço",
+        "title": "Vamos construir juntos novas experiências de aprendizagem.",
+        "paras": [
+          "Revela é voltado a bibliotecas, municípios, instituições de ensino, universidades, centros culturais, empresas, fundações e organizações da sociedade civil.",
+          "Trabalhamos com cada instituição para definir uma proposta de implementação coerente com suas necessidades."
+        ],
+        "steps": [
+          {
+            "name": "Escutamos.",
+            "text": "Conhecemos sua comunidade, seus objetivos e o espaço disponível."
+          },
+          {
+            "name": "Desenhamos.",
+            "text": "Selecionamos experiências e atividades pertinentes."
+          },
+          {
+            "name": "Implementamos.",
+            "text": "Organizamos os conteúdos, materiais, facilitação e percurso acordados."
+          },
+          {
+            "name": "Aprendemos.",
+            "text": "Recolhemos resultados e oportunidades de melhoria."
+          }
+        ],
+        "closing": "Entre em contato com a Precisar para conhecer as possibilidades de colaboração.",
+        "button": "Leve Revela ao seu espaço"
+      },
+      "s13": {
+        "label": "13. Junte-se a Revela",
+        "title": "Compreender é uma tarefa compartilhada.",
+        "paras": [
+          "Buscamos colaborar com instituições educativas, organizações sociais, fundações, empresas, pesquisadores, artistas, designers e especialistas interessados em ampliar oportunidades de aprendizagem.",
+          "Queremos desenvolver experiências criativas, acessíveis e sustentáveis que permitam a mais pessoas compreender informações e aproveitar tecnologias.",
+          "As parcerias podem contribuir para novas experiências, sua implementação territorial, formação de facilitadores e distribuição de recursos educativos.",
+          "Tudo isso respeitando a independência editorial e educativa da Precisar."
+        ],
+        "button": "Colabore com Revela"
+      },
+      "closing": {
+        "title": "Revela. Torne visível o invisível.",
+        "desc": "Experiências interativas para compreender nossa vida digital.",
+        "by": "Uma iniciativa da Precisar.",
+        "motto": "Menos ruído, mais senso crítico."
+      }
     }
   },
   "programsFuncionarios": {

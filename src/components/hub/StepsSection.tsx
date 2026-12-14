@@ -4,19 +4,19 @@ const steps = [
   {
     n: 1,
     title: "Elige tu formato",
-    body: "Pixel, Vector o Holo según tu espacio, duración y objetivos.",
+    body: "Revela Esencial, Revela Experiencia o Revela Inmersivo según tu espacio, duración y objetivos.",
     accent: true,
   },
   {
     n: 2,
     title: "Cuéntanos tu contexto",
-    body: "Indica el evento, para quién es y dónde será. Cuántos más detalles compartas, mejor el resultado.",
+    body: "Indica el evento, para quién es y dónde será. Cuantos más detalles compartas, mejor el resultado.",
     accent: false,
   },
   {
     n: 3,
     title: "Co-creamos juntos",
-    body: "Afinamos contenidos, montaje y cronograma. Tú no instalas nada, nosotros nos encargamos del impacto.",
+    body: "Afinamos contenidos, montaje y cronograma. Acordamos el montaje, la facilitación y la evaluación.",
     accent: false,
   },
 ];

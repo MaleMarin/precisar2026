@@ -87,12 +87,12 @@ export function FormatosGrid() {
         <FormatCard
           tier="Básico"
           tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
-          title="PIXEL · Para espacios reducidos"
+          title="Revela Esencial · Para espacios reducidos"
           specs={[
             { label: "Espacio", value: "8 a 12 m²" },
             { label: "Instalación", value: "45 a 60 min" },
             { label: "Duración", value: "1 a 3 días" },
-            { label: "Audiencia", value: "50 a 100 / día" },
+            { label: "Capacidad diaria estimada", value: "50 a 100 / día" },
           ]}
           includes={[
             "2 carteles temáticos",
@@ -104,15 +104,15 @@ export function FormatosGrid() {
           featured
           tier="Estándar"
           tierStyle={{ backgroundColor: "var(--brand-flame)", color: "var(--brand-on-flame)" }}
-          title="VECTOR · Para eventos medianos"
+          title="Revela Experiencia · Para eventos medianos"
           specs={[
             { label: "Espacio", value: "15 a 25 m²" },
             { label: "Instalación", value: "2 a 3 horas" },
             { label: "Duración", value: "3 días a 2 semanas" },
-            { label: "Audiencia", value: "100 a 300 / día" },
+            { label: "Capacidad diaria estimada", value: "100 a 300 / día" },
           ]}
           includes={[
-            "3 carteles: algoritmos, desinformación (integridad informativa), bots",
+            "3 carteles: algoritmos, desinformación e integridad informativa, bots",
             "3 pantallas de animación en muro",
             "3 estaciones táctiles interactivas",
             "Experiencias para debate (opcional)",
@@ -121,15 +121,15 @@ export function FormatosGrid() {
         <FormatCard
           tier="Completo"
           tierStyle={{ backgroundColor: "#1a1d26", color: "#A0A0A0" }}
-          title="HOLO · Para instalaciones duraderas"
+          title="Revela Inmersivo · Para instalaciones duraderas"
           specs={[
             { label: "Espacio", value: "30 a 50 m²" },
             { label: "Instalación", value: "4 a 6 horas" },
             { label: "Duración", value: "2 semanas a permanente" },
-            { label: "Audiencia", value: "200 a 500 / día" },
+            { label: "Capacidad diaria estimada", value: "200 a 500 / día" },
           ]}
           includes={[
-            "6 carteles visuales frontales y laterales",
+            "6 carteles visuales previstos; distribución de paneles por confirmar",
             "3 animaciones de video con datos y narrativas",
             "4 aplicaciones interactivas co-diseñadas",
             "Zona central para debate y actividades guiadas",
