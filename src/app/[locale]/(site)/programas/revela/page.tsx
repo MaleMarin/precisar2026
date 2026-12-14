@@ -74,9 +74,9 @@ function InstallationView({index}:{index:number}) {
     {box(x-4,y-2,w+8,16,5,"#8da7b5","#698b9f","#d6e0e3")}
     {box(x,y,w,6,105,"#023661","#315d78","#7497aa")}
     {poly([[x+3,y+6,5],[x+w-3,y+6,5],[x+w-3,y+6,100],[x+3,y+6,100]],"#f6f2e9")}
-    {poly([[x+3,y+6,76],[x+w-3,y+6,76],[x+w-3,y+6,100],[x+3,y+6,100]],kind===1?"#023661":"#db5227")}
-    {kind===1?<>{poly([[x+7,y+6,29],[x+w-7,y+6,29],[x+w-7,y+6,70],[x+7,y+6,70]],"#023661")}{poly([[x+10,y+6,32],[x+w-10,y+6,32],[x+w-10,y+6,67],[x+10,y+6,67]],"#b8d5e0")}{poly([[x+12,y+6,35],[x+w-12,y+6,35],[x+w-12,y+6,45],[x+12,y+6,45]],"#db5227")}</>:<>
-      {poly([[x+7,y+6,44],[x+w-7,y+6,44],[x+w-7,y+6,70],[x+7,y+6,70]],kind===2?"#c1d7df":"#e5a98f")}
+    {poly([[x+3,y+6,76],[x+w-3,y+6,76],[x+w-3,y+6,100],[x+3,y+6,100]],kind===1?"#023661":"var(--revela-flame)")}
+    {kind===1?<>{poly([[x+7,y+6,29],[x+w-7,y+6,29],[x+w-7,y+6,70],[x+7,y+6,70]],"#023661")}{poly([[x+10,y+6,32],[x+w-10,y+6,32],[x+w-10,y+6,67],[x+10,y+6,67]],"#b8d5e0")}{poly([[x+12,y+6,35],[x+w-12,y+6,35],[x+w-12,y+6,45],[x+12,y+6,45]],"var(--revela-flame)")}</>:<>
+      {poly([[x+7,y+6,44],[x+w-7,y+6,44],[x+w-7,y+6,70],[x+7,y+6,70]],kind===2?"#c1d7df":"var(--revela-flame)")}
       {[18,25,32,38].map((z,i)=><g key={i}>{poly([[x+7,y+6,z],[x+w-7-i*2,y+6,z],[x+w-7-i*2,y+6,z+2],[x+7,y+6,z+2]],"#6d8a9c")}</g>)}
     </>}
   </g>;
@@ -85,7 +85,7 @@ function InstallationView({index}:{index:number}) {
     {box(x+7,y+4,14,14,48,"#023661","#315d78","#9dbbca")}
     {box(x,y,28,21,63,"#023661","#315d78","#e5edf0")}
     {poly([[x+3,y+21,43],[x+25,y+21,43],[x+25,y+21,60],[x+3,y+21,60]],"#b5d8e5")}
-    {poly([[x+6,y+21,45],[x+22,y+21,45],[x+22,y+21,50],[x+6,y+21,50]],"#db5227")}
+    {poly([[x+6,y+21,45],[x+22,y+21,45],[x+22,y+21,50],[x+6,y+21,50]],"var(--revela-flame)")}
   </g>;
   const person=(x:number,y:number,coat:string,scale=1)=>{
     const [px,py]=point(x,y);
@@ -116,8 +116,8 @@ function InstallationView({index}:{index:number}) {
       {poly([[cfg.w,0,0],[cfg.w,cfg.d,0],[cfg.w,cfg.d,-7],[cfg.w,0,-7]],"#829eae")}
       {cfg.panels.map(([x,y,w,k],i)=><g key={i}>{panel(x,y,w,k)}</g>)}
       {cfg.stations.map(([x,y],i)=><g key={i}>{station(x,y)}</g>)}
-      {index===2&&<g>{box(82,83,53,39,27,"#023661","#315d78","#d9e4e8")}{box(78,130,60,12,19,"#db5227","#a33616","#efb49d")}{box(66,85,12,40,19,"#db5227","#a33616","#efb49d")}{box(139,85,12,40,19,"#db5227","#a33616","#efb49d")}</g>}
-      {cfg.people.map(([x,y],i)=><g key={i}>{person(x,y,["#db5227","#527c91","#d1a58c"][i],.91)}</g>)}
+      {index===2&&<g>{box(82,83,53,39,27,"#023661","#315d78","#d9e4e8")}{box(78,130,60,12,19,"var(--revela-flame)","var(--revela-flame)","var(--revela-flame)")}{box(66,85,12,40,19,"var(--revela-flame)","var(--revela-flame)","var(--revela-flame)")}{box(139,85,12,40,19,"var(--revela-flame)","var(--revela-flame)","var(--revela-flame)")}</g>}
+      {cfg.people.map(([x,y],i)=><g key={i}>{person(x,y,["var(--revela-flame)","#527c91","#d1a58c"][i],.91)}</g>)}
     </g>
   </svg>;
 }
@@ -127,21 +127,24 @@ function FormatPlan({index}:{index:number}) {
     <rect width="320" height="205" rx="3" fill="#e4ebed"/>
     {index<3?<><path d="M30 185V20H290V185H200M120 185H30" fill="#f5f2ec" stroke="#8da9ba" strokeWidth="2" strokeDasharray="5 4"/>
       {Array.from({length:index===0?2:index===1?3:6},(_,i)=>{const x=index===2&&i>2?(i===3?30:i===4?278:130):48+i*78;const y=index===2&&i>2?(i===5?163:95):30;return <rect key={i} x={x} y={y} width={index===2&&(i===3||i===4)?12:65} height={index===2&&(i===3||i===4)?48:10} rx="1" fill="#023661"/>})}
-      {Array.from({length:index===0?1:3},(_,i)=><rect key={i} x={index===0?130:55+i*83} y="48" width="46" height="23" rx="2" fill="#db5227"/>)}
+      {Array.from({length:index===0?1:3},(_,i)=><rect key={i} x={index===0?130:55+i*83} y="48" width="46" height="23" rx="2" fill="var(--revela-flame)"/>)}
       {Array.from({length:index===0?2:index===1?3:4},(_,i)=>{const x=index===0?65+i*145:index===1?48+i*83:i%2===0?55:220;const y=index===2&&i>=2?130:88;return <g key={i}><rect x={x} y={y} width="45" height="40" rx="3" fill="#023661"/><rect x={x+7} y={y+7} width="31" height="19" rx="2" fill="#c2dce8"/></g>})}
-      {index===2?<><circle cx="160" cy="120" r="47" fill="#cbdce6" stroke="#023661"/>{[0,60,120,180,240,300].map(a=><rect key={a} x="153" y="77" width="14" height="10" rx="2" fill="#db5227" transform={"rotate("+a+" 160 120)"}/>)}</>:index===1?<rect x="105" y="145" width="110" height="26" rx="4" fill="#cbdce6" stroke="#023661"/>:null}
-      <path d="M160 195v-34m-6 8 6-8 6 8" stroke="#db5227" strokeWidth="2" fill="none"/>
-    </>:index===3?<><rect x="36" y="20" width="248" height="165" rx="8" fill="#023661"/><rect x="44" y="28" width="232" height="149" rx="4" fill="#f5f2ec"/><rect x="52" y="36" width="105" height="62" fill="#cbdce6"/><rect x="164" y="36" width="104" height="62" fill="#d8e3e9"/><rect x="52" y="105" width="105" height="64" fill="#db5227"/><rect x="164" y="105" width="104" height="64" fill="#023661"/>{[0,1,2].map(i=><rect key={i} x={70+i*8} y={48+i*4} width="55" height="33" rx="2" fill={["#023661","#db5227","#f5f2ec"][i]} stroke="#023661"/>)}<circle cx="230" cy="66" r="17" fill="#db5227"/><rect x="174" y="45" width="31" height="36" fill="none" stroke="#023661" strokeWidth="3"/><rect x="83" y="114" width="43" height="46" fill="#f5f2ec"/><path d="M90 125h29m-29 8h29m-29 8h22" stroke="#023661" strokeWidth="2"/><rect x="190" y="117" width="52" height="38" rx="3" fill="#cbdce6"/><path d="M210 124l15 12-15 12z" fill="#023661"/></>:<><rect x="35" y="25" width="203" height="130" rx="5" fill="#023661"/><rect x="44" y="34" width="185" height="111" fill="#f5f2ec"/><rect x="65" y="49" width="142" height="16" fill="#db5227"/>{[0,1,2].map(i=><rect key={i} x={60+i*51} y="80" width="45" height="45" rx="3" fill="#cbdce6"/>)}<path d="M120 155v18h-30m30 0h30" stroke="#023661" strokeWidth="5"/><rect x="220" y="75" width="61" height="110" rx="8" fill="#023661"/><rect x="226" y="83" width="49" height="90" rx="3" fill="#f5f2ec"/><rect x="232" y="94" width="37" height="15" fill="#db5227"/><rect x="232" y="118" width="37" height="20" fill="#cbdce6"/><rect x="232" y="143" width="37" height="20" fill="#cbdce6"/></>}
+      {index===2?<><circle cx="160" cy="120" r="47" fill="#cbdce6" stroke="#023661"/>{[0,60,120,180,240,300].map(a=><rect key={a} x="153" y="77" width="14" height="10" rx="2" fill="var(--revela-flame)" transform={"rotate("+a+" 160 120)"}/>)}</>:index===1?<rect x="105" y="145" width="110" height="26" rx="4" fill="#cbdce6" stroke="#023661"/>:null}
+      <path d="M160 195v-34m-6 8 6-8 6 8" stroke="var(--revela-flame)" strokeWidth="2" fill="none"/>
+    </>:index===3?<><rect x="36" y="20" width="248" height="165" rx="8" fill="#023661"/><rect x="44" y="28" width="232" height="149" rx="4" fill="#f5f2ec"/><rect x="52" y="36" width="105" height="62" fill="#cbdce6"/><rect x="164" y="36" width="104" height="62" fill="#d8e3e9"/><rect x="52" y="105" width="105" height="64" fill="var(--revela-flame)"/><rect x="164" y="105" width="104" height="64" fill="#023661"/>{[0,1,2].map(i=><rect key={i} x={70+i*8} y={48+i*4} width="55" height="33" rx="2" fill={["#023661","var(--revela-flame)","#f5f2ec"][i]} stroke="#023661"/>)}<circle cx="230" cy="66" r="17" fill="var(--revela-flame)"/><rect x="174" y="45" width="31" height="36" fill="none" stroke="#023661" strokeWidth="3"/><rect x="83" y="114" width="43" height="46" fill="#f5f2ec"/><path d="M90 125h29m-29 8h29m-29 8h22" stroke="#023661" strokeWidth="2"/><rect x="190" y="117" width="52" height="38" rx="3" fill="#cbdce6"/><path d="M210 124l15 12-15 12z" fill="#023661"/></>:<><rect x="35" y="25" width="203" height="130" rx="5" fill="#023661"/><rect x="44" y="34" width="185" height="111" fill="#f5f2ec"/><rect x="65" y="49" width="142" height="16" fill="var(--revela-flame)"/>{[0,1,2].map(i=><rect key={i} x={60+i*51} y="80" width="45" height="45" rx="3" fill="#cbdce6"/>)}<path d="M120 155v18h-30m30 0h30" stroke="#023661" strokeWidth="5"/><rect x="220" y="75" width="61" height="110" rx="8" fill="#023661"/><rect x="226" y="83" width="49" height="90" rx="3" fill="#f5f2ec"/><rect x="232" y="94" width="37" height="15" fill="var(--revela-flame)"/><rect x="232" y="118" width="37" height="20" fill="#cbdce6"/><rect x="232" y="143" width="37" height="20" fill="#cbdce6"/></>}
   </svg>;
 }
 function TopicIcon({ index }: { index: number }) {
-  return <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.topicIcon}>
-    {index === 0 ? <><rect x="5" y="8" width="38" height="31" rx="2"/><path d="M5 30l12-11 8 7 8-12 10 16"/><path d="M13 4v10M35 34v10"/></> :
-     index === 1 ? <><circle cx="8" cy="24" r="4"/><circle cx="39" cy="10" r="4"/><circle cx="39" cy="24" r="4"/><circle cx="39" cy="38" r="4"/><path d="M12 24h10m0 0V10h13M22 24h13m-13 0v14h13"/></> :
-     index === 2 ? <><rect x="6" y="6" width="36" height="36" rx="3"/><path d="M24 11v26M11 24h26M15 15l18 18m0-18L15 33"/><circle cx="24" cy="24" r="7" fill="currentColor"/></> :
-     index === 3 ? <><rect x="8" y="19" width="32" height="24" rx="3"/><path d="M16 19v-7a8 8 0 0 1 16 0v7M24 28v7"/><circle cx="24" cy="27" r="2"/></> :
-     index === 4 ? <><circle cx="24" cy="24" r="18"/><path d="M24 12v13l8 5M7 7l5 5M36 12l5-5"/></> :
-     <><path d="M24 5v38M5 24h38M10 10l28 28M38 10L10 38"/><circle cx="24" cy="24" r="9" fill="currentColor"/></>}
+  const icons = [
+    <g key="news"><path d="M4 7H2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v14a2 2 0 0 1-2 2"/><path d="M8 7h10M8 11h10M8 15h4M8 18h4M15 15h3M15 18h3"/></g>,
+    <g key="filter"><path d="M3 6h18M6 12h12M10 18h4"/></g>,
+    <g key="ai"><path d="M12 18V5a3 3 0 0 0-5.7-1.3A3.7 3.7 0 0 0 4 10.5a4 4 0 0 0 1.5 7.2A3.3 3.3 0 0 0 12 18ZM8 7c0 2-1 3-3 4M8 15c0-2 1-3 4-3M12 6h5l2-2M12 12h6M12 18h5l2 2"/><circle cx="20" cy="3" r="1"/><circle cx="20" cy="12" r="1"/><circle cx="20" cy="21" r="1"/></g>,
+    <g key="privacy"><path d="M12 22c5-2.3 8-5.5 8-11V5l-8-3-8 3v6c0 5.5 3 8.7 8 11Z"/><path d="m9 12 2 2 4-4"/></g>,
+    <g key="attention"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></g>,
+    <g key="participation"><path d="M8 16H3l1.5-3A7 7 0 0 1 3 9V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M10 20h7l4 2-1-4a2 2 0 0 0 1-2v-4a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2Z"/></g>
+  ];
+  return <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={styles.topicIcon}>
+    {icons[index] ?? icons[0]}
   </svg>;
 }
 
