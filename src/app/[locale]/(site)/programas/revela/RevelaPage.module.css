@@ -1,5 +1,5 @@
 /* Revela: a single, legible editorial journey. Institutional blue, cream and flame. */
-.page{--revela-blue:#023661;--revela-deep:#012b4d;--revela-mid:#0d3f6b;--revela-cream:#f5f2ec;--revela-ink:#023661;--revela-flame:#db5227;--revela-link:#a33616;color:var(--revela-ink);background:var(--revela-cream);min-width:0}
+.page{--revela-blue:var(--brand-navy,#023661);--revela-deep:#012b4d;--revela-mid:#0d3f6b;--revela-cream:#f5f2ec;--revela-ink:#023661;--revela-flame:var(--brand-flame,#ff4b0b);--revela-link:var(--brand-flame-text,#a63d1e);color:var(--revela-ink);background:var(--revela-cream);min-width:0}
 .page *{box-sizing:border-box}
 .inner{max-width:72rem;margin-inline:auto;min-width:0}
 .hero,.chapter,.resources{padding:clamp(2.5rem,5vw,5rem) clamp(1.25rem,5vw,4rem)}
@@ -48,7 +48,7 @@
 .topicGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
 .topic{background:var(--revela-cream);color:var(--revela-blue);border-top:4px solid var(--revela-flame);padding:clamp(1.1rem,2.7vw,1.8rem);border-radius:3px;min-width:0}
 .topicHeader{display:flex;align-items:center;gap:.9rem}
-.topicIcon{width:44px;height:44px;flex-shrink:0;color:var(--revela-link)}
+.topicIcon{width:44px;height:44px;flex-shrink:0;color:var(--revela-flame)}
 .topicLabel{color:var(--revela-link);margin:0 0 .2rem;font-size:.75rem;letter-spacing:.055em}
 .topic h3{font-size:clamp(1.45rem,2.6vw,2.15rem);font-weight:800;margin:0}
 .topicQuestion{font-weight:700;margin:1rem 0 .45rem}
