@@ -2,7 +2,7 @@
 
 /* Acento eje: charcoal */
 .tabsAccent {
-  --mediatica-accent: var(--navy-700);
+  --mediatica-accent: var(--brand-charcoal);
 }
 
 .bodySection {

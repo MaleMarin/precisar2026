@@ -131,7 +131,7 @@
 }
 
 .workshopEyebrowOnDark {
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
 }
 
 .workshopTitle {
@@ -269,7 +269,7 @@
 }
 
 .modCardDark .modNum {
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
 }
 
 .modTitle {

@@ -63,7 +63,7 @@ export function SaberesRecorridoClient() {
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <a
                 href="#recursos"
-                className="inline-flex border border-[var(--fg)] bg-[var(--navy-800)] px-6 py-3.5 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[var(--bg)] transition-opacity hover:opacity-90"
+                className="inline-flex border border-[var(--fg)] bg-[var(--fg)] px-6 py-3.5 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[var(--bg)] transition-opacity hover:opacity-90"
               >
                 Ver destacados
               </a>
@@ -153,7 +153,7 @@ export function SaberesRecorridoClient() {
       </section>
 
       {/* Cierre */}
-      <section className="border-t border-[var(--border)] bg-[var(--navy-800)] py-16 text-[var(--bg)] md:py-20">
+      <section className="border-t border-[var(--border)] bg-[var(--fg)] py-16 text-[var(--bg)] md:py-20">
         <div className="prec-container flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <p className="max-w-lg font-[family-name:var(--font-display)] text-xl font-medium leading-snug md:text-2xl">
             ¿Seguimos en otra sala del sitio?

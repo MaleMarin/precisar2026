@@ -6,7 +6,7 @@
 .page {
   min-inline-size: 0;
   max-inline-size: 100%;
-  --program-hero-from: var(--navy-800);
+  --program-hero-from: #023661;
   /* Misma escala que titulares de sesión en home (MotionStackPanels .stackPanelLeftTitle). */
   --program-title-size: var(--type-display-size, var(--stack-panel-title-size));
   --program-title-maxw: min(100%, var(--type-display-measure, 56rem));
@@ -22,23 +22,23 @@
 }
 
 .page[data-program="hub"] {
-  --program-hero-from: var(--navy-700);
+  --program-hero-from: #3f3a42;
 }
 
 .page[data-program="aprender"] {
-  --program-hero-from: var(--navy-800);
+  --program-hero-from: #023661;
 }
 
 .page[data-program="funcionarios"] {
-  --program-hero-from: var(--navy-800);
+  --program-hero-from: #023661;
 }
 
 .page[data-program="pensamiento"] {
-  --program-hero-from: var(--navy-700);
+  --program-hero-from: #3f3a42;
 }
 
 .page[data-program="leer-noticias"] {
-  --program-hero-from: var(--navy-700);
+  --program-hero-from: #3f3a42;
 }
 
 .visuallyHidden {
@@ -78,7 +78,7 @@
   align-items: flex-end;
   justify-content: center;
   padding: 80px 48px;
-  background: linear-gradient(135deg, var(--program-hero-from) 0%, var(--surface-dark, var(--navy-900)) 55%, var(--surface-dark, var(--navy-900)) 100%);
+  background: linear-gradient(135deg, var(--program-hero-from) 0%, var(--surface-dark, #1a1d26) 55%, var(--surface-dark, #1a1d26) 100%);
   color: #fff;
   overflow: hidden;
 }
@@ -105,7 +105,7 @@
   font-weight: 400;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
 }
 
 .heroTitle {
@@ -157,7 +157,7 @@
   font-size: clamp(80px, 12vw, 140px);
   font-weight: 800;
   line-height: 0.95;
-  color: color-mix(in oklab, var(--accent-on-dark) 38%, transparent);
+  color: rgba(255, 75, 11, 0.15);
   letter-spacing: -0.035em;
 }
 
@@ -261,7 +261,7 @@
 
 /* ─── Secciones ritmo oscuro / crema ─── */
 .sectionDark {
-  background: var(--surface-dark, var(--navy-900));
+  background: var(--surface-dark, #1a1d26);
   color: #fff;
 }
 

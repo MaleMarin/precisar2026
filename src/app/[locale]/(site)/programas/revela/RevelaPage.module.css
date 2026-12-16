@@ -10,7 +10,7 @@
 }
 
 .dark {
-  background: var(--navy-900);
+  background: var(--surface-dark);
   color: #f5f2ec;
 }
 
@@ -52,7 +52,7 @@
 
 .dark .label,
 .navy .label {
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
 }
 
 .flame .label {
@@ -187,7 +187,7 @@
 }
 
 .dark .card {
-  background: var(--navy-900);
+  background: var(--surface-dark);
 }
 
 .navy .card {
@@ -323,5 +323,5 @@
   font-size: 12px !important;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
 }

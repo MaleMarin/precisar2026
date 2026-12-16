@@ -61,12 +61,12 @@
 }
 
 .bandNavy {
-  background: linear-gradient(165deg, color-mix(in oklab, var(--navy) 96%, var(--navy-900)) 0%, var(--navy) 100%);
+  background: linear-gradient(165deg, color-mix(in oklab, var(--navy) 96%, #000) 0%, var(--navy) 100%);
   color: #fff;
 }
 
 .bandVoid {
-  background: var(--surface-dark, var(--navy-900));
+  background: var(--surface-dark, #1a1d26);
   color: #fff;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   /* Separa del bloque claro anterior y del pie: franja con fondo #faf8f5 del .page */

@@ -159,7 +159,7 @@
   aspect-ratio: 4 / 5;
   border-radius: 22px;
   overflow: hidden;
-  background: var(--surface-dark, var(--navy-900));
+  background: var(--surface-dark, #1a1d26);
   box-shadow: 0 22px 64px rgba(0, 0, 0, 0.4);
 }
 
@@ -371,7 +371,7 @@
 .stepDivider {
   border: none;
   height: 1px;
-  background: rgba(1, 27, 48, 0.06);
+  background: rgba(0, 0, 0, 0.06);
   margin: 16px 0;
 }
 

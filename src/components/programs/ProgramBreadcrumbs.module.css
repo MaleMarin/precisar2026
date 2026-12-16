@@ -1,7 +1,7 @@
 .nav {
   position: relative;
   z-index: 2;
-  background: var(--surface-dark, var(--navy-900));
+  background: var(--surface-dark, #1a1d26);
   border-bottom: 1px solid rgba(245, 242, 236, 0.08);
   padding: 0.65rem var(--gutter);
 }

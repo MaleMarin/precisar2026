@@ -43,11 +43,11 @@
 }
 
 .toneCharcoal {
-  background: var(--navy-700);
+  background: var(--brand-charcoal);
 }
 
 .toneVoid {
-  background: var(--surface-dark, var(--navy-900));
+  background: var(--surface-dark, #1a1d26);
 }
 
 .heroGrid {

@@ -34,7 +34,7 @@ const eyebrowStyle = {
   fontSize: "11px",
   letterSpacing: "0.22em",
   textTransform: "uppercase" as const,
-  color: "var(--accent-on-dark)",
+  color: "var(--brand-flame)",
   margin: "0 0 1.5rem",
 };
 
@@ -84,7 +84,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "1fr 1fr",
             gap: "1px",
-            background: "rgba(1, 27, 48, 0.1)",
+            background: "rgba(10,12,18,0.1)",
             marginTop: "3rem",
             maxWidth: 720,
           }}
@@ -110,7 +110,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             display: "grid",
             gridTemplateColumns: "repeat(2,1fr)",
             gap: "1px",
-            background: "rgba(1, 27, 48, 0.1)",
+            background: "rgba(10,12,18,0.1)",
             marginTop: "1px",
             maxWidth: 720,
           }}
@@ -196,7 +196,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
 
       <section
         style={{
-          background: "var(--navy-900)",
+          background: "#1a1d26",
           padding: "clamp(3rem,6vw,5rem) clamp(2rem,6vw,4rem)",
         }}
       >
@@ -221,7 +221,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
             <div
               key={taller.id}
               style={{
-                background: "var(--navy-900)",
+                background: "#1a1d26",
                 padding: "2rem",
               }}
             >
@@ -231,7 +231,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
                   fontSize: "11px",
                   letterSpacing: "0.22em",
                   textTransform: "uppercase",
-                  color: "var(--accent-on-dark)",
+                  color: "var(--brand-flame)",
                   margin: "0 0 8px",
                 }}
               >
@@ -287,7 +287,7 @@ export default async function CiudadesPage({ params }: { params: Promise<{ local
                   >
                     <span
                       style={{
-                        color: "var(--accent-on-dark)",
+                        color: "var(--brand-flame)",
                         flexShrink: 0,
                         marginTop: "2px",
                       }}

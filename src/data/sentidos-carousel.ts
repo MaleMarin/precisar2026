@@ -74,7 +74,7 @@ export function sentidoCarouselAssets(slug: string): SentidoCarouselAssets {
   return (
     SENTIDOS_CAROUSEL[slug] ?? {
       bg: "",
-      fallback: "#0d3f6b",
+      fallback: "#3f3a42",
       cardGradient: "linear-gradient(180deg, rgba(240, 242, 246, 0.95) 0%, rgba(228, 234, 241, 0.93) 100%)",
       cardLabel: "Sentido digital",
     }

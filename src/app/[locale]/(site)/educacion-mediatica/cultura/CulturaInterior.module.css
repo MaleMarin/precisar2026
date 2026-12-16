@@ -2,7 +2,7 @@
 
 /* Acento eje: void (distinto de Comunicación / flame) */
 .tabsAccent {
-  --mediatica-accent: var(--navy-900);
+  --mediatica-accent: var(--brand-void);
 }
 
 .bodySection {

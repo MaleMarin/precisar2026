@@ -144,7 +144,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
 
-      <section aria-label={t("interactiveAria")} style={{ background: "var(--navy-900)" }}>
+      <section aria-label={t("interactiveAria")} style={{ background: "var(--surface-dark)" }}>
         <HubCylinder />
         <p className={styles.note}>{s02.note}</p>
       </section>

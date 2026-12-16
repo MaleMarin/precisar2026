@@ -13,7 +13,7 @@
 
 /* Paleta fija Precisar 2026 (imagen de marca) */
 .root {
-  --void: var(--surface-dark, #011b30);
+  --void: var(--surface-dark, #1a1d26);
   --navy: #023661;
   --charcoal: #3f3a42;
   --slate: #76828e;
@@ -343,7 +343,7 @@
 }
 
 .marqueeCloseCause {
-  color: var(--accent-on-dark);
+  color: var(--brand-flame);
   font-weight: 500;
 }
 

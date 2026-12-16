@@ -164,8 +164,8 @@ export function SiteHeader() {
     !isHome && "bg-[var(--bg)]/92 backdrop-blur-xl backdrop-saturate-150",
     /* No transparente puro: si no, se ve el --bg del body (#f0f2f6) y parece “franja blanca” sobre el hero. */
     navOnHero &&
-      "bg-[linear-gradient(165deg,rgba(2,54,97,0.92)_0%,rgba(1, 27, 48,0.9)_52%,rgba(1, 27, 48,0.86)_100%)] backdrop-blur-[10px]",
-    navHomeGlass && "border-white/10 bg-[rgba(1, 27, 48,0.92)] backdrop-blur-[12px]",
+      "bg-[linear-gradient(165deg,rgba(2,54,97,0.92)_0%,rgba(10,12,18,0.88)_52%,rgba(10,12,18,0.82)_100%)] backdrop-blur-[10px]",
+    navHomeGlass && "border-white/10 bg-[rgba(10,12,18,0.92)] backdrop-blur-[12px]",
   ]
     .filter(Boolean)
     .join(" ");
@@ -181,7 +181,7 @@ export function SiteHeader() {
   const barClass =
     navOnHero || navHomeGlass
       ? "h-px w-6 bg-white transition-transform duration-300 ease-out"
-      : "h-px w-6 bg-[var(--navy-800)] transition-transform duration-300 ease-out";
+      : "h-px w-6 bg-[var(--fg)] transition-transform duration-300 ease-out";
 
   const onDarkNav = navOnHero || navHomeGlass;
 
@@ -277,7 +277,7 @@ export function SiteHeader() {
                     height={72}
                     className={`${styles.navOndaIcon} ${styles.navOndaMarkImg}`}
                   />
-                  <span className={`${styles.navOndaNavBadge} ${navOnHero || navHomeGlass ? styles.navOndaNavBadgeOnDark : ""}`}>{tNav("botOndaNavBadge")}</span>
+                  <span className={styles.navOndaNavBadge}>{tNav("botOndaNavBadge")}</span>
                 </span>
               </a>
               <button
@@ -310,7 +310,7 @@ export function SiteHeader() {
                     height={72}
                     className={`${styles.navOndaIcon} ${styles.navOndaMarkImg}`}
                   />
-                  <span className={`${styles.navOndaNavBadge} ${navOnHero || navHomeGlass ? styles.navOndaNavBadgeOnDark : ""}`}>{tNav("botOndaNavBadge")}</span>
+                  <span className={styles.navOndaNavBadge}>{tNav("botOndaNavBadge")}</span>
                 </span>
               </a>
             </div>
@@ -321,7 +321,7 @@ export function SiteHeader() {
       {open ? (
         <>
           <div
-            className="fixed inset-0 z-[999] bg-[var(--navy-900)]/20 md:hidden"
+            className="fixed inset-0 z-[999] bg-black/20 md:hidden"
             aria-hidden="true"
             onClick={() => setOpen(false)}
           />
@@ -383,7 +383,7 @@ export function SiteHeader() {
                       onClick={() => switchLocale(loc)}
                       className={
                         locale === loc
-                          ? `${styles.navLocaleMenuBtn} rounded-sm border border-[var(--fg)] bg-[var(--navy-800)] px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--elevated)]`
+                          ? `${styles.navLocaleMenuBtn} rounded-sm border border-[var(--fg)] bg-[var(--fg)] px-3 py-2 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--elevated)]`
                           : `${styles.navLocaleMenuBtn} rounded-sm border border-[var(--border)] bg-[var(--elevated)] px-3 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--fg)] transition-colors hover:border-[var(--fg)]`
                       }
                       aria-current={locale === loc ? "true" : undefined}

@@ -523,11 +523,11 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
       <article
         className={`agendaAmiPage ${shell.page}`}
         data-program="ami-chile"
-        style={{ ["--program-hero-from" as string]: "var(--navy-900)" }}
+        style={{ ["--program-hero-from" as string]: "#1a1d26" }}
       >
         <header
           className={shell.hero}
-          style={{ background: "var(--navy-900)", minHeight: "auto", paddingTop: "clamp(7rem, 12vw, 9rem)" }}
+          style={{ background: "#1a1d26", minHeight: "auto", paddingTop: "clamp(7rem, 12vw, 9rem)" }}
         >
           <div className={shell.heroInner}>
             <p className={shell.heroEyebrow}>{t("heroEyebrow")}</p>
@@ -709,7 +709,7 @@ export default async function PropuestaPoliticaAlfabetizacionPage({ params }: { 
               {t("scenarios2030Title")}
             </h2>
             <div className="agendaAmi2030">
-              <div className="agendaAmi2030Col" style={{ background: "var(--navy-900)", color: "#f5f2ec" }}>
+              <div className="agendaAmi2030Col" style={{ background: "#1a1d26", color: "#f5f2ec" }}>
                 <h3>{scenarios2030[0].title}</h3>
                 <p className="ami2030Sub">{scenarios2030[0].sub}</p>
                 <ul>

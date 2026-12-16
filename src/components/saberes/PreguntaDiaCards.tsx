@@ -75,7 +75,7 @@ function PreguntaCard({
           <p className="font-mono text-[0.65rem] uppercase leading-snug tracking-wide text-[var(--muted)]">
             Reverso (animación reducida):
           </p>
-          <div className="relative aspect-[3/4] w-full overflow-hidden border border-[var(--border)] bg-[var(--navy-800)]">
+          <div className="relative aspect-[3/4] w-full overflow-hidden border border-[var(--border)] bg-[var(--fg)]">
             <img
               src={backSrc}
               alt={`Pregunta ${index}, reverso`}
